@@ -1,0 +1,19 @@
+{
+  "name": "evc-web",
+  "version": "1.0.0",
+  "description": "Experience Vision Creations (EVC) - Official Website Codebase",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "evc",
+    "real-estate",
+    "framer",
+    "clone",
+    "website"
+  ],
+  "author": "EVC",
+  "license": "ISC"
+}

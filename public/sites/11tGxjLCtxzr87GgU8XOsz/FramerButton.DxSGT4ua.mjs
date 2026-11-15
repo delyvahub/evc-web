@@ -1,0 +1,7 @@
+import{t as e}from"./rolldown-runtime.Dh6celcD.mjs";import{E as t,c as n,s as r,x as i}from"./react.DY1tL0hb.mjs";import{M as a,t as o}from"./motion.DyP6z0Oy.mjs";import{D as s,K as c,i as l}from"./framer.Bfc1f9eJ.mjs";function u(e){let{horizontal:t,vertical:n,viaProperty:o}=e,s=`
+    #__framer-badge-container {
+      ${t===`left`?`justify-content: flex-start !important;`:`justify-content: flex-end !important;`}
+      ${n===`top`?`top: 0 !important;`:`bottom: 0 !important;`}
+    }
+  `;return i(()=>{let e=document.createElement(`style`);e.type=`text/css`,e.innerText=s,document.head.appendChild(e);let t=setInterval(()=>{let e=document.querySelector(`#__framer-badge-container`);if(e){let n=e.querySelector(`a[href='https://framer.com/']`);n&&(n.href=`https://framer.com/?via=${o}`,clearInterval(t))}},500);return()=>{document.head.removeChild(e),clearInterval(t)}},[t,n,o]),r(a.div,{})}var d=e((()=>{n(),t(),c(),o(),u.defaultProps={horizontal:`left`,vertical:`top`,viaProperty:`lovi`},s(u,{horizontal:{type:l.Enum,title:`Horizontal Position`,options:[`left`,`right`],optionTitles:[`Left`,`Right`],defaultValue:`left`},vertical:{type:l.Enum,title:`Vertical Position`,options:[`top`,`bottom`],optionTitles:[`Top`,`Bottom`],defaultValue:`top`},viaProperty:{type:l.String,title:`Ref code`,defaultValue:`lovi`}})}));export{d as n,u as t};
+//# sourceMappingURL=FramerButton.DxSGT4ua.mjs.map

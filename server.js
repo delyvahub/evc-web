@@ -3,6 +3,11 @@ const net = require('net');
 const fs = require('fs');
 const path = require('path');
 
+// Keep process running even if stdin or console disconnects
+if (process.stdin.isTTY) {
+  process.stdin.resume();
+}
+
 const START_PORT = parseInt(process.env.PORT, 10) || 3000;
 
 const MIME_TYPES = {

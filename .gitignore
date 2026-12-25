@@ -7,7 +7,7 @@ Thumbs.db
 !.env.example
 playwright-report/
 test-results/
-data/
+/data/
 
 # Next.js build output
 .next/

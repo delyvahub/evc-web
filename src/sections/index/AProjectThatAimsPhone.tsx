@@ -1,0 +1,102 @@
+import { CoverImage } from '@/components/site/Img';
+import { NestedLink } from '@/components/site/NestedLink';
+import { SiteLink } from '@/components/site/SiteLink';
+
+export function AProjectThatAimsPhone() {
+  return (
+    <SiteLink
+      className="evc-cfLGg evc-1tswxhv evc-v-1uen5zr evc-15vpad5"
+      style={{ backgroundColor: 'rgb(222, 222, 222)', width: '100%', borderRadius: '24px' }}
+    >
+      <div className="evc-1n7elpt">
+        <div className="evc-1kzvshk" style={{ borderRadius: '15px' }}>
+          <CoverImage src="/images/IkRFbDpoMDnpxsbQDOf9zBhK8EQ.png" width={1325} height={604} sizes="(min-width: 1400px) max(min(100vw - 100px, 1280px) - 128px, 1px), (min-width: 1200px) and (max-width: 1399.98px) max(min(100vw - 100px, 1280px) - 128px, 1px), (max-width: 767.98px) 273px" />
+        </div>
+        <div className="evc-11dsytr">
+          <div className="evc-ynxsws">
+            <div className="evc-2vqt3s">
+              <div className="evc-1u5vs7 t-231" data-evc-component-type="RichTextContainer">
+                <h5 className="evc-text t-56">
+                  Eden Crest
+                </h5>
+              </div>
+            </div>
+            <div className="evc-kzj94d t-57" data-evc-component-type="RichTextContainer">
+              <p className="evc-text t-58">
+                A project that aims to re-awaken the heritage and excellence that Ikorodu is known for.
+              </p>
+            </div>
+            <div className="evc-1dlp91k t-59" data-evc-component-type="RichTextContainer">
+              <p className="evc-text t-60">
+                Off Agbowa Ikosi, Ikorodu.
+              </p>
+            </div>
+          </div>
+          <div className="evc-3s0u4l">
+            <div className="evc-1agoipl-container">
+              <div
+                className="evc-3F3Ys evc-13quw5w evc-v-1ylje3l"
+                style={{ backgroundColor: 'var(--token-d190c102-fc54-482d-916d-a0fbe9cb65e2, rgb(0, 0, 0))', width: '100%', borderRadius: '36px' }}
+              >
+                <div className="evc-5z9j0c-container">
+                  <div style={{ display: 'contents' }} />
+                </div>
+                <div className="evc-1mtm7dv t-61" data-evc-component-type="RichTextContainer">
+                  <p className="evc-text t-54">
+                    {"Available in Acres & Square Meters"}
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div className="evc-19x2nau-container">
+              <div
+                className="evc-3F3Ys evc-13quw5w evc-v-1ylje3l"
+                style={{ backgroundColor: 'var(--token-d190c102-fc54-482d-916d-a0fbe9cb65e2, rgb(0, 0, 0))', width: '100%', borderRadius: '36px' }}
+              >
+                <div className="evc-5z9j0c-container">
+                  <div style={{ display: 'contents' }} />
+                </div>
+                <div className="evc-1mtm7dv t-61" data-evc-component-type="RichTextContainer">
+                  <p className="evc-text t-54">
+                    Serene Environment
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div className="evc-f2s51u-container">
+              <div
+                className="evc-3F3Ys evc-13quw5w evc-v-1ylje3l"
+                style={{ backgroundColor: 'var(--token-d190c102-fc54-482d-916d-a0fbe9cb65e2, rgb(0, 0, 0))', width: '100%', borderRadius: '36px' }}
+              >
+                <div className="evc-5z9j0c-container">
+                  <div style={{ display: 'contents' }} />
+                </div>
+                <div className="evc-1mtm7dv t-61" data-evc-component-type="RichTextContainer">
+                  <p className="evc-text t-54">
+                    Perimeter Fencing
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <NestedLink className="evc-fofn9i evc-15vpad5" href="/eden-crest" data-nested-link="true">
+          <div className="evc-ydl4cv-container">
+            <div className="evc-vkFGw evc-v-1sphvs4" style={{ display: 'contents' }}>
+              <div className="evc-1sphvs4">
+                <div className="evc-1nvwhuy t-62" data-evc-component-type="RichTextContainer">
+                  <p className="evc-text t-63">
+                    View Project
+                  </p>
+                </div>
+                <div className="evc-oqsfjh-container">
+                  <div style={{ display: 'contents' }} />
+                </div>
+              </div>
+            </div>
+          </div>
+        </NestedLink>
+      </div>
+    </SiteLink>
+  );
+}

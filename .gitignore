@@ -2,3 +2,19 @@ node_modules/
 .DS_Store
 Thumbs.db
 *.log
+.env
+.env.*
+!.env.example
+playwright-report/
+test-results/
+data/
+
+# Next.js build output
+.next/
+next-env.d.ts
+
+# Local safety copies
+.backup/
+/.next-parity/
+/.next-dev/
+*.tsbuildinfo

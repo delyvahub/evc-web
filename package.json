@@ -4,16 +4,37 @@
   "description": "Experience Vision Creations (EVC) - Official Website Codebase",
   "main": "server.js",
   "scripts": {
-    "dev": "node server.js",
-    "start": "node server.js"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "sync:env": "node scripts/sync-env.mjs",
+    "test:unit": "node --test tests/server.test.mjs",
+    "test:e2e": "playwright test",
+    "test": "npm run typecheck && npm run lint && npm run build && npm run test:e2e"
   },
   "keywords": [
     "evc",
     "real-estate",
     "framer",
-    "clone",
     "website"
   ],
   "author": "EVC",
-  "license": "ISC"
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^15.5.31",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "framer-motion": "^15.0.3",
+    "next": "^15.5.31",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
 }

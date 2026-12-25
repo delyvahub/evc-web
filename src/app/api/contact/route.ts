@@ -1,0 +1,62 @@
+import { NextResponse } from 'next/server';
+import { buildSuiteCorsHeaders, SECURITY_HEADERS } from '@/lib/ecosystem';
+import { addContactRecord, deliverContactSubmission } from '@/lib/integrations';
+import { apiJson, EMAIL_RE, parseRequestPayload } from '@/lib/validation';
+
+export async function OPTIONS(request: Request) {
+  return new NextResponse(null, {
+    status: 204,
+    headers: { ...SECURITY_HEADERS, ...buildSuiteCorsHeaders(request), Allow: 'POST, OPTIONS' }
+  });
+}
+
+export async function POST(request: Request) {
+  const corsHeaders = buildSuiteCorsHeaders(request);
+  try {
+    const data = await parseRequestPayload(request);
+    const source = String(data.source || request.headers.get('x-evc-source') || 'evc-web').trim().slice(0, 50) || 'evc-web';
+    const name = String(data.Name || data.name || '').trim();
+    const email = String(data.Email || data.email || '').trim();
+    const message = String(data.Message || data.message || '').trim();
+    const projectSlug = String(data.projectSlug || data.project_slug || '').trim().slice(0, 100);
+
+    if (!email || !EMAIL_RE.test(email)) {
+      return apiJson({ ok: false, error: 'Please provide a valid email address.' }, 400, corsHeaders);
+    }
+    if (!name && !message) {
+      return apiJson({ ok: false, error: 'Please provide your name or message.' }, 400, corsHeaders);
+    }
+
+    const record = addContactRecord({
+      id: `contact_${Date.now()}`,
+      name: name.slice(0, 200),
+      email: email.slice(0, 254),
+      message: message.slice(0, 5000),
+      source,
+      ...(projectSlug ? { projectSlug } : {}),
+      receivedAt: new Date().toISOString()
+    });
+
+    const delivery = await deliverContactSubmission(record);
+    return apiJson(
+      {
+        ok: true,
+        id: record.id,
+        delivery: {
+          supabase: Boolean(delivery.supabase?.ok),
+          resend: Boolean(delivery.resend?.ok)
+        },
+        message: 'Thank you for contacting EVC.'
+      },
+      200,
+      corsHeaders
+    );
+  } catch (err) {
+    const statusCode = (err as { statusCode?: number }).statusCode || 400;
+    return apiJson(
+      { ok: false, error: statusCode === 413 ? 'Payload Too Large' : 'Invalid request body.' },
+      statusCode,
+      corsHeaders
+    );
+  }
+}

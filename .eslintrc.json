@@ -1,0 +1,7 @@
+{
+  "extends": ["next/core-web-vitals", "next/typescript"],
+  "ignorePatterns": ["lib/**", "tools/**", "scripts/**", "public/**", "server.js", "tests/**", "playwright.config.mjs"],
+  "rules": {
+    "@next/next/no-img-element": "off"
+  }
+}

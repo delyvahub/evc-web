@@ -1,0 +1,8 @@
+@import "./fonts.css";
+@import "./site.css";
+@import "./text.css";
+@import "./components.css";
+
+html { scroll-behavior: smooth; }
+:focus-visible { outline: 2px solid #f57f25; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

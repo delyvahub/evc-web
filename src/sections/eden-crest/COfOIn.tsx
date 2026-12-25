@@ -1,0 +1,113 @@
+export function COfOIn() {
+  return (
+    <div className="evc-64yryf">
+      <div className="evc-1j1idqm">
+        <div className="evc-fg34yk" data-border="true">
+          <div className="evc-16ozczh" data-evc-component-type="RichTextContainer">
+            <p className="evc-text t-267">
+              IN SQUARE METERS
+            </p>
+          </div>
+        </div>
+        <div className="evc-wyvrxm" data-border="true">
+          <div className="evc-bdkkhp" data-evc-component-type="RichTextContainer">
+            <p className="evc-text t-125">
+              {"300 SQM — ₦2,100,000"}
+              <br className="evc-text" />
+              {"500 SQM — ₦3,500,000"}
+              <br className="evc-text" />
+              {"1000 SQM — ₦7,000,000"}
+            </p>
+            <p className="evc-text t-125">
+              <br className="evc-text trailing-break" />
+            </p>
+            <p className="evc-text t-268">
+              Initial Deposit of ₦500K
+            </p>
+          </div>
+        </div>
+      </div>
+      <div className="evc-kwqtva">
+        <div className="evc-oyricx" data-border="true">
+          <div className="evc-izm6b0" data-evc-component-type="RichTextContainer">
+            <p className="evc-text t-267">
+              IN ACRES
+            </p>
+          </div>
+        </div>
+        <div className="evc-1rf8l1z" data-border="true">
+          <div className="evc-1eykkpm" data-evc-component-type="RichTextContainer">
+            <p className="evc-text t-125">
+              {"300 SQM — ₦12,600,000"}
+              <br className="evc-text" />
+              {"450 SQM — ₦21,000,000"}
+              <br className="evc-text" />
+              {"600 SQM — ₦42,000,000"}
+            </p>
+            <p className="evc-text t-125">
+              <br className="evc-text trailing-break" />
+            </p>
+            <p className="evc-text t-268">
+              Initial Deposit of ₦2M
+            </p>
+          </div>
+        </div>
+      </div>
+      <div className="evc-nje1r9">
+        <div className="evc-3avb44">
+          <div className="evc-n44ygo" data-evc-component-type="RichTextContainer">
+            <h5 className="evc-text evc-styles-preset-r2umpg t-269">
+              Title
+            </h5>
+          </div>
+          <div className="ssr-variant hidden-10glwj1">
+            <div className="evc-vduj4e" data-evc-component-type="RichTextContainer">
+              <h2 className="evc-text t-204">
+                {"C of O in View "}
+              </h2>
+            </div>
+          </div>
+          <div className="ssr-variant hidden-87mgv3 hidden-1kouaeg hidden-1c8ej37">
+            <div className="evc-vduj4e" data-evc-component-type="RichTextContainer">
+              <h2 className="evc-text t-205">
+                {"C of O in View "}
+              </h2>
+            </div>
+          </div>
+        </div>
+        <div className="evc-1ukkoc4">
+          <div className="evc-1u1o15m" data-evc-component-type="RichTextContainer">
+            <h5 className="evc-text evc-styles-preset-r2umpg t-269">
+              Location
+            </h5>
+          </div>
+          <div className="ssr-variant hidden-87mgv3 hidden-10glwj1">
+            <div className="evc-1edk71h" data-evc-component-type="RichTextContainer">
+              <h2 className="evc-text t-204">
+                Off Agbowa Ikosi, Ikorodu
+              </h2>
+            </div>
+          </div>
+          <div className="ssr-variant hidden-1kouaeg hidden-1c8ej37 hidden-10glwj1">
+            <div className="evc-1edk71h" data-evc-component-type="RichTextContainer">
+              <h2 className="evc-text t-204">
+                {"Off Agbowa "}
+                <br className="evc-text" />
+                {"Ikosi, Ikorodu"}
+              </h2>
+            </div>
+          </div>
+          <div className="ssr-variant hidden-87mgv3 hidden-1kouaeg hidden-1c8ej37">
+            <div className="evc-1edk71h" data-evc-component-type="RichTextContainer">
+              <h2 className="evc-text t-205">
+                {"Off Agbowa Ikosi, "}
+                <br className="evc-text" />
+                {"Ikorodu"}
+              </h2>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}

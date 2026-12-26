@@ -33,8 +33,9 @@ html[data-theme="dark"] #main .blog-hero, html[data-theme="dark"] #main div:has(
 /* The three sign-up tags always share one line (row is marked by components/site/TagRow.tsx). */
 #main .news-card .tag-row.tag-row.tag-row { display: flex !important; flex-flow: row nowrap !important; justify-content: center !important; align-items: center !important; gap: 6px !important; width: 100% !important; max-width: 100% !important; }
 #main .news-card .tag-row.tag-row.tag-row > * { flex: 0 1 auto !important; width: auto !important; min-width: 0 !important; }
-#main .news-card .tag-row.tag-row.tag-row [data-border="true"] { width: auto !important; padding: 8px 10px !important; }
-#main .news-card .tag-row.tag-row.tag-row .evc-text { white-space: nowrap !important; font-size: clamp(10.5px, 2.9vw, 13px) !important; }
+#main .news-card .tag-row.tag-row.tag-row [data-border="true"] { width: auto !important; padding: 7px 8px !important; flex: 0 0 auto !important; }
+#main .news-card .tag-row.tag-row.tag-row .evc-text { white-space: nowrap !important; --evc-font-size: clamp(9.5px, 2.6vw, 13px) !important; font-size: clamp(9.5px, 2.6vw, 13px) !important; }
+#main .news-card .tag-row.tag-row.tag-row [data-border="true"] div { width: auto !important; }
 
 /* Dark theme: buttons on cards are orange like every other button, not black. */
 html[data-theme="dark"] #main :is(a.evc-1p2sbz, a.evc-129mpbe, a.evc-mnryeq, a.evc-KbEtp, a.evc-kq55gy) { background-color: #f57f25 !important; border-color: #f57f25 !important; }

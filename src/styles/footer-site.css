@@ -1,5 +1,5 @@
 /* The marketplace footer, shared look: dark panel with rounded top corners in both themes. */
-.ft { width: 100%; background: #06070a; color: #f8fafc; border-top: 1px solid rgba(255, 255, 255, 0.1); border-radius: 40px 40px 0 0; padding: 64px 0 32px; font-family: Inter, system-ui, sans-serif; text-align: left; }
+.ft { width: 100%; background: #06070a; color: #f8fafc; border-top: 1px solid rgba(255, 255, 255, 0.1); padding: 64px 0 32px; font-family: Inter, system-ui, sans-serif; text-align: left; }
 .ft-wrap { width: min(100% - 32px, 1280px); margin-inline: auto; }
 .ft h3, .ft h4, .ft p, .ft ul { margin: 0; padding: 0; }
 .ft ul { list-style: none; display: grid; gap: 10px; }
@@ -28,10 +28,10 @@ body:has(#main .news-card) .ft-news { display: none; }
 .ft-social a:hover { background: #f57f25; color: #fff; }
 .ft-bottom .ft-legal { text-decoration: underline; text-underline-offset: 4px; }
 @media (max-width: 1199px) { .ft-grid { grid-template-columns: 1fr 1fr; } .ft-brand, .ft-touch { grid-column: 1 / -1; } }
-@media (max-width: 809px) { .ft { border-radius: 28px 28px 0 0; padding-top: 48px; } .ft-news { grid-template-columns: 1fr; } .ft-news form { flex-direction: column; } .ft-offices { grid-template-columns: 1fr; } }
+@media (max-width: 809px) { .ft { padding-top: 48px; } .ft-news { grid-template-columns: 1fr; } .ft-news form { flex-direction: column; } .ft-offices { gap: 12px; } .ft-news input[type="email"], .ft-news input[type="submit"] { flex: none; border-radius: 8px; font-size: 16px; } }
 /* The newsletter and map section and the footer read as one black block, edge to edge. */
 #main div:has(> .news-card):has(> .map-card) { background: #06070a !important; box-shadow: 0 0 0 100vmax #06070a !important; clip-path: inset(0 -100vmax) !important; }
-body:has(#main .news-card) .ft { border-radius: 0; margin-top: 0; }
+body:has(#main .news-card) .ft { margin-top: 0; }
 /* Same side spacing as the navbar: 80px, or 20px on phones. */
 .ft .ft-wrap { width: auto; margin-inline: 80px; }
 @media (max-width: 809px) { .ft .ft-wrap { margin-inline: 20px; } }

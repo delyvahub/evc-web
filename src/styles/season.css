@@ -44,3 +44,9 @@ html.season-leaving::view-transition-old(root) { z-index: 1; animation: season-r
 
 @media (prefers-reduced-motion: reduce) { html[data-season="christmas"]::after, .season-greeting { animation: none; } }
 @media print { html[data-season="christmas"]::before, html[data-season="christmas"]::after, .display-settings, .season-greeting { display: none !important; } }
+
+/* Home stats: dividers follow the theme, labels are readable and all one size. */
+#experience p:is(.t-31, .t-32, .t-36, .t-37) { --evc-text-color: rgba(17, 16, 17, 0.66) !important; }
+#experience p.t-32 { --evc-font-size: 24px !important; }
+html[data-theme="dark"] #experience p:is(.t-31, .t-32, .t-36, .t-37) { --evc-text-color: rgba(237, 231, 222, 0.68) !important; }
+html[data-theme="dark"] #experience [data-border] { --border-color: rgba(237, 231, 222, 0.16) !important; }

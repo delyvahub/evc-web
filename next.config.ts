@@ -16,6 +16,13 @@ const nextConfig: NextConfig = {
     imageSizes: [96, 160, 256, 384],
     qualities: [90]
   },
+  // The previous site served the same pages under a language prefix.
+  async redirects() {
+    return [
+      { source: '/en-ZA', destination: '/', permanent: true },
+      { source: '/en-ZA/:path*', destination: '/:path*', permanent: true }
+    ];
+  },
   async headers() {
     return [
       {

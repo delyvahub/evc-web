@@ -457,7 +457,7 @@ export const PROPERTIES: EstateProperty[] = [
       {
         label: 'IN SQUARE METERS',
         items: ['300 SQM — ₦2,400,000', '450 SQM — ₦3,600,000', '600 SQM — ₦4,800,000'],
-        initialDeposit: 'Initial Deposit of ₦500K'
+        initialDeposit: 'Initial Deposit: ₦500K (300 SQM), ₦700K (450 SQM), ₦1M (600 SQM)'
       },
       {
         label: 'IN ACRES',

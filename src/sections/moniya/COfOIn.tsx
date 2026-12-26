@@ -22,7 +22,7 @@ export function COfOIn() {
               <br className="evc-text trailing-break" />
             </p>
             <p className="evc-text t-203">
-              Initial Deposit of ₦500K
+              Initial Deposit: ₦500K (300 SQM), ₦700K (450 SQM), ₦1M (600 SQM)
             </p>
           </div>
         </div>

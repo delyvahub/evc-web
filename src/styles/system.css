@@ -35,3 +35,16 @@ html[data-theme="dark"] #main .blog-hero, html[data-theme="dark"] #main div:has(
 #main .news-card .tag-row.tag-row.tag-row > * { flex: 0 1 auto !important; width: auto !important; min-width: 0 !important; }
 #main .news-card .tag-row.tag-row.tag-row [data-border="true"] { width: auto !important; padding: 8px 10px !important; }
 #main .news-card .tag-row.tag-row.tag-row .evc-text { white-space: nowrap !important; font-size: clamp(10.5px, 2.9vw, 13px) !important; }
+
+/* Dark theme: buttons on cards are orange like every other button, not black. */
+html[data-theme="dark"] #main :is(a.evc-1p2sbz, a.evc-129mpbe, a.evc-mnryeq, a.evc-KbEtp, a.evc-kq55gy) { background-color: #f57f25 !important; border-color: #f57f25 !important; }
+html[data-theme="dark"] #main :is(a.evc-1p2sbz, a.evc-129mpbe, a.evc-mnryeq, a.evc-KbEtp, a.evc-kq55gy) * { color: #fff !important; --evc-text-color: #fff; }
+html[data-theme="dark"] #main :is(a.evc-1p2sbz, a.evc-129mpbe, a.evc-mnryeq, a.evc-KbEtp, a.evc-kq55gy):hover { background-color: #d66817 !important; }
+
+/* Dark theme: the round arrow on project cards is an orange circle with a white arrow. */
+html[data-theme="dark"] #main [data-border="true"]:has(> .ssr-variant > div > .cover-image > img[src*="2oqMeB0pv6HtJVCpaOtX0ZdWq0"]) { background: #f57f25 !important; border-radius: 50%; }
+html[data-theme="dark"] #main img[src*="2oqMeB0pv6HtJVCpaOtX0ZdWq0"] { filter: brightness(0) invert(1) !important; }
+
+
+/* The sticky header sits above page content (some sections use z-index 1 too). */
+#main div:has(> .site-nav) { z-index: 5 !important; }

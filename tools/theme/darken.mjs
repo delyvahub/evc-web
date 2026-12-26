@@ -43,7 +43,9 @@ function darkValue(role, [r, g, b, a]) {
   if (role === 'bd') return l > 0.7 ? css(226, 0.3, 0.22) : null;
   if (l <= 0.6) return null;
   const light = l >= 0.85 ? 0.08 + Math.max(0, l - 0.9) * 0.6 : 0.13 + (0.85 - l) * 0.4;
-  return neutral ? css(226, 0.4, light) : css(h, Math.min(s, 0.55), light + 0.035);
+  // Black ground; white cards become a deep navy so they lift off it.
+  if (neutral) return l >= 0.97 ? css(224, 0.34, 0.11) : css(226, l >= 0.85 ? 0.14 : 0.28, l >= 0.85 ? 0.035 + Math.max(0, l - 0.9) * 0.5 : light);
+  return css(h, Math.min(s, 0.55), light + 0.035);
 }
 
 /** Which role a property name gives the colours in its value. */

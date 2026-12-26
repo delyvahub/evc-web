@@ -6,7 +6,7 @@ import { useEffect } from 'react';
 const ORANGE = 'rgb(245, 127, 37)';
 
 /**
- * Dark mode only (styles/dusk.css): a survey plot map lit by the pointer, plus
+ * Dark mode only (styles/dusk.css): a soft light that follows the pointer, plus
  * tags on cards and orange buttons so they can catch the light.
  */
 export function DuskLayer() {

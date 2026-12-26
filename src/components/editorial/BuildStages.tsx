@@ -45,16 +45,13 @@ export function BuildStages() {
           )}
         </svg>
         <figcaption>
-          <span>Stage {active + 1} of 6</span>
           <strong>{STAGES[active]!.name}</strong>
         </figcaption>
       </figure>
       <ol className="ed-stages">
         {STAGES.map((stage, i) => (
           <li key={stage.name} data-stage={i} ref={(el) => void (items.current[i] = el)} className={i === active ? 'is-active' : undefined}>
-            <h3>
-              {i + 1}. {stage.name}
-            </h3>
+            <h3>{stage.name}</h3>
             <p>{stage.text}</p>
             <p className="ed-ask">{stage.ask}</p>
           </li>

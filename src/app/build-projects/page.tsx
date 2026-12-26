@@ -13,8 +13,8 @@ export const metadata = pageMetadata({
 });
 
 const HOMES = [
-  { name: 'Room and parlour studio', place: 'Broadway Residentials, Malete', image: '/images/estates/broadway/studio.jpg', href: '/broadway-residentials' },
-  { name: 'Two-bedroom bungalow', place: 'Broadway Residentials, Malete', image: '/images/estates/broadway/two-bedroom.jpg', href: '/broadway-residentials' },
+  { name: 'Semi-detached home', place: 'Grandville Estate, Idu', image: '/images/estates/grandville/semi.jpg', href: '/grandville' },
+  { name: 'Estate homes', place: 'Capital Gardens, Kuje', image: '/images/estates/capital-gardens/homes.jpg', href: '/capital-gardens' },
   { name: 'Detached home', place: 'Grandville Estate, Idu', image: '/images/estates/grandville/detached.jpg', href: '/grandville' }
 ];
 

@@ -103,7 +103,7 @@ export const ARTICLES: Article[] = [
     minutes: 3,
     sections: [
       { heading: 'Kuje', paragraphs: ['Kuje is one of the six Area Councils of the FCT, south-west of the city centre. Its open land and growing residential districts suit buyers who want a plot to build on over time. Capital Gardens is planned here, with plots of 300, 450 and 600 square metres.'] },
-      { heading: 'Idu', paragraphs: ['Idu is known for its industrial district and for the station on the Abuja–Kaduna rail line. Grandville Estate is here, with semi-detached and fully detached options, in collaboration with the National Gallery of Art.'] },
+      { heading: 'Idu', paragraphs: ['Idu is known for its industrial district and for the station on the Abuja-Kaduna rail line. Grandville Estate is here, with semi-detached and fully detached options, in collaboration with the National Gallery of Art.'] },
       { heading: 'Choosing between them', paragraphs: ['Ask how often you will travel into the city and from where, when you intend to build, and what you can pay now. Then visit both at the time of day you would be commuting.'] }
     ]
   },

@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { PROPERTIES } from '@/data/properties';
+import { Img } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 
 const naira = (text: string) => Number(text.replace(/[^\d]/g, ''));
@@ -40,6 +41,9 @@ export function PlotLedger() {
         {shown.map((p) => (
           <li key={p.slug}>
             <SiteLink href={`/${p.slug}`}>
+              <span className="ed-thumb">
+                <Img src={p.cardImage} width={192} height={192} sizes="96px" alt="" />
+              </span>
               <span className="ed-ledger-name">
                 <strong>{p.name}</strong>
                 <small>

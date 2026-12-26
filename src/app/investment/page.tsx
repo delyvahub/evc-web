@@ -1,5 +1,6 @@
 import { EditorialFrame } from '@/components/editorial/EditorialFrame';
 import { PlotLedger } from '@/components/editorial/PlotLedger';
+import { Img } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 import { pageMetadata } from '@/lib/metadata';
 
@@ -29,11 +30,19 @@ export default function InvestmentPage() {
   return (
     <EditorialFrame>
       <div className="ed">
-        <header className="ed-hero">
+        <header className="ed-hero ed-hero-split">
+          <div>
           <h1>
             Buy the ground <em>with your eyes open.</em>
           </h1>
-          <p>Every estate we are selling, side by side: what it costs, where it is and what title it carries.</p>
+          <p>Our estates side by side: what each costs, where it is and its title.</p>
+            <SiteLink className="ed-button" href="/book-inspection">
+              Book Inspection
+            </SiteLink>
+          </div>
+          <div className="ed-hero-image">
+            <Img src="/images/estates/capital-gardens/roads.jpg" width={1200} height={1400} sizes="(max-width: 767px) 100vw, 500px" alt="Planned estate roads and marked plots" lazy={false} />
+          </div>
         </header>
 
         <section className="ed-section">
@@ -64,7 +73,7 @@ export default function InvestmentPage() {
           </div>
           <div className="ed-terms">
             {TITLES.map(([name, text]) => (
-              <details key={name}>
+              <details key={name} open={name === TITLES[0]![0]}>
                 <summary>{name}</summary>
                 <p>{text}</p>
               </details>

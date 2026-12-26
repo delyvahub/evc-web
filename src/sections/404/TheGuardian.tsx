@@ -10,7 +10,7 @@ export function TheGuardian() {
       <div className="evc-12qq5tj-container" style={{ width: '86px', height: '86px', flexShrink: 0 }}>
         <HoverGroup
           className="evc-oElD0 evc-gkfuyw evc-v-gkfuyw"
-          style={{ backgroundColor: 'var(--press-card, rgb(244, 242, 239))', height: '100%', width: '100%', borderRadius: '32px' }}
+          style={{ backgroundColor: 'var(--press-card, var(--bg-f4f2ef, rgb(244, 242, 239)))', height: '100%', width: '100%', borderRadius: '32px' }}
         >
           <div className="evc-1qctfp7">
             <CoverImage src="/images/8Df8LiYYa8qmBi2n3SCmP2mbkM.png" width={300} height={99} fit="contain" />
@@ -32,7 +32,7 @@ export function TheGuardian() {
         <HoverGroup
           className="evc-iAqG6 evc-1s71sp1 evc-v-1s71sp1 evc-i2uz0m"
           as="a"
-          style={{ backgroundColor: 'var(--press-card, rgb(244, 242, 239))', height: '100%', width: '100%', borderRadius: '32px' }}
+          style={{ backgroundColor: 'var(--press-card, var(--bg-f4f2ef, rgb(244, 242, 239)))', height: '100%', width: '100%', borderRadius: '32px' }}
           href="https://psxid.figma.com/v9jp9sgvhkam"
           target="_blank"
         >
@@ -56,7 +56,7 @@ export function TheGuardian() {
         <HoverGroup
           className="evc-didN1 evc-1cup6on evc-v-1cup6on evc-1oscjk8"
           as="a"
-          style={{ backgroundColor: 'var(--press-card, rgb(244, 242, 239))', height: '100%', width: '100%', borderRadius: '32px' }}
+          style={{ backgroundColor: 'var(--press-card, var(--bg-f4f2ef, rgb(244, 242, 239)))', height: '100%', width: '100%', borderRadius: '32px' }}
         >
           <div className="evc-3ro76v">
             <CoverImage src="/images/JmYBeSFVfxhO0sgh6RbyintyfRk.webp" width={512} height={512} fit="contain" />
@@ -78,7 +78,7 @@ export function TheGuardian() {
         <HoverGroup
           className="evc-xR3Wm evc-ach7mp evc-v-ach7mp evc-j29sfc"
           as="a"
-          style={{ backgroundColor: 'var(--press-card, rgb(244, 242, 239))', height: '100%', width: '100%', borderRadius: '32px' }}
+          style={{ backgroundColor: 'var(--press-card, var(--bg-f4f2ef, rgb(244, 242, 239)))', height: '100%', width: '100%', borderRadius: '32px' }}
         >
           <div className="evc-bbuf8">
             <CoverImage src="/images/gNSTct2XnXLQC5B6jpxgUrko4Rw.svg" width={253} height={39} />
@@ -100,7 +100,7 @@ export function TheGuardian() {
         <HoverGroup
           className="evc-didN1 evc-1cup6on evc-v-1cup6on evc-1oscjk8"
           as="a"
-          style={{ backgroundColor: 'var(--press-card, rgb(244, 242, 239))', height: '100%', width: '100%', borderRadius: '32px' }}
+          style={{ backgroundColor: 'var(--press-card, var(--bg-f4f2ef, rgb(244, 242, 239)))', height: '100%', width: '100%', borderRadius: '32px' }}
         >
           <div className="evc-3ro76v">
             <CoverImage src="/images/JmYBeSFVfxhO0sgh6RbyintyfRk.webp" width={512} height={512} fit="contain" />
@@ -122,7 +122,7 @@ export function TheGuardian() {
         <HoverGroup
           className="evc-twQFI evc-1n44l5u evc-v-1n44l5u evc-15dhnw7"
           as="a"
-          style={{ backgroundColor: 'var(--press-card, rgb(244, 242, 239))', height: '100%', width: '100%', borderRadius: '32px' }}
+          style={{ backgroundColor: 'var(--press-card, var(--bg-f4f2ef, rgb(244, 242, 239)))', height: '100%', width: '100%', borderRadius: '32px' }}
         >
           <div className="evc-xazem9">
             <CoverImage src="/images/JFD0guI8R8nHFLaA1vHc907n5FQ.png" width={630} height={105} sizes="(min-width: 1225.81px) 82px, (min-width: 1200px) and (max-width: 1224.81px) 82px, (min-width: 768px) and (max-width: 1199px) 82px, (max-width: 767px) 82px" fit="contain" />
@@ -143,7 +143,7 @@ export function TheGuardian() {
       <div className="evc-1n7v46k-container" style={{ width: '86px', height: '86px', flexShrink: 0 }}>
         <HoverGroup
           className="evc-oElD0 evc-gkfuyw evc-v-gkfuyw"
-          style={{ backgroundColor: 'var(--press-card, rgb(244, 242, 239))', height: '100%', width: '100%', borderRadius: '32px' }}
+          style={{ backgroundColor: 'var(--press-card, var(--bg-f4f2ef, rgb(244, 242, 239)))', height: '100%', width: '100%', borderRadius: '32px' }}
         >
           <div className="evc-1qctfp7">
             <CoverImage src="/images/8Df8LiYYa8qmBi2n3SCmP2mbkM.png" width={300} height={99} fit="contain" />
@@ -165,7 +165,7 @@ export function TheGuardian() {
         <HoverGroup
           className="evc-iAqG6 evc-1s71sp1 evc-v-1s71sp1 evc-i2uz0m"
           as="a"
-          style={{ backgroundColor: 'var(--press-card, rgb(244, 242, 239))', height: '100%', width: '100%', borderRadius: '32px' }}
+          style={{ backgroundColor: 'var(--press-card, var(--bg-f4f2ef, rgb(244, 242, 239)))', height: '100%', width: '100%', borderRadius: '32px' }}
           href="https://psxid.figma.com/v9jp9sgvhkam"
           target="_blank"
         >
@@ -188,7 +188,7 @@ export function TheGuardian() {
       <div className="evc-12qq5tj-container" style={{ width: '86px', height: '86px', flexShrink: 0 }}>
         <HoverGroup
           className="evc-oElD0 evc-gkfuyw evc-v-gkfuyw"
-          style={{ backgroundColor: 'var(--press-card, rgb(244, 242, 239))', height: '100%', width: '100%', borderRadius: '32px' }}
+          style={{ backgroundColor: 'var(--press-card, var(--bg-f4f2ef, rgb(244, 242, 239)))', height: '100%', width: '100%', borderRadius: '32px' }}
         >
           <div className="evc-1qctfp7">
             <CoverImage src="/images/8Df8LiYYa8qmBi2n3SCmP2mbkM.png" width={300} height={99} fit="contain" />
@@ -210,7 +210,7 @@ export function TheGuardian() {
         <HoverGroup
           className="evc-iAqG6 evc-1s71sp1 evc-v-1s71sp1 evc-i2uz0m"
           as="a"
-          style={{ backgroundColor: 'var(--press-card, rgb(244, 242, 239))', height: '100%', width: '100%', borderRadius: '32px' }}
+          style={{ backgroundColor: 'var(--press-card, var(--bg-f4f2ef, rgb(244, 242, 239)))', height: '100%', width: '100%', borderRadius: '32px' }}
           href="https://psxid.figma.com/v9jp9sgvhkam"
           target="_blank"
         >
@@ -298,7 +298,7 @@ export function TheGuardian() {
         <HoverGroup
           className="evc-xR3Wm evc-ach7mp evc-v-ach7mp evc-j29sfc"
           as="a"
-          style={{ backgroundColor: 'var(--press-card, rgb(244, 242, 239))', height: '100%', width: '100%', borderRadius: '32px' }}
+          style={{ backgroundColor: 'var(--press-card, var(--bg-f4f2ef, rgb(244, 242, 239)))', height: '100%', width: '100%', borderRadius: '32px' }}
         >
           <div className="evc-bbuf8">
             <CoverImage src="/images/gNSTct2XnXLQC5B6jpxgUrko4Rw.svg" width={253} height={39} />

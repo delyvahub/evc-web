@@ -1,0 +1,55 @@
+/* Dark theme: the estate after dusk. Indigo ground, lamp-warm light, survey lines. */
+html[data-theme="dark"] {
+  --dusk-ground: #090d1a;
+  --dusk-raised: #141c33;
+  --dusk-line: #2a3557;
+  --dusk-paper: #f3ede1;
+  --dusk-lamp: #ffb169;
+  --press-card: #efe9df;
+  --ui-card: #141c33;
+  --ui-line: #2a3557;
+  --ui-ink: #f3ede1;
+  background: var(--dusk-ground);
+  scrollbar-color: var(--fg-3a4670, #3a4670) var(--dusk-ground);
+}
+:where(html[data-theme="dark"]) body { background-color: var(--dusk-ground); color: var(--dusk-paper); }
+html[data-theme="dark"] ::selection { background: rgba(245, 127, 37, 0.45); color: #fff; }
+
+/* The lamp: plot boundaries and beacons, bright near the pointer and barely there elsewhere. */
+.dusk-lamp { display: none; }
+html[data-theme="dark"] .dusk-lamp { display: block; position: fixed; inset: 0; z-index: 2147481000; pointer-events: none; mix-blend-mode: screen; }
+.dusk-lamp::before, .dusk-lamp::after { content: ""; position: absolute; inset: 0; }
+.dusk-lamp::before {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360' fill='none'%3E%3Cpath d='M0 62L118 48L131 156L0 171M118 48L246 66L236 148L131 156M246 66L360 62M236 148L360 171M131 156L150 268L0 282M236 148L262 252L150 268M262 252L360 282M150 268L139 360M262 252L278 360M118 48L139 0M246 66L278 0M0 171V62M360 171V62' stroke='%23ffb169' stroke-width='1'/%3E%3Cg fill='%23ffd2a6'%3E%3Ccircle cx='118' cy='48' r='2.6'/%3E%3Ccircle cx='246' cy='66' r='2.6'/%3E%3Ccircle cx='131' cy='156' r='2.6'/%3E%3Ccircle cx='236' cy='148' r='2.6'/%3E%3Ccircle cx='150' cy='268' r='2.6'/%3E%3Ccircle cx='262' cy='252' r='2.6'/%3E%3C/g%3E%3C/svg%3E");
+  opacity: 0.55;
+  -webkit-mask-image: radial-gradient(340px circle at var(--lamp-x, 72%) var(--lamp-y, 24%), #000, rgba(0, 0, 0, 0.35) 45%, rgba(0, 0, 0, 0.08) 100%);
+  mask-image: radial-gradient(340px circle at var(--lamp-x, 72%) var(--lamp-y, 24%), #000, rgba(0, 0, 0, 0.35) 45%, rgba(0, 0, 0, 0.08) 100%);
+}
+.dusk-lamp::after { background: radial-gradient(520px circle at var(--lamp-x, 72%) var(--lamp-y, 24%), rgba(245, 127, 37, 0.13), var(--bg-5e6cd66, rgba(94, 108, 214, 0.06)) 45%, transparent 70%); }
+
+/* Header: smoked glass with a warm horizon line. */
+html[data-theme="dark"] .site-nav { background: rgba(9, 13, 26, 0.72); backdrop-filter: blur(20px) saturate(1.5); }
+html[data-theme="dark"] .site-nav::before { content: ""; position: absolute; inset: auto 0 0; height: 1px; background: linear-gradient(90deg, transparent, var(--bg-ffb16955, rgba(255, 177, 105, 0.55)), transparent); pointer-events: none; }
+html[data-theme="dark"] .site-nav.is-open { background: var(--dusk-ground); }
+html[data-theme="dark"] .nav-projects, html[data-theme="dark"] .nav-dropdown { background: var(--dusk-raised); box-shadow: 0 0 0 1px var(--dusk-line); }
+
+/* Cards rise off the ground; their top edge catches the light. */
+html[data-theme="dark"] .dusk-card { box-shadow: inset 0 1px 0 rgba(255, 226, 196, 0.11), inset 0 0 0 1px rgba(148, 163, 230, 0.1), 0 24px 50px -28px rgba(0, 0, 0, 0.85); transition: box-shadow 0.45s ease; }
+html[data-theme="dark"] .dusk-card:hover { box-shadow: inset 0 1px 0 rgba(255, 196, 140, 0.55), inset 0 0 0 1px rgba(245, 127, 37, 0.35), 0 30px 60px -28px rgba(0, 0, 0, 0.9), 0 0 48px -18px rgba(245, 127, 37, 0.45); }
+
+/* Buttons are the lit windows. */
+html[data-theme="dark"] .dusk-cta { box-shadow: 0 0 0 1px rgba(255, 196, 140, 0.35), 0 8px 32px -6px rgba(245, 127, 37, 0.65); }
+
+/* Photos sit back slightly and come up to full light under the pointer. */
+html[data-theme="dark"] #main img { filter: brightness(0.9) saturate(1.04); transition: filter 0.45s ease; }
+html[data-theme="dark"] #main .dusk-card:hover img, html[data-theme="dark"] #main img:hover, html[data-theme="dark"] #main .brand-logo img { filter: none; }
+
+html[data-theme="dark"] .particle-field { opacity: 0.24; filter: sepia(1) saturate(5) hue-rotate(-26deg); }
+html[data-theme="dark"] #main iframe[src*="google.com/maps"] { filter: invert(0.92) hue-rotate(185deg) brightness(0.92) contrast(0.9); }
+
+html.theme-changing::view-transition-old(root) { animation: none; }
+html.theme-changing::view-transition-new(root) { animation: season-reveal 1.1s cubic-bezier(0.65, 0, 0.35, 1) both; }
+
+@media (hover: none) { .dusk-lamp::before { opacity: 0.35; } }
+@media (prefers-reduced-motion: reduce) { html[data-theme="dark"] .dusk-card, html[data-theme="dark"] #main img { transition: none; } }
+@media print { .dusk-lamp { display: none !important; } }

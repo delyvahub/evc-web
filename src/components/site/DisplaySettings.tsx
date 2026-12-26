@@ -2,6 +2,7 @@
 
 import { usePathname } from 'next/navigation';
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { DuskLayer } from '@/components/site/DuskLayer';
 import { isChristmasPeriod, seasonKey } from '@/lib/season';
 import { applyTheme, THEME_KEY, type ThemeChoice } from '@/lib/theme';
 
@@ -41,13 +42,13 @@ function setFavicon(christmas: boolean) {
 }
 
 /** Grows (or shrinks) the new look from the logo where the browser supports view transitions. */
-function reveal(change: () => void, leaving = false) {
+function reveal(change: () => void, leaving = false, from?: { x: number; y: number }) {
   if (!document.startViewTransition || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return change();
   const root = document.documentElement;
   const logo = [...document.querySelectorAll('.brand-logo')].map((el) => el.getBoundingClientRect()).find((r) => r.width > 0);
-  root.style.setProperty('--reveal-x', logo ? `${logo.left + logo.width / 2}px` : '50%');
-  root.style.setProperty('--reveal-y', logo ? `${logo.top + logo.height / 2}px` : '0px');
-  const phase = leaving ? 'season-leaving' : 'season-entering';
+  root.style.setProperty('--reveal-x', from ? `${from.x}px` : logo ? `${logo.left + logo.width / 2}px` : '50%');
+  root.style.setProperty('--reveal-y', from ? `${from.y}px` : logo ? `${logo.top + logo.height / 2}px` : '0px');
+  const phase = from ? 'theme-changing' : leaving ? 'season-leaving' : 'season-entering';
   root.classList.add(phase);
   void document.startViewTransition(change).finished.finally(() => root.classList.remove(phase));
 }
@@ -152,6 +153,13 @@ export function DisplaySettings() {
     setSettings((current) => current && { ...current, [key]: value });
   };
 
+  // The new theme spreads out from the button that was pressed.
+  const switchTheme = (name: ThemeChoice, from: HTMLElement) => {
+    const box = from.getBoundingClientRect();
+    reveal(() => applyTheme(name), false, { x: box.left + box.width / 2, y: box.top + box.height / 2 });
+    update('theme', name);
+  };
+
   const toggleChristmas = (on: boolean) => {
     setOpen(false);
     update('christmas', on);
@@ -174,6 +182,7 @@ export function DisplaySettings() {
   const off = !settings.christmas;
   return (
     <>
+      <DuskLayer />
       {greeting && (
         <div className="season-greeting" role="status">
           ❄ Season’s greetings from EVC
@@ -186,7 +195,7 @@ export function DisplaySettings() {
             <p className="settings-title">Appearance</p>
             <div className="settings-themes">
               {THEMES.map((name) => (
-                <button key={name} type="button" aria-pressed={settings.theme === name} onClick={() => update('theme', name)}>
+                <button key={name} type="button" aria-pressed={settings.theme === name} onClick={(event) => switchTheme(name, event.currentTarget)}>
                   {name}
                 </button>
               ))}

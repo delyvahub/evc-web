@@ -38,12 +38,12 @@ function darkValue(role, [r, g, b, a]) {
   const css = (hue, sat, light) => `hsl(${Math.round(hue)} ${Math.round(sat * 100)}% ${Math.round(light * 100)}%${a < 1 ? ` / ${+a.toFixed(3)}` : ''})`;
   if (role === 'fg') {
     if (l >= 0.5) return null;
-    return neutral ? css(222, 0.15, 0.94 - l * 0.7) : css(h, Math.min(s, 0.75), 0.68);
+    return neutral ? css(38, 0.28, 0.94 - l * 0.55) : css(h, Math.min(s + 0.1, 0.85), 0.7);
   }
-  if (role === 'bd') return l > 0.7 ? css(222, 0.18, 0.24) : null;
+  if (role === 'bd') return l > 0.7 ? css(226, 0.3, 0.22) : null;
   if (l <= 0.6) return null;
   const light = l >= 0.85 ? 0.08 + Math.max(0, l - 0.9) * 0.6 : 0.13 + (0.85 - l) * 0.4;
-  return neutral ? css(222, 0.2, light) : css(h, Math.min(s, 0.35), light + 0.04);
+  return neutral ? css(226, 0.4, light) : css(h, Math.min(s, 0.55), light + 0.035);
 }
 
 /** Which role a property name gives the colours in its value. */
@@ -84,7 +84,7 @@ function walk(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(dir, e.name)) : [path.join(dir, e.name)]));
 }
 
-const SKIP = /(dark|season|fonts)\.css$|DisplaySettings|api[\\/]/;
+const SKIP = /(dark|season|dusk|fonts)\.css$|DisplaySettings|DuskLayer|api[\\/]/;
 let changed = 0;
 for (const file of walk('src')) {
   if (SKIP.test(file) || !/\.(css|tsx)$/.test(file)) continue;

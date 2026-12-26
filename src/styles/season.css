@@ -1,18 +1,12 @@
 /* Display settings button, dark-mode hand fixes and the Christmas look. */
 :root { --ui-card: #fff; --ui-line: #e3e0d9; --ui-ink: #21283b; --season-red: #c8161f; --season-gold: #d4a017; --season-green: #0f7a3a; }
 html[data-theme="dark"] { --ui-card: #192033; --ui-line: #313a50; --ui-ink: #eef0f4; }
-html[data-theme="dark"] { background: #0f131d; }
-:where(html[data-theme="dark"]) body { background-color: #0f131d; color: #e6e8ee; }
 
 .brand-logo { position: relative; }
 .brand-dark { display: none !important; }
 html[data-theme="dark"] .brand-light { display: none !important; }
 html[data-theme="dark"] .brand-dark { display: block !important; }
-html[data-theme="dark"] .site-nav { background: rgba(15, 19, 29, 0.75); }
-html[data-theme="dark"] .site-nav.is-open { background: #0f131d; }
 html[data-theme="dark"] .nav-menu-button > span { background: #eef0f4; }
-html[data-theme="dark"] .particle-field { opacity: 0.3; }
-html[data-theme="dark"] { --press-card: #e9e7e2; }
 
 .display-settings { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 2147482500; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
 .settings-button { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--ui-line); background: var(--ui-card); color: var(--ui-ink); font-size: 20px; cursor: pointer; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2); }

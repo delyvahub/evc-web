@@ -1,10 +1,10 @@
 import { EnterOnLoad } from '@/components/motion/EnterOnLoad';
 import { PageShell } from '@/components/site/PageShell';
+import { LegalTerms } from '@/components/site/LegalTerms';
 import { SiteFooter } from '@/components/site/SiteFooter';
 import { SiteNav } from '@/components/site/SiteNav';
 import { pageMetadata } from '@/lib/metadata';
 import { GetTheLatestGist2 } from '@/sections/privacy-policy/GetTheLatestGist2';
-import { PrivacyPolicyAndConditions } from '@/sections/privacy-policy/PrivacyPolicyAndConditions';
 import '@/styles/pages/privacy-policy.css';
 
 export const metadata = pageMetadata({
@@ -47,7 +47,7 @@ export default function PrivacyPolicyPage() {
         </EnterOnLoad>
       </div>
       <div className="evc-rbgjhe-container hidden-10xv86z hidden-1p9e3wr hidden-1919alp" />
-      <PrivacyPolicyAndConditions />
+      <LegalTerms />
       <GetTheLatestGist2 />
       <div className="ssr-variant hidden-1gevu6f hidden-1919alp">
         <div className="evc-1jwmr4d-container">

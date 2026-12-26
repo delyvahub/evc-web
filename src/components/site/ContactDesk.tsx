@@ -11,6 +11,8 @@ const CHANNELS = [
 
 const TOPICS = ['Buy land', 'Book an inspection', 'Invest', 'Something else'];
 
+const STEPS = ['Topic', 'Your details', 'Message'];
+
 const OFFICES = [
   { city: 'Ilorin', address: 'Plot 7A, Adelodun Road, Bodunde Street Flower Garden G.R.A, Ilorin.', map: '8.499050578817483,4.584398437218385' },
   { city: 'Ibadan', address: 'Plot 11, Oluyoro Avenue, Off Awolowo Rd, Bodija, Ibadan, Oyo State.', map: 'Oluyoro Avenue, Bodija, Ibadan' }
@@ -21,11 +23,21 @@ export function ContactDesk() {
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
   const [office, setOffice] = useState(0);
   const current = OFFICES[office]!;
+  const [step, setStep] = useState(0);
+  const last = step === STEPS.length - 1;
 
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (status === 'loading') return;
-    const data = new FormData(event.currentTarget);
+    const form = event.currentTarget;
+    // Only the step on screen is checked, so a hidden field never blocks the button silently.
+    const fields = form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>(`[data-step="${step}"] :is(input, textarea)`);
+    if (![...fields].every((el) => el.reportValidity())) return;
+    if (!last) {
+      setStep(step + 1);
+      return;
+    }
+    const data = new FormData(form);
     const field = (name: string) => String(data.get(name) ?? '').trim();
     setStatus('loading');
     try {
@@ -36,6 +48,7 @@ export function ContactDesk() {
         source: 'contact'
       });
       setStatus('success');
+      setStep(0);
     } catch {
       setStatus('error');
     }
@@ -75,43 +88,63 @@ export function ContactDesk() {
               </button>
             </div>
           ) : (
-            <form onSubmit={onSubmit}>
+            <form onSubmit={onSubmit} noValidate>
               <h2>Send a message</h2>
-              <fieldset>
-                <legend>What is it about?</legend>
-                {TOPICS.map((item) => (
-                  <label key={item} className="desk-topic">
-                    <input type="radio" name="topic" checked={topic === item} onChange={() => setTopic(item)} />
-                    <span>{item}</span>
-                  </label>
+              <ol className="desk-steps">
+                {STEPS.map((name, i) => (
+                  <li key={name} data-done={i <= step || undefined} aria-current={i === step ? 'step' : undefined}>
+                    {name}
+                  </li>
                 ))}
-              </fieldset>
-              <div className="desk-row">
+              </ol>
+              <div className="desk-step" data-step="0" hidden={step !== 0}>
+                <fieldset>
+                  <legend>What is it about?</legend>
+                  {TOPICS.map((item) => (
+                    <label key={item} className="desk-topic">
+                      <input type="radio" name="topic" checked={topic === item} onChange={() => setTopic(item)} />
+                      <span>{item}</span>
+                    </label>
+                  ))}
+                </fieldset>
+              </div>
+              <div className="desk-step" data-step="1" hidden={step !== 1}>
+                <div className="desk-row">
+                  <label>
+                    Name
+                    <input name="name" autoComplete="name" required />
+                  </label>
+                  <label>
+                    Phone (optional)
+                    <input name="phone" type="tel" autoComplete="tel" />
+                  </label>
+                </div>
                 <label>
-                  Name
-                  <input name="name" autoComplete="name" required />
-                </label>
-                <label>
-                  Phone (optional)
-                  <input name="phone" type="tel" autoComplete="tel" />
+                  Email
+                  <input name="email" type="email" autoComplete="email" required />
                 </label>
               </div>
-              <label>
-                Email
-                <input name="email" type="email" autoComplete="email" required />
-              </label>
-              <label>
-                Message
-                <textarea name="message" rows={4} required />
-              </label>
+              <div className="desk-step" data-step="2" hidden={step !== 2}>
+                <label>
+                  Message
+                  <textarea name="message" rows={4} required />
+                </label>
+              </div>
               {status === 'error' ? (
                 <p className="desk-error" role="alert">
                   Your message did not send. Try again, or email contact@evcng.com.
                 </p>
               ) : null}
-              <button type="submit" disabled={status === 'loading'}>
-                {status === 'loading' ? 'Sending...' : 'Send message'}
-              </button>
+              <div className="desk-nav">
+                {step > 0 ? (
+                  <button type="button" className="desk-back" onClick={() => setStep(step - 1)}>
+                    Back
+                  </button>
+                ) : null}
+                <button type="submit" disabled={status === 'loading'}>
+                  {!last ? 'Continue' : status === 'loading' ? 'Sending...' : 'Send message'}
+                </button>
+              </div>
             </form>
           )}
         </div>

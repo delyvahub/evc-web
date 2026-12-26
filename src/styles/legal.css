@@ -1,0 +1,30 @@
+/* Privacy and terms page (components/site/LegalTerms.tsx). */
+.legal { --l-ink: #1b2238; --l-soft: #444c60; --l-panel: #ffffff; --l-line: rgba(27, 34, 56, 0.14); width: min(100% - 40px, 1120px); margin: 0 auto; padding: 56px 0 80px; color: var(--l-ink); font-family: Inter, sans-serif; box-sizing: border-box; text-align: left; }
+html[data-theme="dark"] .legal { --l-ink: #f3ede1; --l-soft: #b9c0d0; --l-panel: #111728; --l-line: #2a3557; }
+.legal * { box-sizing: border-box; }
+.legal h1, .legal h2, .legal p, .legal ul { margin: 0; padding: 0; }
+.legal-head h1 { font-size: clamp(40px, 6vw, 76px); line-height: 1.04; letter-spacing: -0.03em; max-width: 14ch; }
+.legal-head em { font-style: normal; color: #f57f25; }
+.legal-head p { margin-top: 20px; max-width: 46ch; font-size: 18px; line-height: 1.55; color: var(--l-soft); }
+.legal-body { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 64px; margin-top: 56px; align-items: start; }
+.legal-toc { position: sticky; top: 110px; }
+.legal-toc h2 { margin-bottom: 12px; font-size: 14px; }
+.legal-toc ul { list-style: none; }
+.legal-toc a { display: block; padding: 8px 0 8px 14px; border-left: 2px solid var(--l-line); font-size: 14px; line-height: 1.35; color: var(--l-soft); text-decoration: none; }
+.legal-toc a:is(:hover, :focus-visible) { border-color: #f57f25; color: var(--l-ink); }
+.legal article { background: var(--l-panel); border-radius: 24px; padding: 48px; }
+.legal section { scroll-margin-top: 110px; }
+.legal section + section { margin-top: 40px; }
+.legal article h2 { margin-bottom: 10px; font-size: 22px; line-height: 1.25; }
+.legal article p { max-width: 66ch; font-size: 16px; line-height: 1.7; color: var(--l-soft); }
+.legal-contact { margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--l-line); }
+.legal-contact a { display: inline-block; margin-top: 16px; padding: 14px 24px; border-radius: 40px; background: #f57f25; color: #06070a; font-weight: 700; text-decoration: none; }
+.legal-contact a:active { transform: translateY(1px); }
+@media (max-width: 860px) {
+  .legal { width: calc(100% - 28px); padding: 32px 0 56px; }
+  .legal-body { grid-template-columns: minmax(0, 1fr); gap: 24px; margin-top: 32px; }
+  .legal-toc { position: static; }
+  .legal-toc ul { display: flex; flex-wrap: wrap; gap: 8px; }
+  .legal-toc a { padding: 10px 14px; border: 1px solid var(--l-line); border-radius: 40px; }
+  .legal article { padding: 28px 20px; }
+}

@@ -230,7 +230,7 @@ function ProjectLinks({ variant, images }: { variant: string; images?: boolean }
           </div>
           {images ? (
             <div className={item.image}>
-              <CoverImage src="/images/3wp7dapBivAMOAGvQrSPvyenQ.png" width={99} height={150} />
+              <CoverImage src="/images/evc-door-icon.png" width={99} height={150} />
             </div>
           ) : null}
         </div>

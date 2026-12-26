@@ -65,3 +65,28 @@ html:not([data-theme="dark"]) .estate--capital-gardens { --e-line: rgba(15, 107,
 html:not([data-theme="dark"]) .estate--grandville { --e-line: rgba(26, 76, 156, 0.24); }
 .estate-card { background: var(--e-card, #111728); }
 .estate-card-image::after { background: linear-gradient(transparent, var(--e-card, #111728)); }
+/* Banner slides (components/site/EstateBanners.tsx): sized in cqw so each scales like a picture. */
+.bn { container-type: inline-size; position: relative; width: 100%; aspect-ratio: 1920 / 1003; overflow: hidden; --bn-main: #0f4d1f; --bn-line: #fbb501; --bn-wash: #fbb501; }
+.estate--grandville .bn { --bn-main: #0c1f44; --bn-line: #f58220; --bn-wash: #f58220; }
+.bn-grid { position: absolute; inset: 0; display: grid; color: #1b2236; font-family: Poppins, Inter, sans-serif; text-align: center; }
+.bn-cover { grid-template-columns: 25% 25% 50%; }
+.bn-split { grid-template-columns: 55% 45%; }
+.bn p, .bn ul { margin: 0; padding: 0; }
+.bn-brand, .bn-photo { min-width: 0; min-height: 0; background-size: cover; background-position: center; }
+.bn-brand { display: flex; flex-direction: column; align-items: center; gap: 1cqw; padding: 4cqw 1.5cqw 2.5cqw; }
+.bn-brand img { width: 18cqw; margin-bottom: auto; }
+.bn-tag { padding: 0.5cqw 1.2cqw; border: 0.15cqw solid var(--bn-line); border-radius: 4cqw; background: rgba(0, 0, 0, 0.45); color: #fff; font-size: 1.25cqw; font-weight: 600; white-space: nowrap; }
+.bn-photo { display: flex; align-items: flex-start; }
+.bn-photo p { padding: 6cqw 2cqw 1cqw; border-bottom: 0.3cqw solid var(--bn-line); margin-left: 0; font-size: 2.4cqw; font-weight: 700; line-height: 1.2; text-align: left; }
+.bn-offer { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.2cqw; padding: 2cqw 6.5cqw; background: linear-gradient(#5fb2df 0%, #b9e0fb 55%, #3b4658 88%, #111318 100%); }
+.bn-offer img { width: 11cqw; }
+.bn-heading { font-size: 3cqw; font-style: italic; font-weight: 600; line-height: 1.15; }
+.bn-pill { width: 100%; max-width: 38cqw; padding: 1cqw 1cqw; border: 0.2cqw solid var(--bn-line); border-radius: 4cqw; background: linear-gradient(var(--bn-main), #05070c); color: #fff; font-size: 2cqw; font-weight: 700; }
+.bn-chips { display: flex; gap: 0.5cqw; }
+.bn-chips span { padding: 0.8cqw 2.4cqw; border: 0.2cqw solid #fff; border-radius: 2cqw; background: #111318; color: #fff; font-size: 1.8cqw; font-weight: 700; }
+.bn-kicker { margin-top: 0.8cqw !important; color: #fff; font-size: 1.3cqw; font-weight: 700; letter-spacing: 0.3em; text-transform: uppercase; }
+.bn-features { display: flex; justify-content: center; gap: 1.6cqw; list-style: none; color: #fff; font-size: 1.05cqw; font-weight: 600; text-transform: uppercase; }
+.bn-features li::before { content: ""; display: block; width: 0.8cqw; height: 0.8cqw; margin: 0 auto 0.4cqw; background: var(--bn-line); }
+.bn-split .bn-offer { background: linear-gradient(#cfe6fb, #7cc0e8 70%, #2b3446); }
+.bn-note { color: #fff; font-size: 1.2cqw; }
+.estate-slider { position: relative; aspect-ratio: 1920 / 1003; overflow: hidden; border-radius: 20px; }

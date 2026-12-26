@@ -1,5 +1,6 @@
 import { getPropertiesBySlugs, type EstateProperty } from '@/data/properties';
-import { Img } from './Img';
+import { Slideshow } from '@/components/motion/Slideshow';
+import { estateBanners } from './EstateBanners';
 import { EstateCard } from './NewEstates';
 import { SiteLink } from './SiteLink';
 
@@ -18,7 +19,6 @@ function List({ title, items }: { title: string; items: string[] }) {
 
 /** A project page built from the property data. */
 export function EstatePage({ property }: { property: EstateProperty }) {
-  const [lead, ...gallery] = property.galleryImages;
   return (
     <div className={`estate estate--${property.slug}`}>
       <SiteLink className="estate-back" href="/portfolio">
@@ -40,15 +40,10 @@ export function EstatePage({ property }: { property: EstateProperty }) {
         </div>
       </header>
 
-      <div className="estate-gallery">
-        <div className="estate-lead">
-          <Img src={lead!} width={1800} height={1100} sizes="(max-width: 1120px) 100vw, 1120px" alt={property.name} lazy={false} />
-        </div>
-        {gallery.map((src) => (
-          <div key={src}>
-            <Img src={src} width={900} height={600} sizes="(max-width: 767px) 100vw, 373px" alt={property.name} />
-          </div>
-        ))}
+      <div className="estate-slider">
+        <Slideshow perView={1} gap={10} startFrom={0}>
+          {estateBanners(property.slug)}
+        </Slideshow>
       </div>
 
       <div className="estate-actions">

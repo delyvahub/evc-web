@@ -1,4 +1,6 @@
 import { EnterOnLoad } from '@/components/motion/EnterOnLoad';
+import { ProjectGallery } from '@/components/site/ProjectGallery';
+import '@/styles/estate.css';
 import { PageShell } from '@/components/site/PageShell';
 import { SiteFooter } from '@/components/site/SiteFooter';
 import { SiteNav } from '@/components/site/SiteNav';
@@ -42,6 +44,7 @@ export default function AlmondGardenPage() {
       </div>
       <Media />
       <AffordabilityHasANew2 />
+      <ProjectGallery slug="almond-garden" />
       <GetTheLatestGist2 />
       <div className="evc-1c6q55y-container">
         <div className="ssr-variant hidden-1eqehmd hidden-153uqbc">

@@ -1,4 +1,6 @@
 import { EnterOnLoad } from '@/components/motion/EnterOnLoad';
+import { NewEstates } from '@/components/site/NewEstates';
+import '@/styles/estate.css';
 import { PageShell } from '@/components/site/PageShell';
 import { SiteFooter } from '@/components/site/SiteFooter';
 import { SiteNav } from '@/components/site/SiteNav';
@@ -41,6 +43,7 @@ export default function BuyLandPage() {
         </EnterOnLoad>
       </div>
       <OwnLandedProperties />
+      <NewEstates />
       <SoldOutProjects2 />
       <GetTheLatestGist2 />
       <div className="ssr-variant hidden-12igxpu hidden-1nsfbez">

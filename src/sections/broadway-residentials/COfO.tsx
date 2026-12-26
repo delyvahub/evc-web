@@ -13,9 +13,9 @@ export function COfO() {
           <div className="ssr-variant hidden-auq9s0">
             <div className="evc-17l7gwu" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-199">
-                {"Room & Parlor Studio Apartment   —    ₦18 Million"}
+                {"Room & Parlor Studio Apartment   —    ₦25 Million"}
                 <br className="evc-text" />
-                {"2 Bedroom Flat                                —    ₦35 Million"}
+                {"2 Bedroom Flat                                —    ₦45 Million"}
                 <br className="evc-text" />
                 {"3 Bedroom Flat                                —    ₦40 Million"}
               </p>
@@ -36,14 +36,14 @@ export function COfO() {
                 <span className="evc-text t-202">
                   Studio Apartment
                 </span>
-                {"    —    ₦18 Million"}
+                {"    —    ₦25 Million"}
               </p>
               <p className="evc-text t-199">
                 <br className="evc-text" />
                 <span className="evc-text t-202">
                   {"2 Bedroom Flat "}
                 </span>
-                {"       —    ₦35 Million"}
+                {"       —    ₦45 Million"}
               </p>
               <p className="evc-text t-199">
                 <br className="evc-text" />

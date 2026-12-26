@@ -67,21 +67,21 @@ export function TheProvidenceMoniyaIbadan() {
           <div className="ssr-variant hidden-azke1s hidden-bdd1pn">
             <div className="evc-r4u7ko" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-185">
-                ₦3,000,000
+                ₦4,800,000
               </h4>
             </div>
           </div>
           <div className="ssr-variant hidden-1df5za8 hidden-1ibz9wx hidden-bdd1pn">
             <div className="evc-r4u7ko" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-186">
-                ₦3,000,000
+                ₦4,800,000
               </h4>
             </div>
           </div>
           <div className="ssr-variant hidden-azke1s hidden-1df5za8 hidden-1ibz9wx">
             <div className="evc-r4u7ko" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-187">
-                ₦3,000,000
+                ₦4,800,000
               </h4>
             </div>
           </div>

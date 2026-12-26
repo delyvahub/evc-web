@@ -12,11 +12,11 @@ export function COfOIn() {
         <div className="evc-8pp2dh" data-border="true">
           <div className="evc-1m54pq3" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-125">
-              {"150 SQM — ₦650,000"}
+              {"150 SQM — ₦750,000"}
               <br className="evc-text" />
-              {"300 SQM — ₦1,300,000"}
+              {"300 SQM — ₦1,500,000"}
               <br className="evc-text" />
-              {"500 SQM — ₦1,800,000"}
+              {"500 SQM — ₦2,500,000"}
             </p>
             <p className="evc-text t-125">
               <br className="evc-text trailing-break" />
@@ -38,11 +38,11 @@ export function COfOIn() {
         <div className="evc-qowckp" data-border="true">
           <div className="evc-1dp1k1z" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-125">
-              {"150 SQM — ₦3,900,000"}
+              {"150 SQM — ₦4,500,000"}
               <br className="evc-text" />
-              {"300 SQM — ₦7,800,000"}
+              {"300 SQM — ₦9,000,000"}
               <br className="evc-text" />
-              {"500 SQM — ₦10,800,000"}
+              {"500 SQM — ₦15,000,000"}
             </p>
             <p className="evc-text t-125">
               <br className="evc-text trailing-break" />

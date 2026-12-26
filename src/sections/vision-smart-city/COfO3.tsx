@@ -1,3 +1,4 @@
+import { galleryOf } from '@/data/properties';
 import { Slideshow } from '@/components/motion/Slideshow';
 import { CoverImage } from '@/components/site/Img';
 import { COfO2 } from './COfO2';
@@ -9,16 +10,12 @@ export function COfO3() {
       <VisionSmartCityPhase />
       <div className="evc-mx26c0">
         <div className="evc-1xl6602-container">
-          <Slideshow perView={1} gap={10} startFrom={2}>
-            <div className="evc-19puj6x">
-              <CoverImage src="/images/BGwA7NSi2t9fhyan2qNdQNdcN7o.png" width={1641} height={862} sizes="(min-width: 1400px) 975px, (min-width: 1200px) and (max-width: 1399.98px) 975px, (min-width: 768px) and (max-width: 1199.98px) 975px, (max-width: 767.98px) 975px" />
-            </div>
-            <div className="evc-1g4vzxk">
-              <CoverImage src="/images/BGwA7NSi2t9fhyan2qNdQNdcN7o.png" width={1641} height={862} sizes="(min-width: 1400px) 975px, (min-width: 1200px) and (max-width: 1399.98px) 975px, (min-width: 768px) and (max-width: 1199.98px) 975px, (max-width: 767.98px) 975px" />
-            </div>
-            <div className="evc-bvpp41">
-              <CoverImage src="/images/BGwA7NSi2t9fhyan2qNdQNdcN7o.png" width={1641} height={862} sizes="(min-width: 1400px) 975px, (min-width: 1200px) and (max-width: 1399.98px) 975px, (min-width: 768px) and (max-width: 1199.98px) 975px, (max-width: 767.98px) 975px" />
-            </div>
+          <Slideshow perView={1} gap={10} startFrom={0}>
+            {galleryOf('vision-smart-city').map((src) => (
+              <div className="evc-1eom8v9" key={src} style={{ position: 'relative' }}>
+                <CoverImage src={src} width={1600} height={1000} sizes="975px" fit="contain" />
+              </div>
+            ))}
           </Slideshow>
         </div>
       </div>

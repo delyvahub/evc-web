@@ -1,4 +1,6 @@
 import { EnterOnLoad } from '@/components/motion/EnterOnLoad';
+import { NewEstates } from '@/components/site/NewEstates';
+import '@/styles/estate.css';
 import { PageShell } from '@/components/site/PageShell';
 import { SiteFooter } from '@/components/site/SiteFooter';
 import { SiteNav } from '@/components/site/SiteNav';
@@ -58,6 +60,7 @@ export default function HomePage() {
       <div className="evc-7ljec-container hidden-hhj99y hidden-6sf1v9 hidden-1atk43w" />
       <ConnectingYouToPremium3 />
       <AtEVCWeBelieve />
+      <NewEstates />
       <StartYourRealEstate />
       <TrustedByLuxuryOwners />
       <WeMadeTheNews />

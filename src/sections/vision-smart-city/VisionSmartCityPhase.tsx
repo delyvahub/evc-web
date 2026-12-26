@@ -67,21 +67,21 @@ export function VisionSmartCityPhase() {
           <div className="ssr-variant hidden-1rjm8xe hidden-1rs4xjl">
             <div className="evc-ut4sm9" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-110">
-                ₦2,400,000
+                ₦4,800,000
               </h4>
             </div>
           </div>
           <div className="ssr-variant hidden-1vb9x0f hidden-17326pw hidden-1rs4xjl">
             <div className="evc-ut4sm9" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-112">
-                ₦2,400,000
+                ₦4,800,000
               </h4>
             </div>
           </div>
           <div className="ssr-variant hidden-1rjm8xe hidden-1vb9x0f hidden-17326pw">
             <div className="evc-ut4sm9" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-111">
-                ₦2,400,000
+                ₦4,800,000
               </h4>
             </div>
           </div>

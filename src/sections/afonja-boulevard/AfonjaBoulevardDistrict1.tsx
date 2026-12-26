@@ -67,21 +67,21 @@ export function AfonjaBoulevardDistrict1() {
           <div className="ssr-variant hidden-140t1n1 hidden-fd8f64">
             <div className="evc-a03i09" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-110">
-                ₦1,800,000
+                ₦2,500,000
               </h4>
             </div>
           </div>
           <div className="ssr-variant hidden-1p16enn hidden-fd8f64 hidden-ltaj9u">
             <div className="evc-a03i09" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-111">
-                ₦1,800,000
+                ₦2,500,000
               </h4>
             </div>
           </div>
           <div className="ssr-variant hidden-1p16enn hidden-140t1n1 hidden-ltaj9u">
             <div className="evc-a03i09" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-112">
-                ₦1,800,000
+                ₦2,500,000
               </h4>
             </div>
           </div>

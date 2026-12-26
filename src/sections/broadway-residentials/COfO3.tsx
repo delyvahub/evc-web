@@ -1,3 +1,4 @@
+import { galleryOf } from '@/data/properties';
 import { Slideshow } from '@/components/motion/Slideshow';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
@@ -63,21 +64,21 @@ export function COfO3() {
             <div className="ssr-variant hidden-1nqb9nv hidden-auq9s0">
               <div className="evc-10e5gpm" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-185">
-                  ₦35,000,000
+                  ₦25,000,000
                 </h4>
               </div>
             </div>
             <div className="ssr-variant hidden-ks9wof hidden-az4c1j hidden-auq9s0">
               <div className="evc-10e5gpm" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-186">
-                  ₦35,000,000
+                  ₦25,000,000
                 </h4>
               </div>
             </div>
             <div className="ssr-variant hidden-1nqb9nv hidden-ks9wof hidden-az4c1j">
               <div className="evc-10e5gpm" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-187">
-                  ₦35,000,000
+                  ₦25,000,000
                 </h4>
               </div>
             </div>
@@ -91,16 +92,12 @@ export function COfO3() {
       </div>
       <div className="evc-11k80wr">
         <div className="evc-1lgfvr3-container">
-          <Slideshow perView={1} gap={10} startFrom={2}>
-            <div className="evc-1r553rw">
-              <CoverImage src="/images/RbQbI6tcH466lV1Ac7bijsLVw.png" width={512} height={349} />
-            </div>
-            <div className="evc-1v9wfuz">
-              <CoverImage src="/images/SCUdBotjsyVdBgyySJI0ucFu1Y.png" width={2859} height={1501} sizes="(min-width: 1400px) 975px, (min-width: 1200px) and (max-width: 1399.98px) 975px, (min-width: 768px) and (max-width: 1199.98px) 975px, (max-width: 767.98px) 975px" />
-            </div>
-            <div className="evc-1k7moi6">
-              <CoverImage src="/images/BGwA7NSi2t9fhyan2qNdQNdcN7o.png" width={1641} height={862} sizes="(min-width: 1400px) 975px, (min-width: 1200px) and (max-width: 1399.98px) 975px, (min-width: 768px) and (max-width: 1199.98px) 975px, (max-width: 767.98px) 975px" />
-            </div>
+          <Slideshow perView={1} gap={10} startFrom={0}>
+            {galleryOf('broadway-residentials').map((src) => (
+              <div className="evc-1eom8v9" key={src} style={{ position: 'relative' }}>
+                <CoverImage src={src} width={1600} height={1000} sizes="975px" fit="contain" />
+              </div>
+            ))}
           </Slideshow>
         </div>
       </div>

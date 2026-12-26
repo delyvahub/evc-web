@@ -67,21 +67,21 @@ export function EdenCrest() {
           <div className="ssr-variant hidden-1kouaeg hidden-10glwj1">
             <div className="evc-1kwcers" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-185">
-                ₦3,500,000
+                ₦4,800,000
               </h4>
             </div>
           </div>
           <div className="ssr-variant hidden-87mgv3 hidden-1c8ej37 hidden-10glwj1">
             <div className="evc-1kwcers" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-186">
-                ₦3,500,000
+                ₦4,800,000
               </h4>
             </div>
           </div>
           <div className="ssr-variant hidden-87mgv3 hidden-1kouaeg hidden-1c8ej37">
             <div className="evc-1kwcers" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-187">
-                ₦3,500,000
+                ₦4,800,000
               </h4>
             </div>
           </div>

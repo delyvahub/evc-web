@@ -1,4 +1,6 @@
 import { EnterOnLoad } from '@/components/motion/EnterOnLoad';
+import { ProjectGallery } from '@/components/site/ProjectGallery';
+import '@/styles/estate.css';
 import { PageShell } from '@/components/site/PageShell';
 import { SiteFooter } from '@/components/site/SiteFooter';
 import { SiteNav } from '@/components/site/SiteNav';
@@ -42,6 +44,7 @@ export default function TheCastlePage() {
       </div>
       <Media />
       <WelcomeToARedefined3 />
+      <ProjectGallery slug="the-castle" />
       <GetTheLatestGist2 />
       <div className="evc-123kk2m-container">
         <div className="ssr-variant hidden-1c4jcr6 hidden-khi3yt">

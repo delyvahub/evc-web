@@ -1,4 +1,6 @@
 import { EnterOnLoad } from '@/components/motion/EnterOnLoad';
+import { NewEstates } from '@/components/site/NewEstates';
+import '@/styles/estate.css';
 import { PageShell } from '@/components/site/PageShell';
 import { SiteFooter } from '@/components/site/SiteFooter';
 import { SiteNav } from '@/components/site/SiteNav';
@@ -47,6 +49,7 @@ export default function PortfolioPage() {
         </EnterOnLoad>
       </div>
       <EXPLOREOURPORTFOLIO />
+      <NewEstates />
       <EdenCrest2 />
       <StartYourRealEstate />
       <TrustedByLuxuryOwners />

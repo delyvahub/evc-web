@@ -1,4 +1,6 @@
 import { EnterOnLoad } from '@/components/motion/EnterOnLoad';
+import { ProjectGallery } from '@/components/site/ProjectGallery';
+import '@/styles/estate.css';
 import { PageShell } from '@/components/site/PageShell';
 import { SiteFooter } from '@/components/site/SiteFooter';
 import { SiteNav } from '@/components/site/SiteNav';
@@ -42,6 +44,7 @@ export default function RiyadhTechCityPage() {
       </div>
       <Media />
       <Block1stSmartCityIn2 />
+      <ProjectGallery slug="riyadh-tech-city" />
       <GetTheLatestGist2 />
       <div className="evc-1ka5q9l-container">
         <div className="ssr-variant hidden-11rhpkd hidden-1sd4fw8">

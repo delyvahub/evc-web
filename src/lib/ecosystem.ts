@@ -7,6 +7,8 @@ export interface EvcWebProjectSummary {
 }
 
 export const EVC_WEB_PROJECTS: readonly EvcWebProjectSummary[] = [
+  { slug: 'capital-gardens', name: 'Capital Gardens', path: '/capital-gardens' },
+  { slug: 'grandville', name: 'Grandville Estate', path: '/grandville' },
   { slug: 'broadway-residentials', name: 'Broadway Residentials', path: '/broadway-residentials' },
   { slug: 'eden-crest', name: 'Eden Crest', path: '/eden-crest' },
   { slug: 'riyadh-golf-city', name: 'Riyadh Golf City', path: '/riyadh-golf-city' },

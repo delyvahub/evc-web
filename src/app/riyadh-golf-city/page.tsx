@@ -1,4 +1,6 @@
 import { EnterOnLoad } from '@/components/motion/EnterOnLoad';
+import { ProjectGallery } from '@/components/site/ProjectGallery';
+import '@/styles/estate.css';
 import { PageShell } from '@/components/site/PageShell';
 import { SiteFooter } from '@/components/site/SiteFooter';
 import { SiteNav } from '@/components/site/SiteNav';
@@ -42,6 +44,7 @@ export default function RiyadhGolfCityPage() {
       </div>
       <Media />
       <ExploreASymphonyOf2 />
+      <ProjectGallery slug="riyadh-golf-city" />
       <GetTheLatestGist2 />
       <div className="evc-14h4z7n-container">
         <div className="ssr-variant hidden-1o9g8q hidden-1ng2u5w">

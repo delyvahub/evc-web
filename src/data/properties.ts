@@ -39,6 +39,7 @@ export interface EstateProperty {
   relatedSlugs: string[];
   hasMap?: boolean;
   hasNewsletter?: boolean;
+  brochure?: string;
 }
 
 const STANDARD_PROVIDENCE_DOCS = [
@@ -62,6 +63,145 @@ const STANDARD_ESTATE_FEATURES = [
 ];
 
 export const PROPERTIES: EstateProperty[] = [
+  // ===================== ABUJA ESTATES (data-driven pages: components/site/EstatePage) =====================
+  {
+    "slug": "capital-gardens",
+    "name": "Capital Gardens",
+    "template": "standard",
+    "status": "Available",
+    "category": "Land",
+    "tagline": "Own your ground. Grow your future.",
+    "location": "Kuje, Abuja, FCT",
+    "shortLocation": "Kuje, Abuja",
+    "titleDocument": "Area Council R of O",
+    "priceHighlight": "₦4,050,000",
+    "priceUnit": "Per 300 SQM",
+    "cardSummary": "Planned residential plots in Kuje, Abuja, where the ambition of the city meets the calm of green living.",
+    "cardHighlights": [
+      "Kuje, Abuja, FCT",
+      "300, 450 and 600 SQM plots",
+      "30% initial deposit"
+    ],
+    "descriptionParagraphs": [
+      "Capital Gardens is a new land development by EVC in Kuje, Abuja. It is planned for homes and long-term investment, with a road network, drainage, power and street lights, a gate house and perimeter fencing, set among green spaces.",
+      "Made for Nigerians at home and abroad who want land they can build on and grow with."
+    ],
+    "locationDescription": [
+      "Kuje is one of the six Area Councils of the FCT, to the south-west of the city centre. Its open land and growing residential districts make it a natural place to build a home within reach of the capital.",
+      "Reference points around the Kuje axis include Nnamdi Azikiwe International Airport, Kuje Main Market, Almat Farms and Centenary City."
+    ],
+    "features": [
+      "Gate House",
+      "24-Hour Security",
+      "Perimeter Fencing",
+      "Road Network",
+      "Power and Street Lights",
+      "Efficient Drainage",
+      "Green Spaces",
+      "Commercial Area",
+      "Recreational Centres"
+    ],
+    "paymentPlanGroups": [
+      {
+        "label": "Plot prices",
+        "items": [
+          "300 SQM — ₦4,050,000",
+          "450 SQM — ₦6,075,000",
+          "600 SQM — ₦8,000,000"
+        ],
+        "initialDeposit": "30% initial deposit, balance over 3 months"
+      },
+      {
+        "label": "Outright, 5% off",
+        "items": [
+          "300 SQM — ₦3,847,500",
+          "450 SQM — ₦5,771,250",
+          "600 SQM — ₦7,600,000"
+        ]
+      }
+    ],
+    "heroImage": "/images/estates/capital-gardens/gate.jpg",
+    "cardImage": "/images/estates/capital-gardens/gate.jpg",
+    galleryImages: ['/images/estates/capital-gardens/gate.jpg', '/images/estates/capital-gardens/street.jpg', '/images/estates/capital-gardens/aerial.jpg', '/images/FpbAiiHc6SRnQoorGDVdhhixGHc.jpeg'],
+    "relatedSlugs": [
+      "grandville",
+      "eden-crest",
+      "afonja-boulevard"
+    ],
+    "brochure": "/brochures/capital-gardens.pdf"
+  },
+  {
+    "slug": "grandville",
+    "name": "Grandville Estate",
+    "template": "standard",
+    "status": "Available",
+    "category": "Land",
+    "tagline": "Live inspired. Own in Idu.",
+    "location": "Idu, Abuja, FCT",
+    "shortLocation": "Idu, Abuja",
+    "titleDocument": "FCDA Approved",
+    "priceHighlight": "₦18,500,000",
+    "priceUnit": "Semi-detached plot, pre-launch",
+    "cardSummary": "Planned residential plots in Idu, Abuja, by EVC in collaboration with the National Gallery of Art.",
+    "cardHighlights": [
+      "Idu, Abuja, FCT",
+      "Semi-detached and fully detached plots",
+      "FCDA approved"
+    ],
+    "descriptionParagraphs": [
+      "Grandville Estate is a planned residential community in Idu, Abuja, developed by EVC in collaboration with the National Gallery of Art, for smart investors and future homeowners.",
+      "Idu is one of the FCT’s fastest-developing industrial and infrastructure corridors. The estate has clearly demarcated plots and good access roads."
+    ],
+    "locationDescription": [
+      "Idu is where Abuja is moving next: a growth district driven by industry and transport, with easy access to the city centre.",
+      "Nearby: Idu Train Station, Idu Industrial Layout, Central Business District and NASENI."
+    ],
+    "features": [
+      "Demarcated Plots",
+      "Good Access Roads",
+      "Drainage Layout",
+      "Development Roadmap",
+      "Perimeter Security",
+      "FCDA Approved"
+    ],
+    "documents": [
+      "Contract of Sale",
+      "Payment Receipt",
+      "Deed of Assignment",
+      "Building Plan",
+      "Building Permit",
+      "Certificate of Allocation",
+      "Provisional Survey Plan"
+    ],
+    "paymentPlanGroups": [
+      {
+        "label": "Semi-detached duplex plot",
+        "items": [
+          "Pre-launch price — ₦18,500,000",
+          "Balance ₦12,650,000 over 6 months"
+        ],
+        "initialDeposit": "Initial Deposit of ₦5,850,000"
+      },
+      {
+        "label": "Fully detached duplex plot",
+        "items": [
+          "Pre-launch price — ₦28,250,000",
+          "Balance ₦19,475,000 over 6 months"
+        ],
+        "initialDeposit": "Initial Deposit of ₦8,775,000"
+      }
+    ],
+    "heroImage": "/images/estates/grandville/gate.jpg",
+    "cardImage": "/images/estates/grandville/gate.jpg",
+    galleryImages: ['/images/estates/grandville/gate.jpg', '/images/estates/grandville/station.jpg', '/images/estates/grandville/semi.jpg', '/images/estates/grandville/detached.jpg'],
+    "relatedSlugs": [
+      "capital-gardens",
+      "eden-crest",
+      "broadway-residentials"
+    ],
+    "brochure": "/brochures/grandville.pdf"
+  },
+
   // ===================== TEMPLATE B: STANDARD LAND ESTATES (8) =====================
   {
     slug: 'broadway-residentials',
@@ -73,7 +213,7 @@ export const PROPERTIES: EstateProperty[] = [
     location: 'Malete, Kwara State University.',
     shortLocation: 'Malete, Kwara State University',
     titleDocument: 'C of O',
-    priceHighlight: '₦35,000,000',
+    priceHighlight: '₦25,000,000',
     priceUnit: 'Room & Parlor Studio Apartment',
     cardSummary:
       'Where innovation meets elegance, where visionary design converge to create the ultimate urban lifestyle.',
@@ -109,8 +249,8 @@ export const PROPERTIES: EstateProperty[] = [
       {
         label: 'Building Sizes',
         items: [
-          'Room & Parlor Studio Apartment — ₦18 Million',
-          '2 Bedroom Flat — ₦35 Million',
+          'Room & Parlor Studio Apartment — ₦25 Million',
+          '2 Bedroom Flat — ₦45 Million',
           '3 Bedroom Flat — ₦40 Million'
         ],
         initialDeposit: 'Initial Deposit of ₦2M'
@@ -123,11 +263,7 @@ export const PROPERTIES: EstateProperty[] = [
     ],
     heroImage: '/images/RbQbI6tcH466lV1Ac7bijsLVw.png',
     cardImage: '/images/jYqc15Nu84m2ZoP6eOY7LowXOk.png',
-    galleryImages: [
-      '/images/RbQbI6tcH466lV1Ac7bijsLVw.png',
-      '/images/SCUdBotjsyVdBgyySJI0ucFu1Y.png',
-      '/images/BGwA7NSi2t9fhyan2qNdQNdcN7o.png'
-    ],
+    galleryImages: ['/images/SCUdBotjsyVdBgyySJI0ucFu1Y.png', '/images/P4ndptReiYenfDbbkHTUf9Mt4.jpeg', '/images/estates/broadway/studio.jpg', '/images/estates/broadway/two-bedroom.jpg'],
     relatedSlugs: ['afonja-boulevard', 'eden-crest', 'idera-farm-city']
   },
   {
@@ -140,7 +276,7 @@ export const PROPERTIES: EstateProperty[] = [
     location: 'Off Agbowa Ikosi, Ikorodu',
     shortLocation: 'Off Agbowa Ikosi, Ikorodu',
     titleDocument: 'C of O in View',
-    priceHighlight: '₦3,500,000',
+    priceHighlight: '₦4,800,000',
     priceUnit: 'Per 500 SQM',
     cardSummary:
       'A project that aims to re-awaken the heritage and excellence that Ikorodu is known for.',
@@ -175,21 +311,18 @@ export const PROPERTIES: EstateProperty[] = [
     paymentPlanGroups: [
       {
         label: 'IN SQUARE METERS',
-        items: ['300 SQM — ₦2,100,000', '500 SQM — ₦3,500,000', '1000 SQM — ₦7,000,000'],
+        items: ['300 SQM — ₦3,000,000', '500 SQM — ₦4,800,000', '1000 SQM — ₦9,600,000'],
         initialDeposit: 'Initial Deposit of ₦500K'
       },
       {
         label: 'IN ACRES',
-        items: ['300 SQM — ₦12,600,000', '450 SQM — ₦21,000,000', '600 SQM — ₦42,000,000'],
+        items: ['300 SQM — ₦18,000,000', '500 SQM — ₦28,800,000', '1000 SQM — ₦57,600,000'],
         initialDeposit: 'Initial Deposit of ₦2M'
       }
     ],
     heroImage: '/images/IkRFbDpoMDnpxsbQDOf9zBhK8EQ.png',
     cardImage: '/images/IkRFbDpoMDnpxsbQDOf9zBhK8EQ.png',
-    galleryImages: [
-      '/images/IkRFbDpoMDnpxsbQDOf9zBhK8EQ.png',
-      '/images/BGwA7NSi2t9fhyan2qNdQNdcN7o.png'
-    ],
+    galleryImages: ['/images/estates/eden-crest/gate.jpg', '/images/P4ndptReiYenfDbbkHTUf9Mt4.jpeg', '/images/v5zzfDLItaj4gx4tVGVG2oO5Pg4.jpeg'],
     relatedSlugs: ['afonja-boulevard', 'broadway-residentials', 'idera-farm-city']
   },
   {
@@ -252,11 +385,7 @@ export const PROPERTIES: EstateProperty[] = [
     ],
     heroImage: '/images/G9uTJ1zaMXb8x7hYRKfrQQlu8c.png',
     cardImage: '/images/KNIElSTrdisOJNKtbFfOZc4mzA.png',
-    galleryImages: [
-      '/images/G9uTJ1zaMXb8x7hYRKfrQQlu8c.png',
-      '/images/VDK01MkEvZA1IkIHmPx4ANwd4wk.jpg',
-      '/images/Y0eFfLFNqI6YRiKJCcCQbxn5LXo.png'
-    ],
+    galleryImages: ['/images/G9uTJ1zaMXb8x7hYRKfrQQlu8c.png', '/images/Y0eFfLFNqI6YRiKJCcCQbxn5LXo.png', '/images/VDK01MkEvZA1IkIHmPx4ANwd4wk.jpg'],
     relatedSlugs: ['afonja-boulevard', 'eden-crest', 'broadway-residentials']
   },
   {
@@ -270,7 +399,7 @@ export const PROPERTIES: EstateProperty[] = [
     location: 'Oke Oyi, Ilorin',
     shortLocation: 'Oke Oyi, Ilorin.',
     titleDocument: 'C of O in View',
-    priceHighlight: '₦1,800,000',
+    priceHighlight: '₦2,500,000',
     priceUnit: 'Per 500 SQM',
     cardSummary:
       'Where innovation meets elegance, where visionary design and cutting-edge technology converge to create the ultimate urban lifestyle.',
@@ -286,22 +415,18 @@ export const PROPERTIES: EstateProperty[] = [
     paymentPlanGroups: [
       {
         label: 'IN SQUARE METERS',
-        items: ['150 SQM — ₦650,000', '300 SQM — ₦1,300,000', '500 SQM — ₦1,800,000'],
+        items: ['150 SQM — ₦750,000', '300 SQM — ₦1,500,000', '500 SQM — ₦2,500,000'],
         initialDeposit: 'Initial Deposit of ₦200K'
       },
       {
         label: 'IN ACRES',
-        items: ['150 SQM — ₦3,900,000', '300 SQM — ₦7,800,000', '500 SQM — ₦10,800,000'],
+        items: ['150 SQM — ₦4,500,000', '300 SQM — ₦9,000,000', '500 SQM — ₦15,000,000'],
         initialDeposit: 'Initial Deposit of ₦1M'
       }
     ],
     heroImage: '/images/T6j9XjxzmbLmuO8ygeXmh8pJNEM.png',
     cardImage: '/images/ShZHFc2W5LjWZSqlOFseIXtCric.png',
-    galleryImages: [
-      '/images/T6j9XjxzmbLmuO8ygeXmh8pJNEM.png',
-      '/images/URuQUN3Khl75AzU41ugTUoKzyyw.png',
-      '/images/PfTboR90QwxSFW3ESmdQGcNOlp0.png'
-    ],
+    galleryImages: ['/images/T6j9XjxzmbLmuO8ygeXmh8pJNEM.png', '/images/P4ndptReiYenfDbbkHTUf9Mt4.jpeg', '/images/v6e2QGOukcBK33svqHyfV3yYQ8.jpeg'],
     relatedSlugs: ['alabata', 'broadway-residentials', 'idera-farm-city']
   },
   {
@@ -314,7 +439,7 @@ export const PROPERTIES: EstateProperty[] = [
     location: 'Moniya, Ibadan',
     shortLocation: 'Ibadan, Oyo State.',
     titleDocument: 'C of O in View',
-    priceHighlight: '₦3,000,000',
+    priceHighlight: '₦4,800,000',
     priceUnit: 'Per 600 SQM',
     cardSummary:
       'The providence is here to make that your envisioned future a reality. Welcome to comfort, welcome to THE PROVIDENCE',
@@ -331,18 +456,18 @@ export const PROPERTIES: EstateProperty[] = [
     paymentPlanGroups: [
       {
         label: 'IN SQUARE METERS',
-        items: ['300 SQM — ₦1,500,000', '450 SQM — ₦2,250,000', '600 SQM — ₦3,000,000'],
+        items: ['300 SQM — ₦2,400,000', '450 SQM — ₦3,600,000', '600 SQM — ₦4,800,000'],
         initialDeposit: 'Initial Deposit of ₦500K'
       },
       {
         label: 'IN ACRES',
-        items: ['300 SQM — ₦9,000,000', '450 SQM — ₦13,500,000', '600 SQM — ₦18,000,000'],
+        items: ['300 SQM — ₦14,400,000', '450 SQM — ₦21,600,000', '600 SQM — ₦28,800,000'],
         initialDeposit: 'Initial Deposit of ₦1M'
       }
     ],
     heroImage: '/images/dJ4DsaWLcjmQNZd18IOgK1IRCv4.png',
     cardImage: '/images/dJ4DsaWLcjmQNZd18IOgK1IRCv4.png',
-    galleryImages: ['/images/dJ4DsaWLcjmQNZd18IOgK1IRCv4.png', '/images/BGwA7NSi2t9fhyan2qNdQNdcN7o.png'],
+    galleryImages: ['/images/dJ4DsaWLcjmQNZd18IOgK1IRCv4.png', '/images/P4ndptReiYenfDbbkHTUf9Mt4.jpeg', '/images/FpbAiiHc6SRnQoorGDVdhhixGHc.jpeg'],
     relatedSlugs: ['omu-epe', 'alabata', 'broadway-residentials']
   },
   {
@@ -384,7 +509,7 @@ export const PROPERTIES: EstateProperty[] = [
     ],
     heroImage: '/images/95oFgmJhGUmueUW57ndCFE0pNBY.png',
     cardImage: '/images/95oFgmJhGUmueUW57ndCFE0pNBY.png',
-    galleryImages: ['/images/95oFgmJhGUmueUW57ndCFE0pNBY.png', '/images/BGwA7NSi2t9fhyan2qNdQNdcN7o.png'],
+    galleryImages: ['/images/95oFgmJhGUmueUW57ndCFE0pNBY.png', '/images/P4ndptReiYenfDbbkHTUf9Mt4.jpeg', '/images/OpsShYNmBQ6tq7N5rwHkddlrkhk.jpeg'],
     relatedSlugs: ['moniya', 'alabata', 'idera-farm-city']
   },
   {
@@ -426,7 +551,7 @@ export const PROPERTIES: EstateProperty[] = [
     ],
     heroImage: '/images/7ELlBAYBhgoR8q934aNaAmIOVaI.png',
     cardImage: '/images/7ELlBAYBhgoR8q934aNaAmIOVaI.png',
-    galleryImages: ['/images/7ELlBAYBhgoR8q934aNaAmIOVaI.png', '/images/BGwA7NSi2t9fhyan2qNdQNdcN7o.png'],
+    galleryImages: ['/images/7ELlBAYBhgoR8q934aNaAmIOVaI.png', '/images/P4ndptReiYenfDbbkHTUf9Mt4.jpeg', '/images/S9grLRzX6K5g1RDW7Zlp6ID1eyg.jpeg'],
     relatedSlugs: ['omu-epe', 'moniya', 'almond-garden']
   },
   {
@@ -440,7 +565,7 @@ export const PROPERTIES: EstateProperty[] = [
     location: 'Ido, Ibadan',
     shortLocation: 'Ido, Ibadan.',
     titleDocument: 'C of O',
-    priceHighlight: '₦2,400,000',
+    priceHighlight: '₦4,800,000',
     priceUnit: 'Per 600 SQM',
     cardSummary:
       'A project that aims to re-awaken the heritage and excellence that Ibadan is known for.',
@@ -456,18 +581,18 @@ export const PROPERTIES: EstateProperty[] = [
     paymentPlanGroups: [
       {
         label: 'IN SQUARE METERS',
-        items: ['300 SQM — ₦1,200,000', '450 SQM — ₦1,800,000', '600 SQM — ₦2,400,000'],
+        items: ['300 SQM — ₦2,400,000', '450 SQM — ₦3,600,000', '600 SQM — ₦4,800,000'],
         initialDeposit: 'Initial Deposit of ₦500K'
       },
       {
         label: 'IN ACRES',
-        items: ['300 SQM — ₦7,200,000', '450 SQM — ₦10,800,000', '600 SQM — ₦14,400,000'],
+        items: ['300 SQM — ₦14,400,000', '450 SQM — ₦21,600,000', '600 SQM — ₦28,800,000'],
         initialDeposit: 'Initial Deposit of ₦2M'
       }
     ],
     heroImage: '/images/AONfpWfc0Kh6HV9vx9KFwgjydxg.png',
     cardImage: '/images/5eqGm69BuZHVq1GCk7XxuBW9Ig.png',
-    galleryImages: ['/images/AONfpWfc0Kh6HV9vx9KFwgjydxg.png', '/images/BGwA7NSi2t9fhyan2qNdQNdcN7o.png'],
+    galleryImages: ['/images/estates/vision/gate.jpg', '/images/P4ndptReiYenfDbbkHTUf9Mt4.jpeg', '/images/KHwU499X9jvz1xFfrAuZiUftpc4.jpeg'],
     relatedSlugs: ['afonja-boulevard', 'eden-crest', 'broadway-residentials']
   },
 
@@ -500,7 +625,7 @@ export const PROPERTIES: EstateProperty[] = [
     ],
     heroImage: '/images/sl5PcJHaYEnJk65qJjnFbJQPwhM.png',
     cardImage: '/images/A6SUnqTWpzbAJ0GJd3yYXhPpUM.png',
-    galleryImages: ['/images/sl5PcJHaYEnJk65qJjnFbJQPwhM.png', '/images/A6SUnqTWpzbAJ0GJd3yYXhPpUM.png'],
+    galleryImages: ['/images/sl5PcJHaYEnJk65qJjnFbJQPwhM.png', '/images/P4ndptReiYenfDbbkHTUf9Mt4.jpeg', '/images/FpbAiiHc6SRnQoorGDVdhhixGHc.jpeg', '/images/OpsShYNmBQ6tq7N5rwHkddlrkhk.jpeg', '/images/S9grLRzX6K5g1RDW7Zlp6ID1eyg.jpeg'],
     subEstateSlugs: ['moniya', 'omu-epe', 'alabata'],
     relatedSlugs: ['eden-crest', 'broadway-residentials', 'idera-farm-city'],
     hasMap: true,
@@ -533,7 +658,7 @@ export const PROPERTIES: EstateProperty[] = [
     ],
     heroImage: '/images/cYaWvddfaKJoHAnZNEXZL1RIPwE.png',
     cardImage: '/images/cYaWvddfaKJoHAnZNEXZL1RIPwE.png',
-    galleryImages: ['/images/cYaWvddfaKJoHAnZNEXZL1RIPwE.png', '/images/iVLKEXWTWQO6K4XvlsuRUmWK9o.png'],
+    galleryImages: ['/images/cYaWvddfaKJoHAnZNEXZL1RIPwE.png', '/images/P4ndptReiYenfDbbkHTUf9Mt4.jpeg', '/images/v6e2QGOukcBK33svqHyfV3yYQ8.jpeg'],
     relatedSlugs: ['eden-crest', 'broadway-residentials', 'idera-farm-city'],
     hasMap: true,
     hasNewsletter: true
@@ -566,7 +691,7 @@ export const PROPERTIES: EstateProperty[] = [
     ],
     heroImage: '/images/rxcjacbPYTvNuqhWwirONVZJQZk.jpg',
     cardImage: '/images/3567dUTcokeWcTEEk7jZzt4zaE.png',
-    galleryImages: ['/images/rxcjacbPYTvNuqhWwirONVZJQZk.jpg', '/images/sf1JeTDyOAcZMOUJ5vBsPHnKZ78.png'],
+    galleryImages: ['/images/3567dUTcokeWcTEEk7jZzt4zaE.png', '/images/rxcjacbPYTvNuqhWwirONVZJQZk.jpg', '/images/v5zzfDLItaj4gx4tVGVG2oO5Pg4.jpeg'],
     relatedSlugs: ['riyadh-golf-city', 'afonja-boulevard', 'vision-smart-city'],
     hasMap: true,
     hasNewsletter: true
@@ -598,7 +723,7 @@ export const PROPERTIES: EstateProperty[] = [
     ],
     heroImage: '/images/qxr5RlG86cBxRuuHc2cOwQ9z5E.png',
     cardImage: '/images/MCM2PlCECWPqCN3voEfgTzmVwc.png',
-    galleryImages: ['/images/qxr5RlG86cBxRuuHc2cOwQ9z5E.png', '/images/MCM2PlCECWPqCN3voEfgTzmVwc.png'],
+    galleryImages: ['/images/qxr5RlG86cBxRuuHc2cOwQ9z5E.png', '/images/P4ndptReiYenfDbbkHTUf9Mt4.jpeg', '/images/AZCkl4klEZXeCDWrjQlMBSGw.jpeg'],
     relatedSlugs: ['riyadh-golf-city', 'vision-smart-city', 'afonja-boulevard'],
     hasMap: true,
     hasNewsletter: true
@@ -628,7 +753,7 @@ export const PROPERTIES: EstateProperty[] = [
     ],
     heroImage: '/images/Tb6tgPkGuF2MzuTVITysXm8.png',
     cardImage: '/images/k2OwjUBlB76NyQVxznLcm7dwg0.png',
-    galleryImages: ['/images/Tb6tgPkGuF2MzuTVITysXm8.png', '/images/k2OwjUBlB76NyQVxznLcm7dwg0.png'],
+    galleryImages: ['/images/Tb6tgPkGuF2MzuTVITysXm8.png', '/images/P4ndptReiYenfDbbkHTUf9Mt4.jpeg', '/images/WDafiueZMfQul9ybUGa6uNLibHA.jpeg'],
     relatedSlugs: ['riyadh-golf-city', 'vision-smart-city', 'afonja-boulevard'],
     hasMap: true,
     hasNewsletter: true
@@ -647,4 +772,8 @@ export function getPropertiesBySlugs(slugs: readonly string[]): EstateProperty[]
   return slugs
     .map((s) => PROPERTY_BY_SLUG[s])
     .filter((p): p is EstateProperty => Boolean(p));
+}
+
+export function galleryOf(slug: string): string[] {
+  return PROPERTY_BY_SLUG[slug]?.galleryImages ?? [];
 }

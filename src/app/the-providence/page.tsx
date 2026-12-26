@@ -1,4 +1,6 @@
 import { EnterOnLoad } from '@/components/motion/EnterOnLoad';
+import { ProjectGallery } from '@/components/site/ProjectGallery';
+import '@/styles/estate.css';
 import { PageShell } from '@/components/site/PageShell';
 import { SiteFooter } from '@/components/site/SiteFooter';
 import { SiteNav } from '@/components/site/SiteNav';
@@ -42,6 +44,7 @@ export default function TheProvidencePage() {
       </div>
       <Media />
       <EmbodyingTheFutureOf2 />
+      <ProjectGallery slug="the-providence" />
       <GetTheLatestGist2 />
       <div className="evc-gdu025-container">
         <div className="ssr-variant hidden-1qubx4l hidden-eqjqm3">

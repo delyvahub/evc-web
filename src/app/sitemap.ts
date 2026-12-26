@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { SITE_META } from '@/data/site';
 import { PROPERTIES } from '@/data/properties';
+import { ARTICLES } from '@/data/articles';
 
 const STATIC_ROUTES = [
   '',
@@ -32,5 +33,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7
   }));
 
-  return [...staticEntries, ...propertyEntries];
+  const articleEntries: MetadataRoute.Sitemap = ARTICLES.map((a) => ({
+    url: `${SITE_META.url}/evc-blog/${a.slug}`,
+    lastModified: now,
+    changeFrequency: 'monthly',
+    priority: 0.6
+  }));
+
+  return [...staticEntries, ...propertyEntries, ...articleEntries];
 }

@@ -1,69 +1,85 @@
-import { EnterOnLoad } from '@/components/motion/EnterOnLoad';
-import { PageShell } from '@/components/site/PageShell';
-import { SiteFooter } from '@/components/site/SiteFooter';
-import { SiteNav } from '@/components/site/SiteNav';
+import { EditorialFrame } from '@/components/editorial/EditorialFrame';
+import { PlotLedger } from '@/components/editorial/PlotLedger';
+import { SiteLink } from '@/components/site/SiteLink';
 import { pageMetadata } from '@/lib/metadata';
-import { GetTheLatestGist2 } from '@/sections/investment/GetTheLatestGist2';
-import { InvestSmartlyWithEVC } from '@/sections/investment/InvestSmartlyWithEVC';
-import { InvestSmartlyWithEVC2 } from '@/sections/investment/InvestSmartlyWithEVC2';
-import { OtherTrendingProperties } from '@/sections/investment/OtherTrendingProperties';
-import '@/styles/pages/investment.css';
 
 export const metadata = pageMetadata({
   path: '/investment',
-  title: "Experience Vision Creations",
-  description: "Real Estate | Construction | Investment "
+  title: 'Invest in land in Nigeria | EVC',
+  description: 'Compare EVC estates by price, location and title, and learn what to check before you pay for land.'
 });
+
+const STEPS = [
+  ['Shortlist', 'Pick two or three estates that fit your budget and the reason you are buying: to build, to farm or to hold.'],
+  ['Inspect', 'Walk the land, or send someone you trust. Confirm the plot you are being offered.'],
+  ['Verify', 'Ask for the title document and check it with the authority that issued it, with your own lawyer.'],
+  ['Pay the company', 'Pay only into an account in EVC’s name, never to a person, and keep every receipt.'],
+  ['Collect your papers', 'Follow up until your allocation and transfer documents are in your hands.']
+];
+
+const TITLES = [
+  ['Certificate of Occupancy (C of O)', 'Issued by the state Governor, or the Minister in the FCT. It records a statutory right to occupy for a stated term.'],
+  ['C of O in view', 'The certificate has not been issued yet. Ask what stage the application is at and see proof of it.'],
+  ['Right of Occupancy (R of O)', 'The grant that comes before a certificate. In the FCT, ask whether an Area Council grant has been regularised.'],
+  ['Registered survey', 'A plan by a licensed surveyor showing exactly where the land is. It identifies the land; it does not prove ownership by itself.'],
+  ['Deed of assignment', 'The document that transfers the seller’s interest to you. Register it and obtain the required consent.']
+];
 
 export default function InvestmentPage() {
   return (
-    <PageShell className="evc-1MDXf evc-1eiqqlf" background="var(--bg-eae8e1, var(--token-f0989dd8-6b42-4981-882e-6f9fe7f602ce, rgb(234, 232, 225)))">
-      <div className="ssr-variant hidden-f5jffn hidden-1zjhh6">
-        <EnterOnLoad
-          className="evc-1sejpcd-container"
-          from={{ opacity: 0.001, y: -50 }}
-          transition={{ type: 'spring', stiffness: 140, damping: 30, mass: 1 }}
-        >
-          <SiteNav layout="desktop" />
-        </EnterOnLoad>
+    <EditorialFrame>
+      <div className="ed">
+        <header className="ed-hero">
+          <h1>
+            Buy the ground <em>with your eyes open.</em>
+          </h1>
+          <p>Every estate we are selling, side by side: what it costs, where it is and what title it carries.</p>
+        </header>
+
+        <section className="ed-section">
+          <h2>What your budget reaches</h2>
+          <p className="ed-lead">Prices are for the plot size shown. Each project page lists the other sizes and payment plans.</p>
+          <PlotLedger />
+        </section>
+
+        <section className="ed-section">
+          <h2>Five steps, in this order</h2>
+          <ol className="ed-path">
+            {STEPS.map(([name, text]) => (
+              <li key={name}>
+                <h3>{name}</h3>
+                <p>{text}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section className="ed-section ed-split">
+          <div>
+            <h2>Read the title before the price</h2>
+            <p className="ed-lead">The words on a land listing mean different things. This is general guidance, not legal advice.</p>
+            <SiteLink className="ed-more" href="/evc-blog/land-title-documents">
+              Read the full guide
+            </SiteLink>
+          </div>
+          <div className="ed-terms">
+            {TITLES.map(([name, text]) => (
+              <details key={name}>
+                <summary>{name}</summary>
+                <p>{text}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+
+        <section className="ed-close">
+          <h2>See it before you buy it</h2>
+          <p>Land values can rise or fall, and no return is guaranteed. An inspection is the best first decision you can make.</p>
+          <SiteLink className="ed-button" href="/book-inspection">
+            Book Inspection
+          </SiteLink>
+        </section>
       </div>
-      <div className="ssr-variant hidden-1zjhh6 hidden-1eiqqlf hidden-1ulxgsl">
-        <EnterOnLoad
-          className="evc-1sejpcd-container"
-          from={{ opacity: 0.001, y: -50 }}
-          transition={{ type: 'spring', stiffness: 140, damping: 30, mass: 1 }}
-        >
-          <SiteNav layout="tablet" />
-        </EnterOnLoad>
-      </div>
-      <div className="ssr-variant hidden-f5jffn hidden-1eiqqlf hidden-1ulxgsl">
-        <EnterOnLoad
-          className="evc-1sejpcd-container"
-          from={{ opacity: 0.001, y: -50 }}
-          transition={{ type: 'spring', stiffness: 140, damping: 30, mass: 1 }}
-        >
-          <SiteNav layout="phone" />
-        </EnterOnLoad>
-      </div>
-      <InvestSmartlyWithEVC />
-      <InvestSmartlyWithEVC2 />
-      <OtherTrendingProperties />
-      <GetTheLatestGist2 />
-      <div className="ssr-variant hidden-f5jffn hidden-1zjhh6">
-        <div className="evc-yps0r2-container">
-          <SiteFooter layout="desktop" />
-        </div>
-      </div>
-      <div className="ssr-variant hidden-1zjhh6 hidden-1eiqqlf hidden-1ulxgsl">
-        <div className="evc-yps0r2-container">
-          <SiteFooter layout="tablet" />
-        </div>
-      </div>
-      <div className="ssr-variant hidden-f5jffn hidden-1eiqqlf hidden-1ulxgsl">
-        <div className="evc-yps0r2-container">
-          <SiteFooter layout="phone" />
-        </div>
-      </div>
-    </PageShell>
+    </EditorialFrame>
   );
 }

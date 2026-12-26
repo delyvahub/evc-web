@@ -1,63 +1,65 @@
-import { EnterOnLoad } from '@/components/motion/EnterOnLoad';
-import { PageShell } from '@/components/site/PageShell';
-import { SiteFooter } from '@/components/site/SiteFooter';
-import { SiteNav } from '@/components/site/SiteNav';
+import { BuildStages } from '@/components/editorial/BuildStages';
+import { EditorialFrame } from '@/components/editorial/EditorialFrame';
+import { Img } from '@/components/site/Img';
+import { SiteLink } from '@/components/site/SiteLink';
 import { pageMetadata } from '@/lib/metadata';
-import { BuildLuxuryProjectsWith } from '@/sections/build-projects/BuildLuxuryProjectsWith';
-import { BuildLuxuryProjectsWith2 } from '@/sections/build-projects/BuildLuxuryProjectsWith2';
-import { GetTheLatestGist2 } from '@/sections/build-projects/GetTheLatestGist2';
 import { Media } from '@/sections/build-projects/Media';
-import { OtherTrendingProperties } from '@/sections/build-projects/OtherTrendingProperties';
 import '@/styles/pages/build-projects.css';
 
 export const metadata = pageMetadata({
   path: '/build-projects',
-  title: "Experience Vision Creations",
-  description: "Real Estate | Construction | Investment "
+  title: 'Build with EVC: design and construction in Nigeria',
+  description: 'Planning, design, engineering, construction, operation and maintenance of buildings and infrastructure.'
 });
+
+const HOMES = [
+  { name: 'Room and parlour studio', place: 'Broadway Residentials, Malete', image: '/images/estates/broadway/studio.jpg', href: '/broadway-residentials' },
+  { name: 'Two-bedroom bungalow', place: 'Broadway Residentials, Malete', image: '/images/estates/broadway/two-bedroom.jpg', href: '/broadway-residentials' },
+  { name: 'Detached home', place: 'Grandville Estate, Idu', image: '/images/estates/grandville/detached.jpg', href: '/grandville' }
+];
 
 export default function BuildProjectsPage() {
   return (
-    <PageShell className="evc-zoz5l evc-sm7g0g" background="var(--bg-eae8e1, var(--token-f0989dd8-6b42-4981-882e-6f9fe7f602ce, rgb(234, 232, 225)))">
-      <div className="ssr-variant hidden-1timo5b">
-        <EnterOnLoad
-          className="evc-7qmp4t-container"
-          from={{ opacity: 0.001, y: -50 }}
-          transition={{ type: 'spring', stiffness: 140, damping: 30, mass: 1 }}
-        >
-          <div className="ssr-variant hidden-1wpt6l0">
-            <SiteNav layout="desktop" />
-          </div>
-          <div className="ssr-variant hidden-1prwtue hidden-sm7g0g">
-            <SiteNav layout="tablet" />
-          </div>
-        </EnterOnLoad>
-      </div>
-      <div className="ssr-variant hidden-1prwtue hidden-1wpt6l0 hidden-sm7g0g">
-        <EnterOnLoad
-          className="evc-7qmp4t-container"
-          from={{ opacity: 0.001, y: -50 }}
-          transition={{ type: 'spring', stiffness: 140, damping: 30, mass: 1 }}
-        >
-          <SiteNav layout="phone" />
-        </EnterOnLoad>
+    <EditorialFrame>
+      <div className="ed">
+        <header className="ed-hero">
+          <h1>
+            From an empty plot <em>to a lit window.</em>
+          </h1>
+          <p>EVC plans, designs, engineers, builds, runs and maintains buildings and infrastructure across Nigeria.</p>
+        </header>
       </div>
       <Media />
-      <BuildLuxuryProjectsWith />
-      <BuildLuxuryProjectsWith2 />
-      <OtherTrendingProperties />
-      <GetTheLatestGist2 />
-      <div className="evc-1sdesx0-container">
-        <div className="ssr-variant hidden-1timo5b hidden-1wpt6l0">
-          <SiteFooter layout="desktop" />
-        </div>
-        <div className="ssr-variant hidden-1prwtue hidden-1wpt6l0 hidden-sm7g0g">
-          <SiteFooter layout="phone" />
-        </div>
-        <div className="ssr-variant hidden-1timo5b hidden-1prwtue hidden-sm7g0g">
-          <SiteFooter layout="tablet" />
-        </div>
+      <div className="ed">
+        <section className="ed-section">
+          <h2>How your building comes together</h2>
+          <p className="ed-lead">Scroll, and watch the drawing fill in as each stage is reached.</p>
+          <BuildStages />
+        </section>
+
+        <section className="ed-section">
+          <h2>Homes in our current estates</h2>
+          <div className="ed-grid">
+            {HOMES.map((home) => (
+              <SiteLink className="ed-card" key={home.name} href={home.href}>
+                <span className="ed-card-image">
+                  <Img src={home.image} width={900} height={1100} sizes="(max-width: 767px) 100vw, 360px" alt={home.name} />
+                </span>
+                <strong>{home.name}</strong>
+                <small>{home.place}</small>
+              </SiteLink>
+            ))}
+          </div>
+        </section>
+
+        <section className="ed-close">
+          <h2>Tell us what you want to build</h2>
+          <p>Share your location, the kind of building and a budget range, and we will take it from there.</p>
+          <SiteLink className="ed-button" href="/contact">
+            Contact Us
+          </SiteLink>
+        </section>
       </div>
-    </PageShell>
+    </EditorialFrame>
   );
 }

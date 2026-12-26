@@ -6,7 +6,7 @@ const NEW_SLUGS = ['capital-gardens', 'grandville'];
 
 export function EstateCard({ property }: { property: EstateProperty }) {
   return (
-    <article className="estate-card">
+    <article className={`estate-card estate--${property.slug}`}>
       <div className="estate-card-image">
         <Img src={property.cardImage} width={900} height={600} sizes="(max-width: 767px) 100vw, 548px" alt={property.name} />
         <span className={property.status === 'Sold Out' ? 'estate-card-badge is-sold' : 'estate-card-badge'}>{property.status}</span>

@@ -59,7 +59,7 @@ export function TrendingProperties() {
         >
           <SiteLink
             className="evc-zJSiS evc-yynjtv evc-v-123u998 evc-py66t8"
-            style={{ backgroundColor: 'var(--bg-dce4ea, var(--token-7df4512d-fde4-4dc3-8272-5a2dba68f2c7, rgb(220, 228, 234)))', width: '100%', borderRadius: '24px' }}
+            style={{ backgroundColor: NEW_PROJECTS[0]!.background, width: '100%', borderRadius: '24px' }}
           >
             <WhereInnovationMeetsElegancePhone project={NEW_PROJECTS[0]} />
           </SiteLink>
@@ -88,7 +88,7 @@ export function TrendingProperties() {
         >
           <SiteLink
             className="evc-zJSiS evc-yynjtv evc-v-123u998 evc-py66t8"
-            style={{ backgroundColor: 'var(--bg-dce4ea, var(--token-7df4512d-fde4-4dc3-8272-5a2dba68f2c7, rgb(220, 228, 234)))', width: '100%', borderRadius: '24px' }}
+            style={{ backgroundColor: NEW_PROJECTS[1]!.background, width: '100%', borderRadius: '24px' }}
           >
             <WhereInnovationMeetsElegancePhone project={NEW_PROJECTS[1]} />
           </SiteLink>

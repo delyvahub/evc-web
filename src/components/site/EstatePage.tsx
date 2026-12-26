@@ -20,7 +20,7 @@ function List({ title, items }: { title: string; items: string[] }) {
 export function EstatePage({ property }: { property: EstateProperty }) {
   const [lead, ...gallery] = property.galleryImages;
   return (
-    <div className="estate">
+    <div className={`estate estate--${property.slug}`}>
       <SiteLink className="estate-back" href="/portfolio">
         ← Back to Portfolio
       </SiteLink>

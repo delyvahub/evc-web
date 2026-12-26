@@ -76,7 +76,7 @@ export const PROPERTIES: EstateProperty[] = [
     "titleDocument": "Area Council R of O",
     "priceHighlight": "₦4,050,000",
     "priceUnit": "Per 300 SQM",
-    "cardSummary": "Planned residential plots in Kuje, Abuja, where the ambition of the city meets the calm of green living.",
+    "cardSummary": "“Capital Gardens” is where the ambition of the city meets the calm of green living. Planned roads, drainage, power, security and green spaces give Nigerians at home and abroad land in the FCT that they can build on and grow with.",
     "cardHighlights": [
       "Kuje, Abuja, FCT",
       "300, 450 and 600 SQM plots",
@@ -142,7 +142,7 @@ export const PROPERTIES: EstateProperty[] = [
     "titleDocument": "FCDA Approved",
     "priceHighlight": "₦18,500,000",
     "priceUnit": "Semi-detached plot, pre-launch",
-    "cardSummary": "Planned residential plots in Idu, Abuja, by EVC in collaboration with the National Gallery of Art.",
+    "cardSummary": "“Grandville” brings art and everyday living to one address. Created with the National Gallery of Art in Idu, Abuja, its semi-detached and fully detached homes offer families an FCDA-approved place to belong and to invest with confidence.",
     "cardHighlights": [
       "Idu, Abuja, FCT",
       "Semi-detached and fully detached plots",
@@ -216,7 +216,7 @@ export const PROPERTIES: EstateProperty[] = [
     priceHighlight: '₦25,000,000',
     priceUnit: 'Room & Parlor Studio Apartment',
     cardSummary:
-      'Where innovation meets elegance, where visionary design converge to create the ultimate urban lifestyle.',
+      '“Broadway” is designed for a fuller urban life in the Kwara State University community of Malete, bringing solar power, a serene setting and well-planned homes and plots together for comfort today and value that grows.',
     cardHighlights: [
       'Malete, Kwara State University.',
       'Solar Powered Estate',

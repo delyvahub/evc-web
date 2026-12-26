@@ -12,18 +12,18 @@ html[data-theme="dark"] .estate { --e-ink: #f3ede1; --e-soft: #a9b0c2; --e-panel
 .estate-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px !important; }
 .estate-meta span { padding: 6px 14px; border: 1px solid var(--e-line); border-radius: 12px; font-size: 14px; font-weight: 600; }
 .estate-meta .estate-open { border-color: #1f7a43; background: #1f7a43; color: #fff; }
-.estate-price strong { display: block; font-size: 44px; color: #f57f25; }
+.estate-price strong { display: block; font-size: 44px; color: var(--e-accent, #f57f25); }
 .estate-price span { font-size: 14px; color: var(--e-soft); }
 .estate-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
 .estate-gallery > div { overflow: hidden; border-radius: 20px; aspect-ratio: 3 / 2; }
 .estate-gallery .estate-lead { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
 .estate-gallery img, .estate-card-image img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .estate-actions { display: flex; flex-wrap: wrap; gap: 16px; margin: 32px 0 64px; }
-.estate-button, .estate-ghost { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; border: 1px solid #f57f25; border-radius: 40px; font-size: 16px; font-weight: 700; text-decoration: none; }
-.estate-button { background: #f57f25; color: #fff !important; }
-.estate-button:hover { background: #d66817; }
+.estate-button, .estate-ghost { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; border: 1px solid var(--e-accent, #f57f25); border-radius: 40px; font-size: 16px; font-weight: 700; text-decoration: none; }
+.estate-button { border-color: var(--e-button, #f57f25); background: var(--e-button, #f57f25); color: #fff !important; }
+.estate-button:hover { filter: brightness(0.88); }
 .estate-ghost { color: inherit; }
-.estate-ghost:hover { background: #f57f25; color: #06070a; }
+.estate-ghost:hover { background: var(--e-button, #f57f25); color: #fff; }
 .estate-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr); gap: 32px; padding: 48px 0; border-top: 1px solid var(--e-line); }
 .estate-row p + p { margin-top: 16px; }
 .estate-tagline { font-size: 20px; font-weight: 700; }
@@ -31,11 +31,11 @@ html[data-theme="dark"] .estate { --e-ink: #f3ede1; --e-soft: #a9b0c2; --e-panel
 .estate-panel { padding: 24px; border: 1px solid var(--e-line); border-radius: 20px; background: var(--e-panel); }
 .estate-panel h3 { margin-bottom: 16px !important; font-size: 24px; }
 .estate-panel p + p { margin-top: 8px; }
-.estate-panel .estate-deposit { margin-top: 16px; color: #f57f25; font-weight: 700; }
+.estate-panel .estate-deposit { margin-top: 16px; color: var(--e-accent, #f57f25); font-weight: 700; }
 .estate-note { grid-column: 1 / -1; font-size: 14px; color: var(--e-soft); }
 .estate-tags { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 8px; list-style: none; }
 .estate-tags li { display: flex; align-items: center; gap: 14px; min-height: 52px; padding: 8px 20px; border-radius: 12px; background: var(--e-panel); }
-.estate-tags li::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 2px; background: #f57f25; }
+.estate-tags li::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 2px; background: var(--e-accent, #f57f25); }
 .estate-more { padding-top: 48px; border-top: 1px solid var(--e-line); }
 .estate-new > h2, .estate-more > h2 { margin-bottom: 24px; }
 .estate-new > h2 { text-align: center; font-size: 44px; }
@@ -53,3 +53,15 @@ html[data-theme="dark"] .estate { --e-ink: #f3ede1; --e-soft: #a9b0c2; --e-panel
 .estate-gallery img[src*="broadway"], .estate-gallery img[src*="eden-crest"], .estate-gallery img[src*="vision"] { object-fit: contain; }
 .estate-gallery > div, .estate-card-image { position: relative; overflow: hidden; }
 .estate-gallery img, .estate-card-image img { position: absolute; inset: 0; }
+
+/* Project palettes: Capital Gardens green and gold, Grandville blue (from their logos). */
+:root { --cg-bg: #e3f1dc; --cg-chip: #0f4d1f; --gv-bg: #dfe8f7; --gv-chip: #12326b; --cg-title: #156c2c; --gv-title: #1a4c9c; }
+html[data-theme="dark"] { --cg-bg: #0c2413; --cg-chip: #17471f; --gv-bg: #0c1a33; --gv-chip: #1b3563; --cg-title: #6fd88a; --gv-title: #8db4f5; }
+.estate--capital-gardens { --e-accent: #0f6b2a; --e-button: #0f6b2a; --e-card: #0b2e14; }
+.estate--grandville { --e-accent: #1a4c9c; --e-button: #1a4c9c; --e-card: #0c1f44; }
+html[data-theme="dark"] .estate--capital-gardens { --e-accent: #fbb501; --e-panel: #0c2413; --e-line: #1f4a2a; }
+html[data-theme="dark"] .estate--grandville { --e-accent: #7fa9f0; --e-panel: #0c1a33; --e-line: #24437a; }
+html:not([data-theme="dark"]) .estate--capital-gardens { --e-line: rgba(15, 107, 42, 0.24); }
+html:not([data-theme="dark"]) .estate--grandville { --e-line: rgba(26, 76, 156, 0.24); }
+.estate-card { background: var(--e-card, #111728); }
+.estate-card-image::after { background: linear-gradient(transparent, var(--e-card, #111728)); }

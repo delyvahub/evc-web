@@ -6,21 +6,21 @@ export function WhereInnovationMeetsEleganceTablet3({ project }: { project?: Car
   return (
     <SiteLink
       className="evc-zJSiS evc-yynjtv evc-v-yynjtv evc-py66t8"
-      style={{ backgroundColor: 'var(--bg-dce4ea, var(--token-7df4512d-fde4-4dc3-8272-5a2dba68f2c7, rgb(220, 228, 234)))', width: '100%', borderRadius: '24px' }}
+      style={{ backgroundColor: project?.background ?? 'var(--bg-dce4ea, var(--token-7df4512d-fde4-4dc3-8272-5a2dba68f2c7, rgb(220, 228, 234)))', width: '100%', borderRadius: '24px' }}
     >
       <div className="evc-1umxcnc">
         <div className="evc-nhlghp">
           <div className="evc-17467c1">
             <div className="evc-iv3sbq">
               <div className="evc-1c7j5cj t-228" data-evc-component-type="RichTextContainer">
-                <h5 className="evc-text t-45">
+                <h5 className="evc-text t-45" style={project ? { color: project.titleColor } : undefined}>
                   {project?.name ?? 'Broadway Residentials'}
                 </h5>
               </div>
             </div>
-            <div className="evc-1pyq8fe t-229" data-evc-component-type="RichTextContainer">
+            <div className="evc-1pyq8fe t-46" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-47">
-                {project?.tagline ?? "Where innovation meets elegance,  where visionary design converge to create the ultimate  urban lifestyle."}
+                {project?.tagline ?? "“Broadway” is designed for a fuller urban life in the Kwara State University community of Malete, bringing solar power, a serene setting and well-planned homes and plots together for comfort today and value that grows."}
               </p>
             </div>
             <div className="evc-2oerxu t-48" data-evc-component-type="RichTextContainer">
@@ -33,7 +33,7 @@ export function WhereInnovationMeetsEleganceTablet3({ project }: { project?: Car
             <div className="evc-15ld62c-container">
               <div
                 className="evc-3F3Ys evc-13quw5w evc-v-13quw5w"
-                style={{ backgroundColor: 'var(--token-cae45f31-57d3-43fb-a70c-d1a24f53e8a5, rgb(33, 40, 59))', borderRadius: '36px' }}
+                style={{ backgroundColor: project?.accent ?? 'var(--token-cae45f31-57d3-43fb-a70c-d1a24f53e8a5, rgb(33, 40, 59))', borderRadius: '36px' }}
               >
                 <div className="evc-5z9j0c-container">
                   <div style={{ display: 'contents' }} />
@@ -48,7 +48,7 @@ export function WhereInnovationMeetsEleganceTablet3({ project }: { project?: Car
             <div className="evc-1qagllu-container">
               <div
                 className="evc-3F3Ys evc-13quw5w evc-v-13quw5w"
-                style={{ backgroundColor: 'var(--token-cae45f31-57d3-43fb-a70c-d1a24f53e8a5, rgb(33, 40, 59))', borderRadius: '36px' }}
+                style={{ backgroundColor: project?.accent ?? 'var(--token-cae45f31-57d3-43fb-a70c-d1a24f53e8a5, rgb(33, 40, 59))', borderRadius: '36px' }}
               >
                 <div className="evc-5z9j0c-container">
                   <div style={{ display: 'contents' }} />
@@ -63,7 +63,7 @@ export function WhereInnovationMeetsEleganceTablet3({ project }: { project?: Car
             <div className="evc-8nto9e-container">
               <div
                 className="evc-3F3Ys evc-13quw5w evc-v-13quw5w"
-                style={{ backgroundColor: 'var(--token-cae45f31-57d3-43fb-a70c-d1a24f53e8a5, rgb(33, 40, 59))', borderRadius: '36px' }}
+                style={{ backgroundColor: project?.accent ?? 'var(--token-cae45f31-57d3-43fb-a70c-d1a24f53e8a5, rgb(33, 40, 59))', borderRadius: '36px' }}
               >
                 <div className="evc-5z9j0c-container">
                   <div style={{ display: 'contents' }} />

@@ -21,7 +21,7 @@ export function WhereInnovationMeetsEleganceDesktop2() {
             </div>
             <div className="evc-1pyq8fe t-46" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-47">
-                {"Where innovation meets elegance,  where visionary design and cutting-edge  technology converge to create the ultimate  urban lifestyle."}
+                {"“Broadway” is designed for a fuller urban life in the Kwara State University community of Malete, bringing solar power, a serene setting and well-planned homes and plots together for comfort today and value that grows."}
               </p>
             </div>
             <div className="evc-2oerxu t-48" data-evc-component-type="RichTextContainer">

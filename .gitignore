@@ -18,3 +18,5 @@ next-env.d.ts
 /.next-parity/
 /.next-dev/
 *.tsbuildinfo
+
+.vercel

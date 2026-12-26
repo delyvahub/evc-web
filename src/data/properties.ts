@@ -251,7 +251,7 @@ export const PROPERTIES: EstateProperty[] = [
         items: [
           'Room & Parlor Studio Apartment — ₦25 Million',
           '2 Bedroom Flat — ₦45 Million',
-          '3 Bedroom Flat — ₦40 Million'
+          '3 Bedroom Flat — ₦45 Million'
         ],
         initialDeposit: 'Initial Deposit of ₦2M'
       },

@@ -17,7 +17,7 @@ export function COfO() {
                 <br className="evc-text" />
                 {"2 Bedroom Flat                                —    ₦45 Million"}
                 <br className="evc-text" />
-                {"3 Bedroom Flat                                —    ₦40 Million"}
+                {"3 Bedroom Flat                                —    ₦45 Million"}
               </p>
               <p className="evc-text t-199">
                 <br className="evc-text trailing-break" />
@@ -50,7 +50,7 @@ export function COfO() {
                 <span className="evc-text t-202">
                   {"3 Bedroom Flat   "}
                 </span>
-                {"     —    ₦40 Million"}
+                {"     —    ₦45 Million"}
               </p>
               <p className="evc-text t-199">
                 <br className="evc-text trailing-break" />

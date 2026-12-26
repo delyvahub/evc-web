@@ -16,7 +16,7 @@ export const metadata = pageMetadata({
 
 export default function BuyLandPage() {
   return (
-    <PageShell className="evc-vW8YW evc-2wfKm evc-PRYK9 evc-1qk250e" background="var(--token-f0989dd8-6b42-4981-882e-6f9fe7f602ce, rgb(234, 232, 225))">
+    <PageShell className="evc-vW8YW evc-2wfKm evc-PRYK9 evc-1qk250e" background="var(--bg-eae8e1, var(--token-f0989dd8-6b42-4981-882e-6f9fe7f602ce, rgb(234, 232, 225)))">
       <div className="ssr-variant hidden-12igxpu">
         <EnterOnLoad
           className="evc-3j42i6-container"

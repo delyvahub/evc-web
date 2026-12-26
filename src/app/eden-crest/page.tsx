@@ -15,7 +15,7 @@ export const metadata = pageMetadata({
 
 export default function EdenCrestPage() {
   return (
-    <PageShell className="evc-WUItR evc-u1NDz evc-1c8ej37" background="var(--token-7df4512d-fde4-4dc3-8272-5a2dba68f2c7, rgb(220, 228, 234))">
+    <PageShell className="evc-WUItR evc-u1NDz evc-1c8ej37" background="var(--bg-dce4ea, var(--token-7df4512d-fde4-4dc3-8272-5a2dba68f2c7, rgb(220, 228, 234)))">
       <div className="ssr-variant hidden-1kouaeg hidden-10glwj1">
         <EnterOnLoad
           className="evc-d8u5u9-container"

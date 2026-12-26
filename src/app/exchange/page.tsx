@@ -12,7 +12,7 @@ export const metadata = pageMetadata({
 
 export default function ExchangePage() {
   return (
-    <PageShell className="evc-QJ0GW evc-sgyDy evc-dBYaX evc-upT66 evc-xst72p" background="var(--token-f0989dd8-6b42-4981-882e-6f9fe7f602ce, rgb(234, 232, 225))">
+    <PageShell className="evc-QJ0GW evc-sgyDy evc-dBYaX evc-upT66 evc-xst72p" background="var(--bg-eae8e1, var(--token-f0989dd8-6b42-4981-882e-6f9fe7f602ce, rgb(234, 232, 225)))">
       <BuySellAndList3 />
       <InvestSmartlyWithEVC />
     </PageShell>

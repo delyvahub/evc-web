@@ -14,7 +14,7 @@ export function EVCSPaymentPlan() {
       <div className="evc-1lbc7cd">
         <div
           className="evc-ab4ge5"
-          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'rgba(0,0,0,1)', color: 'rgba(0,0,0,1)' }}
+          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'var(--fg-000000, rgba(0,0,0,1))', color: 'var(--fg-000000, rgba(0,0,0,1))' }}
           aria-hidden="true"
         >
           <div
@@ -54,7 +54,7 @@ export function EVCSPaymentPlan() {
       <div className="evc-1lzox1g">
         <div
           className="evc-i5fqwj"
-          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'rgba(0,0,0,1)', color: 'rgba(0,0,0,1)' }}
+          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'var(--fg-000000, rgba(0,0,0,1))', color: 'var(--fg-000000, rgba(0,0,0,1))' }}
           aria-hidden="true"
         >
           <div
@@ -97,7 +97,7 @@ export function EVCSPaymentPlan() {
       <div className="evc-ote9ds">
         <div
           className="evc-15ng33k"
-          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'rgba(0,0,0,1)', color: 'rgba(0,0,0,1)' }}
+          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'var(--fg-000000, rgba(0,0,0,1))', color: 'var(--fg-000000, rgba(0,0,0,1))' }}
           aria-hidden="true"
         >
           <div
@@ -137,7 +137,7 @@ export function EVCSPaymentPlan() {
       <div className="evc-grgqko">
         <div
           className="evc-1e0hjtn"
-          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'rgba(0,0,0,1)', color: 'rgba(0,0,0,1)' }}
+          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'var(--fg-000000, rgba(0,0,0,1))', color: 'var(--fg-000000, rgba(0,0,0,1))' }}
           aria-hidden="true"
         >
           <div
@@ -177,7 +177,7 @@ export function EVCSPaymentPlan() {
       <div className="evc-127jbhp">
         <div
           className="evc-5pj0vg"
-          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'rgba(0,0,0,1)', color: 'rgba(0,0,0,1)' }}
+          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'var(--fg-000000, rgba(0,0,0,1))', color: 'var(--fg-000000, rgba(0,0,0,1))' }}
           aria-hidden="true"
         >
           <div
@@ -216,7 +216,7 @@ export function EVCSPaymentPlan() {
       <div className="evc-xyljcr">
         <div
           className="evc-9z827h"
-          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'rgba(0,0,0,1)', color: 'rgba(0,0,0,1)' }}
+          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'var(--fg-000000, rgba(0,0,0,1))', color: 'var(--fg-000000, rgba(0,0,0,1))' }}
           aria-hidden="true"
         >
           <div

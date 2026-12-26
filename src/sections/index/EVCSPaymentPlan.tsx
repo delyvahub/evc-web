@@ -14,7 +14,7 @@ export function EVCSPaymentPlan() {
       <div className="evc-60xmf8">
         <div
           className="evc-rq8sqf"
-          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'rgba(0,0,0,1)', color: 'rgba(0,0,0,1)' }}
+          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'var(--fg-000000, rgba(0,0,0,1))', color: 'var(--fg-000000, rgba(0,0,0,1))' }}
           aria-hidden="true"
         >
           <div className="svgContainer" style={{ width: '100%', height: '100%', aspectRatio: 'inherit' }}>
@@ -59,7 +59,7 @@ export function EVCSPaymentPlan() {
       <div className="evc-1ympx70">
         <div
           className="evc-16xrolp"
-          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'rgba(0,0,0,1)', color: 'rgba(0,0,0,1)' }}
+          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'var(--fg-000000, rgba(0,0,0,1))', color: 'var(--fg-000000, rgba(0,0,0,1))' }}
           aria-hidden="true"
         >
           <div className="svgContainer" style={{ width: '100%', height: '100%', aspectRatio: 'inherit' }}>
@@ -107,7 +107,7 @@ export function EVCSPaymentPlan() {
       <div className="evc-srhydm">
         <div
           className="evc-1uflsyp"
-          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'rgba(0,0,0,1)', color: 'rgba(0,0,0,1)' }}
+          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'var(--fg-000000, rgba(0,0,0,1))', color: 'var(--fg-000000, rgba(0,0,0,1))' }}
           aria-hidden="true"
         >
           <div className="svgContainer" style={{ width: '100%', height: '100%', aspectRatio: 'inherit' }}>
@@ -152,7 +152,7 @@ export function EVCSPaymentPlan() {
       <div className="evc-k6j3qy">
         <div
           className="evc-3ze6q8"
-          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'rgba(0,0,0,1)', color: 'rgba(0,0,0,1)' }}
+          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'var(--fg-000000, rgba(0,0,0,1))', color: 'var(--fg-000000, rgba(0,0,0,1))' }}
           aria-hidden="true"
         >
           <div className="svgContainer" style={{ width: '100%', height: '100%', aspectRatio: 'inherit' }}>
@@ -197,7 +197,7 @@ export function EVCSPaymentPlan() {
       <div className="evc-1abq1oa">
         <div
           className="evc-1oe4uzg"
-          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'rgba(0,0,0,1)', color: 'rgba(0,0,0,1)' }}
+          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'var(--fg-000000, rgba(0,0,0,1))', color: 'var(--fg-000000, rgba(0,0,0,1))' }}
           aria-hidden="true"
         >
           <div className="svgContainer" style={{ width: '100%', height: '100%', aspectRatio: 'inherit' }}>
@@ -241,7 +241,7 @@ export function EVCSPaymentPlan() {
       <div className="evc-10jljiz">
         <div
           className="evc-18emnto"
-          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'rgba(0,0,0,1)', color: 'rgba(0,0,0,1)' }}
+          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'var(--fg-000000, rgba(0,0,0,1))', color: 'var(--fg-000000, rgba(0,0,0,1))' }}
           aria-hidden="true"
         >
           <div className="svgContainer" style={{ width: '100%', height: '100%', aspectRatio: 'inherit' }}>

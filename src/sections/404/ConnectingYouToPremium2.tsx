@@ -10,7 +10,7 @@ export function ConnectingYouToPremium2() {
     <div className="evc-1jhtgbl">
       <div className="evc-1walus8">
         <div className="evc-hnrda4-container">
-          <ParticleField background="rgb(255, 255, 255)" />
+          <ParticleField background="var(--bg-ffffff, rgb(255, 255, 255))" />
         </div>
       </div>
       <div className="evc-1bs0xh5">

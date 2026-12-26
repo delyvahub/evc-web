@@ -6,7 +6,7 @@ export function Media() {
     <div className="evc-ko117p">
       <div className="evc-1h7v1ii">
         <div className="evc-6gg1i7-container">
-          <ParticleField background="rgb(255, 255, 255)" />
+          <ParticleField background="var(--bg-ffffff, rgb(255, 255, 255))" />
         </div>
       </div>
       <div className="evc-16pkdfl">

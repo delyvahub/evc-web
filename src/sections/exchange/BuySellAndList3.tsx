@@ -26,7 +26,7 @@ export function BuySellAndList3() {
           <div className="evc-28p764" data-border="true">
             <div
               className="evc-ied7u4"
-              style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'rgba(0,0,0,1)', color: 'rgba(0,0,0,1)' }}
+              style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'var(--fg-000000, rgba(0,0,0,1))', color: 'var(--fg-000000, rgba(0,0,0,1))' }}
               aria-hidden="true"
             >
               <div className="svgContainer" style={{ width: '100%', height: '100%', aspectRatio: 'inherit' }}>
@@ -42,7 +42,7 @@ export function BuySellAndList3() {
           <div className="evc-c6gs44" data-border="true">
             <div
               className="evc-s68w3t"
-              style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'rgba(0,0,0,1)', color: 'rgba(0,0,0,1)' }}
+              style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'var(--fg-000000, rgba(0,0,0,1))', color: 'var(--fg-000000, rgba(0,0,0,1))' }}
               aria-hidden="true"
             >
               <div className="svgContainer" style={{ width: '100%', height: '100%', aspectRatio: 'inherit' }}>
@@ -51,7 +51,7 @@ export function BuySellAndList3() {
             </div>
             <div
               className="evc-1l5qv9h"
-              style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'rgba(0,0,0,1)', color: 'rgba(0,0,0,1)' }}
+              style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'var(--fg-000000, rgba(0,0,0,1))', color: 'var(--fg-000000, rgba(0,0,0,1))' }}
               aria-hidden="true"
             >
               <div className="svgContainer" style={{ width: '100%', height: '100%', aspectRatio: 'inherit' }}>
@@ -68,7 +68,7 @@ export function BuySellAndList3() {
           <div className="evc-1fo7n20" data-border="true">
             <div
               className="evc-1ntcmnd"
-              style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'rgba(0,0,0,1)', color: 'rgba(0,0,0,1)' }}
+              style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'var(--fg-000000, rgba(0,0,0,1))', color: 'var(--fg-000000, rgba(0,0,0,1))' }}
               aria-hidden="true"
             >
               <div className="svgContainer" style={{ width: '100%', height: '100%', aspectRatio: 'inherit' }}>

@@ -3,7 +3,7 @@
 import { AnimatePresence, motion } from 'framer-motion';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
-import { CoverImage } from './Img';
+import { CoverImage, Img } from './Img';
 import { SiteLink } from './SiteLink';
 
 type Layout = 'desktop' | 'tablet' | 'phone';
@@ -146,8 +146,13 @@ function CompactNav({ layout }: { layout: Exclude<Layout, 'desktop'> }) {
         {layout === 'phone' ? (
           <Logo className="evc-mp8f51 evc-m3tocm" sizes="79px" />
         ) : (
-          <SiteLink className="evc-mp8f51 evc-m3tocm" href="/" aria-label="EVC home">
-            <CoverImage src="/images/WiBIxL9lfO7Y5JoMESN7Dxl1Iw.png" width={1838} height={689} sizes="79px" fit="contain" lazy={false} />
+          <SiteLink className="evc-mp8f51 evc-m3tocm brand-logo" href="/" aria-label="EVC home">
+            <div className="brand-light cover-image">
+              <Img src="/images/WiBIxL9lfO7Y5JoMESN7Dxl1Iw.png" width={1838} height={689} sizes="79px" lazy={false} style={{ objectFit: 'contain' }} />
+            </div>
+            <div className="brand-dark cover-image">
+              <Img src="/images/evc-logo-compact-dark.png" width={1838} height={689} sizes="79px" style={{ objectFit: 'contain' }} />
+            </div>
           </SiteLink>
         )}
         <MenuButton open={false} onClick={() => setOpen(true)} />
@@ -173,8 +178,13 @@ function MenuButton({ open, onClick }: { open: boolean; onClick: () => void }) {
 
 function Logo({ className, sizes = '116px' }: { className: string; sizes?: string }) {
   return (
-    <SiteLink className={className} href="/" aria-label="EVC home">
-      <CoverImage src="/images/Ocs5ycFPrY1OrwO0VlsaYGvY.png" width={1896} height={710} sizes={sizes} fit="contain" lazy={false} />
+    <SiteLink className={`${className} brand-logo`} href="/" aria-label="EVC home">
+      <div className="brand-light cover-image">
+        <Img src="/images/Ocs5ycFPrY1OrwO0VlsaYGvY.png" width={1896} height={710} sizes={sizes} lazy={false} style={{ objectFit: 'contain' }} />
+      </div>
+      <div className="brand-dark cover-image">
+        <Img src="/images/evc-logo-dark.png" width={1896} height={710} sizes={sizes} style={{ objectFit: 'contain' }} />
+      </div>
     </SiteLink>
   );
 }

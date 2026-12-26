@@ -15,7 +15,7 @@ export const metadata = pageMetadata({
 
 export default function BroadwayResidentialsPage() {
   return (
-    <PageShell className="evc-wcyV3 evc-u1NDz evc-az4c1j" background="var(--token-7df4512d-fde4-4dc3-8272-5a2dba68f2c7, rgb(220, 228, 234))">
+    <PageShell className="evc-wcyV3 evc-u1NDz evc-az4c1j" background="var(--bg-dce4ea, var(--token-7df4512d-fde4-4dc3-8272-5a2dba68f2c7, rgb(220, 228, 234)))">
       <div className="ssr-variant hidden-1nqb9nv hidden-auq9s0">
         <EnterOnLoad
           className="evc-19sdrfo-container"

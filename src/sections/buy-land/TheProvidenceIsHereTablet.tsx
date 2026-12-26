@@ -5,7 +5,7 @@ export function TheProvidenceIsHereTablet() {
   return (
     <SiteLink
       className="evc-zJSiS evc-yynjtv evc-v-yynjtv evc-py66t8"
-      style={{ backgroundColor: 'rgb(216, 200, 232)', width: '100%', borderRadius: '24px' }}
+      style={{ backgroundColor: 'var(--bg-d8c8e8, rgb(216, 200, 232))', width: '100%', borderRadius: '24px' }}
       href="/the-providence"
     >
       <div className="evc-1umxcnc">

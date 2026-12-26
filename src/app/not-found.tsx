@@ -21,7 +21,7 @@ export const metadata = pageMetadata({
 
 export default function NotFoundPage() {
   return (
-    <PageShell className="evc-Z5RTz evc-2wfKm evc-PRYK9 evc-pXeUb evc-1xffu6p" background="var(--token-f0989dd8-6b42-4981-882e-6f9fe7f602ce, rgb(234, 232, 225))">
+    <PageShell className="evc-Z5RTz evc-2wfKm evc-PRYK9 evc-pXeUb evc-1xffu6p" background="var(--bg-eae8e1, var(--token-f0989dd8-6b42-4981-882e-6f9fe7f602ce, rgb(234, 232, 225)))">
       <div className="ssr-variant hidden-19mzv1p">
         <div className="evc-1cg5vsx-container" />
       </div>

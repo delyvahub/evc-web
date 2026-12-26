@@ -20,7 +20,7 @@ export const metadata = pageMetadata({
 
 export default function HomePage() {
   return (
-    <PageShell className="evc-gGvVi evc-2wfKm evc-PRYK9 evc-pXeUb evc-hhj99y" background="var(--token-f0989dd8-6b42-4981-882e-6f9fe7f602ce, rgb(234, 232, 225))">
+    <PageShell className="evc-gGvVi evc-2wfKm evc-PRYK9 evc-pXeUb evc-hhj99y" background="var(--bg-eae8e1, var(--token-f0989dd8-6b42-4981-882e-6f9fe7f602ce, rgb(234, 232, 225)))">
       <div className="ssr-variant hidden-wcbn0n">
         <div className="evc-1o9t1qo-container" />
       </div>

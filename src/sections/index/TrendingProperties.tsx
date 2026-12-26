@@ -61,7 +61,7 @@ export function TrendingProperties() {
         >
           <SiteLink
             className="evc-zJSiS evc-yynjtv evc-v-123u998 evc-py66t8"
-            style={{ backgroundColor: 'var(--token-7df4512d-fde4-4dc3-8272-5a2dba68f2c7, rgb(220, 228, 234))', width: '100%', borderRadius: '24px' }}
+            style={{ backgroundColor: 'var(--bg-dce4ea, var(--token-7df4512d-fde4-4dc3-8272-5a2dba68f2c7, rgb(220, 228, 234)))', width: '100%', borderRadius: '24px' }}
           >
             <WhereInnovationMeetsElegancePhone />
           </SiteLink>
@@ -123,7 +123,7 @@ export function TrendingProperties() {
         >
           <SiteLink
             className="evc-meD8Z evc-v3p0go evc-v-14flwlt evc-1dp6sjw"
-            style={{ backgroundColor: 'var(--token-b2837698-6ae6-4c82-bb5e-046d1e3a6648, rgb(232, 255, 186))', width: '100%', borderRadius: '24px' }}
+            style={{ backgroundColor: 'var(--bg-e8ffba, var(--token-b2837698-6ae6-4c82-bb5e-046d1e3a6648, rgb(232, 255, 186)))', width: '100%', borderRadius: '24px' }}
           >
             <IderaMeaningEasePeacePhone2 />
           </SiteLink>

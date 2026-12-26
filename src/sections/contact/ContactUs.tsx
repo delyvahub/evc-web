@@ -68,7 +68,7 @@ export function ContactUs() {
             </div>
           </label>
           <div className="evc-s5hl7k-container">
-            <SubmitButton className="evc-8Fd1k evc-ha9kzr evc-v-ha9kzr" hoverColor="rgb(125, 68, 199)" style={{ backgroundColor: 'var(--token-c3b5f6a7-251b-4724-88fe-6468b771ecc8, rgb(153, 84, 242))', height: '100%', width: '100%', borderRadius: '10px' }}>
+            <SubmitButton className="evc-8Fd1k evc-ha9kzr evc-v-ha9kzr" hoverColor="rgb(125, 68, 199)" style={{ backgroundColor: 'var(--bg-9954f2, var(--token-c3b5f6a7-251b-4724-88fe-6468b771ecc8, rgb(153, 84, 242)))', height: '100%', width: '100%', borderRadius: '10px' }}>
               <div className="evc-vytif7 t-250" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-251">
                   Submit

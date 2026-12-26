@@ -15,7 +15,7 @@ export const metadata = pageMetadata({
 
 export default function PrivacyPolicyPage() {
   return (
-    <PageShell className="evc-xxzzF evc-10xv86z" background="var(--token-f0989dd8-6b42-4981-882e-6f9fe7f602ce, rgb(234, 232, 225))">
+    <PageShell className="evc-xxzzF evc-10xv86z" background="var(--bg-eae8e1, var(--token-f0989dd8-6b42-4981-882e-6f9fe7f602ce, rgb(234, 232, 225)))">
       <div className="ssr-variant hidden-1gevu6f">
         <div className="evc-ca4wjc-container" />
       </div>

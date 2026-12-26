@@ -18,7 +18,7 @@ export const metadata = pageMetadata({
 
 export default function BuildProjectsPage() {
   return (
-    <PageShell className="evc-zoz5l evc-sm7g0g" background="var(--token-f0989dd8-6b42-4981-882e-6f9fe7f602ce, rgb(234, 232, 225))">
+    <PageShell className="evc-zoz5l evc-sm7g0g" background="var(--bg-eae8e1, var(--token-f0989dd8-6b42-4981-882e-6f9fe7f602ce, rgb(234, 232, 225)))">
       <div className="ssr-variant hidden-1timo5b">
         <EnterOnLoad
           className="evc-7qmp4t-container"

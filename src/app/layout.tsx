@@ -1,7 +1,9 @@
 import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
 import { MotionProvider } from '@/components/motion/MotionProvider';
+import { DisplaySettings } from '@/components/site/DisplaySettings';
 import { SITE_META } from '@/data/site';
+import { THEME_SCRIPT } from '@/lib/theme';
 import '@/styles/globals.css';
 
 export const metadata: Metadata = {
@@ -13,9 +15,13 @@ export const viewport: Viewport = { width: 'device-width', initialScale: 1 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+      </head>
       <body>
         <MotionProvider>{children}</MotionProvider>
+        <DisplaySettings />
       </body>
     </html>
   );

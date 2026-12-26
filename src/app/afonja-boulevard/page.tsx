@@ -15,7 +15,7 @@ export const metadata = pageMetadata({
 
 export default function AfonjaBoulevardPage() {
   return (
-    <PageShell className="evc-ROMrC evc-u1NDz evc-ltaj9u" background="var(--token-d6c6c240-81d1-457a-acc7-2c9ba215693c, rgb(210, 232, 200))">
+    <PageShell className="evc-ROMrC evc-u1NDz evc-ltaj9u" background="var(--bg-d2e8c8, var(--token-d6c6c240-81d1-457a-acc7-2c9ba215693c, rgb(210, 232, 200)))">
       <div className="ssr-variant hidden-140t1n1 hidden-fd8f64">
         <EnterOnLoad
           className="evc-1tvyao6-container"

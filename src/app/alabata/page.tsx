@@ -15,7 +15,7 @@ export const metadata = pageMetadata({
 
 export default function AlabataPage() {
   return (
-    <PageShell className="evc-Zf2wl evc-u1NDz evc-28hnnd" background="var(--token-da647a58-b58e-4d41-b5c8-1f6cb36d7945, rgb(248, 222, 255))">
+    <PageShell className="evc-Zf2wl evc-u1NDz evc-28hnnd" background="var(--bg-f8deff, var(--token-da647a58-b58e-4d41-b5c8-1f6cb36d7945, rgb(248, 222, 255)))">
       <div className="ssr-variant hidden-ni5x61 hidden-k8mgvt">
         <EnterOnLoad
           className="evc-dhsj6n-container"

@@ -10,14 +10,14 @@ export function StartYourRealEstate() {
           <div className="ssr-variant hidden-1yujlsv">
             <div
               className="evc-lkTTa evc-1krofk7 evc-v-1krofk7"
-              style={{ backgroundColor: 'rgba(255, 255, 255, 0)', height: '100%', width: '100%' }}
+              style={{ backgroundColor: 'var(--bg-ffffff0, rgba(255, 255, 255, 0))', height: '100%', width: '100%' }}
             >
               <Reveal
                 className="evc-bokxeq"
                 effect="fadeInSpring"
                 style={{ backgroundColor: 'var(--token-cae45f31-57d3-43fb-a70c-d1a24f53e8a5, rgb(33, 40, 59))', borderRadius: '20px' }}
               >
-                <div className="evc-zcgtox" style={{ backgroundColor: 'rgba(255, 255, 255, 0)' }}>
+                <div className="evc-zcgtox" style={{ backgroundColor: 'var(--bg-ffffff0, rgba(255, 255, 255, 0))' }}>
                   <div className="evc-11j7f5b t-70" data-evc-component-type="RichTextContainer">
                     <h2 className="evc-text t-71">
                       Start Your Real Estate Investment Today
@@ -32,9 +32,9 @@ export function StartYourRealEstate() {
                 <div className="evc-1h2z15m-container">
                   <HoverGroup
                     className="evc-KbEtp evc-426qoq evc-v-rt5o8z evc-1y4suc8 t-74"
-                    hover={{ backgroundColor: 'rgb(232, 232, 232)' }}
+                    hover={{ backgroundColor: 'var(--bg-e8e8e8, rgb(232, 232, 232))' }}
                     as="a"
-                    style={{ backgroundColor: 'rgb(255, 255, 255)', height: '100%', width: '100%', borderRadius: '8px' }}
+                    style={{ backgroundColor: 'var(--bg-ffffff, rgb(255, 255, 255))', height: '100%', width: '100%', borderRadius: '8px' }}
                     href="/portfolio"
                   >
                     <div className="evc-19phku6 t-75" data-evc-component-type="RichTextContainer">
@@ -53,14 +53,14 @@ export function StartYourRealEstate() {
           <div className="ssr-variant hidden-1a6m6zs">
             <div
               className="evc-lkTTa evc-1krofk7 evc-v-en4m1f"
-              style={{ backgroundColor: 'rgba(255, 255, 255, 0)', height: '100%', width: '100%' }}
+              style={{ backgroundColor: 'var(--bg-ffffff0, rgba(255, 255, 255, 0))', height: '100%', width: '100%' }}
             >
               <Reveal
                 className="evc-bokxeq"
                 effect="fadeInSpring"
                 style={{ backgroundColor: 'var(--token-cae45f31-57d3-43fb-a70c-d1a24f53e8a5, rgb(33, 40, 59))', borderRadius: '20px' }}
               >
-                <div className="evc-zcgtox" style={{ backgroundColor: 'rgba(255, 255, 255, 0)' }}>
+                <div className="evc-zcgtox" style={{ backgroundColor: 'var(--bg-ffffff0, rgba(255, 255, 255, 0))' }}>
                   <div className="evc-11j7f5b t-70" data-evc-component-type="RichTextContainer">
                     <h2 className="evc-text t-71">
                       Start Your Real Estate Investment Today
@@ -75,9 +75,9 @@ export function StartYourRealEstate() {
                 <div className="evc-1h2z15m-container">
                   <HoverGroup
                     className="evc-KbEtp evc-426qoq evc-v-rt5o8z evc-1y4suc8 t-74"
-                    hover={{ backgroundColor: 'rgb(232, 232, 232)' }}
+                    hover={{ backgroundColor: 'var(--bg-e8e8e8, rgb(232, 232, 232))' }}
                     as="a"
-                    style={{ backgroundColor: 'rgb(255, 255, 255)', height: '100%', width: '100%', borderRadius: '8px' }}
+                    style={{ backgroundColor: 'var(--bg-ffffff, rgb(255, 255, 255))', height: '100%', width: '100%', borderRadius: '8px' }}
                     href="/portfolio"
                   >
                     <div className="evc-19phku6 t-75" data-evc-component-type="RichTextContainer">
@@ -99,14 +99,14 @@ export function StartYourRealEstate() {
         <div className="evc-144h7vy-container">
           <div
             className="evc-lkTTa evc-1krofk7 evc-v-1u3sc6q"
-            style={{ backgroundColor: 'rgba(255, 255, 255, 0)', height: '100%', width: '100%' }}
+            style={{ backgroundColor: 'var(--bg-ffffff0, rgba(255, 255, 255, 0))', height: '100%', width: '100%' }}
           >
             <Reveal
               className="evc-bokxeq"
               effect="fadeInSpring"
               style={{ backgroundColor: 'var(--token-cae45f31-57d3-43fb-a70c-d1a24f53e8a5, rgb(33, 40, 59))', borderRadius: '20px' }}
             >
-              <div className="evc-zcgtox" style={{ backgroundColor: 'rgba(255, 255, 255, 0)' }}>
+              <div className="evc-zcgtox" style={{ backgroundColor: 'var(--bg-ffffff0, rgba(255, 255, 255, 0))' }}>
                 <div className="evc-11j7f5b t-70" data-evc-component-type="RichTextContainer">
                   <h2 className="evc-text t-79">
                     Start Your Real Estate Investment Today
@@ -121,9 +121,9 @@ export function StartYourRealEstate() {
               <div className="evc-1h2z15m-container">
                 <HoverGroup
                   className="evc-KbEtp evc-426qoq evc-v-rt5o8z evc-1y4suc8 t-74"
-                  hover={{ backgroundColor: 'rgb(232, 232, 232)' }}
+                  hover={{ backgroundColor: 'var(--bg-e8e8e8, rgb(232, 232, 232))' }}
                   as="a"
-                  style={{ backgroundColor: 'rgb(255, 255, 255)', height: '100%', width: '100%', borderRadius: '8px' }}
+                  style={{ backgroundColor: 'var(--bg-ffffff, rgb(255, 255, 255))', height: '100%', width: '100%', borderRadius: '8px' }}
                   href="/portfolio"
                 >
                   <div className="evc-19phku6 t-75" data-evc-component-type="RichTextContainer">
@@ -144,14 +144,14 @@ export function StartYourRealEstate() {
         <div className="evc-144h7vy-container">
           <div
             className="evc-lkTTa evc-1krofk7 evc-v-qns9yp"
-            style={{ backgroundColor: 'rgba(255, 255, 255, 0)', height: '100%', width: '100%' }}
+            style={{ backgroundColor: 'var(--bg-ffffff0, rgba(255, 255, 255, 0))', height: '100%', width: '100%' }}
           >
             <Reveal
               className="evc-bokxeq"
               effect="fadeInSpring"
               style={{ backgroundColor: 'var(--token-cae45f31-57d3-43fb-a70c-d1a24f53e8a5, rgb(33, 40, 59))', borderRadius: '0px' }}
             >
-              <div className="evc-zcgtox" style={{ backgroundColor: 'rgba(255, 255, 255, 0)' }}>
+              <div className="evc-zcgtox" style={{ backgroundColor: 'var(--bg-ffffff0, rgba(255, 255, 255, 0))' }}>
                 <div className="evc-11j7f5b t-70" data-evc-component-type="RichTextContainer">
                   <h2 className="evc-text t-77">
                     Start Your Real Estate Investment Today!
@@ -166,9 +166,9 @@ export function StartYourRealEstate() {
               <div className="evc-1h2z15m-container">
                 <HoverGroup
                   className="evc-KbEtp evc-426qoq evc-v-rt5o8z evc-1y4suc8 t-74"
-                  hover={{ backgroundColor: 'rgb(232, 232, 232)' }}
+                  hover={{ backgroundColor: 'var(--bg-e8e8e8, rgb(232, 232, 232))' }}
                   as="a"
-                  style={{ backgroundColor: 'rgb(255, 255, 255)', height: '100%', width: '100%', borderRadius: '8px' }}
+                  style={{ backgroundColor: 'var(--bg-ffffff, rgb(255, 255, 255))', height: '100%', width: '100%', borderRadius: '8px' }}
                   href="/portfolio"
                 >
                   <div className="evc-19phku6 t-75" data-evc-component-type="RichTextContainer">

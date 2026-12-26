@@ -15,7 +15,7 @@ export const metadata = pageMetadata({
 
 export default function MoniyaPage() {
   return (
-    <PageShell className="evc-ibYMp evc-u1NDz evc-1df5za8" background="var(--token-da647a58-b58e-4d41-b5c8-1f6cb36d7945, rgb(248, 222, 255))">
+    <PageShell className="evc-ibYMp evc-u1NDz evc-1df5za8" background="var(--bg-f8deff, var(--token-da647a58-b58e-4d41-b5c8-1f6cb36d7945, rgb(248, 222, 255)))">
       <div className="ssr-variant hidden-azke1s hidden-bdd1pn">
         <EnterOnLoad
           className="evc-1enjezt-container"

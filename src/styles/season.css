@@ -1,0 +1,52 @@
+/* Display settings button, dark-mode hand fixes and the Christmas look. */
+:root { --ui-card: #fff; --ui-line: #e3e0d9; --ui-ink: #21283b; --season-red: #c8161f; --season-gold: #d4a017; --season-green: #0f7a3a; }
+html[data-theme="dark"] { --ui-card: #192033; --ui-line: #313a50; --ui-ink: #eef0f4; }
+html[data-theme="dark"] { background: #0f131d; }
+:where(html[data-theme="dark"]) body { background-color: #0f131d; color: #e6e8ee; }
+
+.brand-logo { position: relative; }
+.brand-dark { display: none !important; }
+html[data-theme="dark"] .brand-light { display: none !important; }
+html[data-theme="dark"] .brand-dark { display: block !important; }
+html[data-theme="dark"] .site-nav { background: rgba(15, 19, 29, 0.75); }
+html[data-theme="dark"] .site-nav.is-open { background: #0f131d; }
+html[data-theme="dark"] .nav-menu-button > span { background: #eef0f4; }
+html[data-theme="dark"] .particle-field { opacity: 0.3; }
+html[data-theme="dark"] { --press-card: #e9e7e2; }
+
+.display-settings { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 2147482500; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+.settings-button { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--ui-line); background: var(--ui-card); color: var(--ui-ink); font-size: 20px; cursor: pointer; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2); }
+.settings-panel { width: 230px; padding: 8px; border-radius: 14px; border: 1px solid var(--ui-line); background: var(--ui-card); color: var(--ui-ink); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25); font-family: Inter, sans-serif; font-size: 13px; }
+.settings-title { padding: 6px 8px; font-size: 11px; opacity: 0.65; }
+.settings-themes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+.settings-themes button { padding: 8px 0; border-radius: 8px; border: 1px solid var(--ui-line); background: none; color: inherit; font: inherit; text-transform: capitalize; cursor: pointer; }
+.settings-themes button[aria-pressed="true"] { background: #f57f25; border-color: #f57f25; color: #fff; }
+.settings-row { display: flex; justify-content: space-between; align-items: center; padding: 8px; cursor: pointer; }
+.settings-row input { width: 16px; height: 16px; accent-color: var(--season-green); }
+.settings-row:has(input:disabled) { opacity: 0.5; cursor: not-allowed; }
+
+/* Ribbon along the top of the window. */
+html[data-season="christmas"]::before { content: ""; position: fixed; inset: 0 0 auto 0; height: 3px; z-index: 2147483000; pointer-events: none; background: repeating-linear-gradient(90deg, var(--season-red) 0 28px, var(--season-gold) 28px 36px, var(--season-green) 36px 64px, var(--season-gold) 64px 72px); }
+
+/* Snowflakes over the page; clicks pass through. */
+html[data-season="christmas"]::after { content: ""; position: fixed; inset: -140px 0 0 0; z-index: 2147482000; pointer-events: none; opacity: 0; transition: opacity 0.6s; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cpath d='M21 34H39M25.5 26.2L34.5 41.8M34.5 26.2L25.5 41.8M94 80H106M97 74.8L103 85.2M103 74.8L97 85.2M49.5 112H58.5M51.8 108.1L56.2 115.9M56.2 108.1L51.8 115.9M114.5 18H121.5M116.2 15L119.8 21M119.8 15L116.2 21' stroke='%238fb8a5' stroke-opacity='0.5' stroke-width='1.6' stroke-linecap='round' fill='none'/%3E%3C/svg%3E"); animation: season-drift 24s linear infinite; }
+html[data-season="christmas"][data-flakes="on"]::after { opacity: 0.45; }
+html[data-season="christmas"][data-snow="off"]::after { animation: none; }
+@keyframes season-drift { to { transform: translateY(140px); } }
+
+/* Santa hat on the door of the logo. */
+html[data-season="christmas"] .brand-logo::after { content: ""; position: absolute; z-index: 2; width: 34%; aspect-ratio: 205 / 175; right: -9%; top: -8%; background: url("/seasonal/santa-hat.png") center / contain no-repeat; pointer-events: none; }
+html.season-entering .brand-logo::after { animation: season-hat 2s 1.6s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+@keyframes season-hat { from { opacity: 0; transform: translateY(-55%) rotate(-14deg); } 50% { opacity: 1; } }
+
+html.season-entering::view-transition-old(root), html.season-leaving::view-transition-new(root) { animation: none; }
+html.season-entering::view-transition-new(root) { animation: season-reveal 2.8s cubic-bezier(0.65, 0, 0.35, 1) both; }
+html.season-leaving::view-transition-old(root) { z-index: 1; animation: season-reveal 2.8s cubic-bezier(0.65, 0, 0.35, 1) reverse both; }
+@keyframes season-reveal { from { clip-path: circle(0 at var(--reveal-x, 50%) var(--reveal-y, 0px)); } to { clip-path: circle(150vmax at var(--reveal-x, 50%) var(--reveal-y, 0px)); } }
+
+.season-greeting { position: fixed; top: 84px; left: 50%; translate: -50% 0; z-index: 2147483000; display: flex; align-items: center; gap: 12px; white-space: nowrap; max-width: calc(100vw - 24px); padding: 10px 14px 10px 18px; border-radius: 999px; border: 1px solid var(--ui-line); background: var(--ui-card); color: var(--ui-ink); font-family: Inter, sans-serif; font-size: 14px; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25); animation: season-greet 7s ease 0.7s both; }
+.season-greeting button { border: 0; background: none; color: inherit; cursor: pointer; }
+@keyframes season-greet { 0%, 100% { opacity: 0; transform: translateY(-12px); } 8%, 92% { opacity: 1; transform: none; } }
+
+@media (prefers-reduced-motion: reduce) { html[data-season="christmas"]::after, .season-greeting { animation: none; } }
+@media print { html[data-season="christmas"]::before, html[data-season="christmas"]::after, .display-settings, .season-greeting { display: none !important; } }

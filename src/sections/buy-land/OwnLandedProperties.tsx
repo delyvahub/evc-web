@@ -6,7 +6,7 @@ export function OwnLandedProperties() {
     <div className="evc-1fkm24t">
       <div className="evc-4bugvq">
         <div className="evc-11ryhof-container">
-          <ParticleField background="rgb(255, 255, 255)" />
+          <ParticleField background="var(--bg-ffffff, rgb(255, 255, 255))" />
         </div>
       </div>
       <div className="evc-n4glcp">

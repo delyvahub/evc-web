@@ -5,7 +5,7 @@ export function WhereInnovationMeetsEleganceTablet2() {
   return (
     <SiteLink
       className="evc-zJSiS evc-yynjtv evc-v-yynjtv evc-py66t8"
-      style={{ backgroundColor: 'var(--token-d6c6c240-81d1-457a-acc7-2c9ba215693c, rgb(210, 232, 200))', width: '100%', borderRadius: '24px' }}
+      style={{ backgroundColor: 'var(--bg-d2e8c8, var(--token-d6c6c240-81d1-457a-acc7-2c9ba215693c, rgb(210, 232, 200)))', width: '100%', borderRadius: '24px' }}
       href="/afonja-boulevard"
     >
       <div className="evc-1umxcnc">

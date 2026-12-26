@@ -6,7 +6,7 @@ export function AProjectThatAimsPhone() {
   return (
     <SiteLink
       className="evc-cfLGg evc-1tswxhv evc-v-1uen5zr evc-15vpad5"
-      style={{ backgroundColor: 'rgb(222, 222, 222)', width: '100%', borderRadius: '24px' }}
+      style={{ backgroundColor: 'var(--bg-dedede, rgb(222, 222, 222))', width: '100%', borderRadius: '24px' }}
     >
       <div className="evc-1n7elpt">
         <div className="evc-1kzvshk" style={{ borderRadius: '15px' }}>

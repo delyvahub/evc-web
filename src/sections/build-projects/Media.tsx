@@ -8,7 +8,7 @@ export function Media() {
     <div className="evc-1ee1fl4 hidden-1timo5b">
       <div className="evc-16f3zse">
         <div className="evc-10f7d1m-container">
-          <ParticleField background="rgb(255, 255, 255)" />
+          <ParticleField background="var(--bg-ffffff, rgb(255, 255, 255))" />
         </div>
       </div>
       <Reveal className="evc-qx8bqg-container" effect="fadeUp2">

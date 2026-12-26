@@ -16,7 +16,7 @@ export function MakingRealtyDreamsA() {
         <div className="evc-je6u98">
           <div className="evc-183wpoq">
             <div className="evc-jqg3j6-container">
-              <ParticleField background="rgb(255, 255, 255)" />
+              <ParticleField background="var(--bg-ffffff, rgb(255, 255, 255))" />
             </div>
           </div>
           <div className="evc-cyqcxf">
@@ -31,7 +31,7 @@ export function MakingRealtyDreamsA() {
       <div className="evc-1t9gu49">
         <div className="evc-wb7t3t">
           <div className="evc-132gm8t-container">
-            <ParticleField background="rgb(255, 255, 255)" />
+            <ParticleField background="var(--bg-ffffff, rgb(255, 255, 255))" />
           </div>
         </div>
         <div className="evc-ha3dxj">

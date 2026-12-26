@@ -15,7 +15,7 @@ export const metadata = pageMetadata({
 
 export default function VisionSmartCityPage() {
   return (
-    <PageShell className="evc-BstX1 evc-u1NDz evc-17326pw" background="var(--token-7df4512d-fde4-4dc3-8272-5a2dba68f2c7, rgb(220, 228, 234))">
+    <PageShell className="evc-BstX1 evc-u1NDz evc-17326pw" background="var(--bg-dce4ea, var(--token-7df4512d-fde4-4dc3-8272-5a2dba68f2c7, rgb(220, 228, 234)))">
       <div className="ssr-variant hidden-1rjm8xe hidden-1rs4xjl">
         <EnterOnLoad
           className="evc-1sa0nz3-container"

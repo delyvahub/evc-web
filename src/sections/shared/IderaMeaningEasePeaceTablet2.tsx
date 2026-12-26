@@ -5,7 +5,7 @@ export function IderaMeaningEasePeaceTablet2() {
   return (
     <SiteLink
       className="evc-meD8Z evc-v3p0go evc-v-v3p0go evc-1dp6sjw"
-      style={{ backgroundColor: 'var(--token-b2837698-6ae6-4c82-bb5e-046d1e3a6648, rgb(232, 255, 186))', width: '100%', borderRadius: '24px' }}
+      style={{ backgroundColor: 'var(--bg-e8ffba, var(--token-b2837698-6ae6-4c82-bb5e-046d1e3a6648, rgb(232, 255, 186)))', width: '100%', borderRadius: '24px' }}
     >
       <div className="evc-2g7rdu">
         <div className="evc-1e44n1">

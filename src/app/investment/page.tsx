@@ -17,7 +17,7 @@ export const metadata = pageMetadata({
 
 export default function InvestmentPage() {
   return (
-    <PageShell className="evc-1MDXf evc-1eiqqlf" background="var(--token-f0989dd8-6b42-4981-882e-6f9fe7f602ce, rgb(234, 232, 225))">
+    <PageShell className="evc-1MDXf evc-1eiqqlf" background="var(--bg-eae8e1, var(--token-f0989dd8-6b42-4981-882e-6f9fe7f602ce, rgb(234, 232, 225)))">
       <div className="ssr-variant hidden-f5jffn hidden-1zjhh6">
         <EnterOnLoad
           className="evc-1sejpcd-container"

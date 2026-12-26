@@ -15,7 +15,7 @@ export const metadata = pageMetadata({
 
 export default function IderaFarmCityPage() {
   return (
-    <PageShell className="evc-xOFjC evc-u1NDz evc-q5w1n" background="var(--token-a4b58359-a581-4cca-89bf-2a6250743ac8, rgb(237, 255, 201))">
+    <PageShell className="evc-xOFjC evc-u1NDz evc-q5w1n" background="var(--bg-edffc9, var(--token-a4b58359-a581-4cca-89bf-2a6250743ac8, rgb(237, 255, 201)))">
       <div className="ssr-variant hidden-lv3crn hidden-h0olpm">
         <EnterOnLoad
           className="evc-7ni66g-container"

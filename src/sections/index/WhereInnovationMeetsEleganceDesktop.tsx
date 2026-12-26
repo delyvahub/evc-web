@@ -6,7 +6,7 @@ export function WhereInnovationMeetsEleganceDesktop() {
   return (
     <SiteLink
       className="evc-zJSiS evc-yynjtv evc-v-yynjtv evc-py66t8"
-      style={{ backgroundColor: 'var(--token-7df4512d-fde4-4dc3-8272-5a2dba68f2c7, rgb(220, 228, 234))', width: '100%', borderRadius: '24px' }}
+      style={{ backgroundColor: 'var(--bg-dce4ea, var(--token-7df4512d-fde4-4dc3-8272-5a2dba68f2c7, rgb(220, 228, 234)))', width: '100%', borderRadius: '24px' }}
     >
       <div className="evc-1umxcnc">
         <div className="evc-nhlghp">

@@ -6,7 +6,7 @@ export function AProjectThatAimsPhone2() {
   return (
     <SiteLink
       className="evc-cfLGg evc-1tswxhv evc-v-1uen5zr evc-15vpad5"
-      style={{ backgroundColor: 'var(--token-7df4512d-fde4-4dc3-8272-5a2dba68f2c7, rgb(220, 228, 234))', width: '100%', borderRadius: '24px' }}
+      style={{ backgroundColor: 'var(--bg-dce4ea, var(--token-7df4512d-fde4-4dc3-8272-5a2dba68f2c7, rgb(220, 228, 234)))', width: '100%', borderRadius: '24px' }}
       href="/vision-smart-city"
     >
       <div className="evc-1n7elpt">

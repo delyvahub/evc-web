@@ -16,7 +16,7 @@ export const metadata = pageMetadata({
 
 export default function TheProvidencePage() {
   return (
-    <PageShell className="evc-nlRLN evc-pXeUb evc-1mbdpxr" background="var(--token-f0989dd8-6b42-4981-882e-6f9fe7f602ce, rgb(234, 232, 225))">
+    <PageShell className="evc-nlRLN evc-pXeUb evc-1mbdpxr" background="var(--bg-eae8e1, var(--token-f0989dd8-6b42-4981-882e-6f9fe7f602ce, rgb(234, 232, 225)))">
       <div className="ssr-variant hidden-eqjqm3">
         <EnterOnLoad
           className="evc-qgdoyy-container"

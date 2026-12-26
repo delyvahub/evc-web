@@ -34,7 +34,7 @@ export function ThisNewMasterpieceOfDesktop() {
             <div className="evc-1iui2o7-container">
               <div
                 className="evc-3F3Ys evc-13quw5w evc-v-13quw5w"
-                style={{ backgroundColor: 'var(--token-d6c6c240-81d1-457a-acc7-2c9ba215693c, rgb(210, 232, 200))', borderRadius: '36px' }}
+                style={{ backgroundColor: 'var(--bg-d2e8c8, var(--token-d6c6c240-81d1-457a-acc7-2c9ba215693c, rgb(210, 232, 200)))', borderRadius: '36px' }}
               >
                 <div className="evc-5z9j0c-container">
                   <div style={{ display: 'contents' }} />
@@ -49,7 +49,7 @@ export function ThisNewMasterpieceOfDesktop() {
             <div className="evc-u65mnm-container">
               <div
                 className="evc-3F3Ys evc-13quw5w evc-v-13quw5w"
-                style={{ backgroundColor: 'var(--token-d6c6c240-81d1-457a-acc7-2c9ba215693c, rgb(210, 232, 200))', borderRadius: '36px' }}
+                style={{ backgroundColor: 'var(--bg-d2e8c8, var(--token-d6c6c240-81d1-457a-acc7-2c9ba215693c, rgb(210, 232, 200)))', borderRadius: '36px' }}
               >
                 <div className="evc-5z9j0c-container">
                   <div style={{ display: 'contents' }} />
@@ -64,7 +64,7 @@ export function ThisNewMasterpieceOfDesktop() {
             <div className="evc-11ay05v-container">
               <div
                 className="evc-3F3Ys evc-13quw5w evc-v-13quw5w"
-                style={{ backgroundColor: 'var(--token-d6c6c240-81d1-457a-acc7-2c9ba215693c, rgb(210, 232, 200))', borderRadius: '36px' }}
+                style={{ backgroundColor: 'var(--bg-d2e8c8, var(--token-d6c6c240-81d1-457a-acc7-2c9ba215693c, rgb(210, 232, 200)))', borderRadius: '36px' }}
               >
                 <div className="evc-5z9j0c-container">
                   <div style={{ display: 'contents' }} />

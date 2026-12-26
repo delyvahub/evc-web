@@ -5,7 +5,7 @@ export function ThisNewMasterpieceOfPhone2() {
   return (
     <div
       className="evc-ul1Gd evc-50co8b evc-v-1lbmuvx"
-      style={{ backgroundColor: 'rgb(255, 255, 235)', width: '100%', borderRadius: '24px' }}
+      style={{ backgroundColor: 'var(--bg-ffffeb, rgb(255, 255, 235))', width: '100%', borderRadius: '24px' }}
     >
       <div className="evc-rw0v20">
         <div className="evc-kib4bj" style={{ borderRadius: '15px' }}>

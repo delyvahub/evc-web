@@ -15,7 +15,7 @@ export const metadata = pageMetadata({
 
 export default function OmuEpePage() {
   return (
-    <PageShell className="evc-aAKqw evc-u1NDz evc-m3i0j8" background="var(--token-da647a58-b58e-4d41-b5c8-1f6cb36d7945, rgb(248, 222, 255))">
+    <PageShell className="evc-aAKqw evc-u1NDz evc-m3i0j8" background="var(--bg-f8deff, var(--token-da647a58-b58e-4d41-b5c8-1f6cb36d7945, rgb(248, 222, 255)))">
       <div className="ssr-variant hidden-o6qkrv hidden-1hdl0g">
         <EnterOnLoad
           className="evc-1o353v7-container"

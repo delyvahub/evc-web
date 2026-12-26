@@ -50,7 +50,7 @@ export function BuySellAndList2() {
         </SiteLink>
         <SiteLink
           className="evc-17s1o4k evc-19homf4"
-          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'rgba(0,0,0,1)', color: 'rgba(0,0,0,1)' }}
+          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'var(--fg-000000, rgba(0,0,0,1))', color: 'var(--fg-000000, rgba(0,0,0,1))' }}
           href="https://x.com/evc_ng"
           target="_blank"
           aria-hidden="true"
@@ -61,7 +61,7 @@ export function BuySellAndList2() {
         </SiteLink>
         <div
           className="evc-ed8bvz"
-          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'rgba(0,0,0,1)', color: 'rgba(0,0,0,1)' }}
+          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'var(--fg-000000, rgba(0,0,0,1))', color: 'var(--fg-000000, rgba(0,0,0,1))' }}
           aria-hidden="true"
         >
           <div className="svgContainer" style={{ width: '100%', height: '100%', aspectRatio: 'inherit' }}>
@@ -70,7 +70,7 @@ export function BuySellAndList2() {
         </div>
         <div
           className="evc-15mjjnb"
-          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'rgba(0,0,0,1)', color: 'rgba(0,0,0,1)' }}
+          style={{ imageRendering: 'pixelated', flexShrink: 0, fill: 'var(--fg-000000, rgba(0,0,0,1))', color: 'var(--fg-000000, rgba(0,0,0,1))' }}
           aria-hidden="true"
         >
           <div className="svgContainer" style={{ width: '100%', height: '100%', aspectRatio: 'inherit' }}>

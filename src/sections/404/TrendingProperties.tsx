@@ -51,7 +51,7 @@ export function TrendingProperties() {
         >
           <SiteLink
             className="evc-zJSiS evc-yynjtv evc-v-yynjtv evc-py66t8"
-            style={{ backgroundColor: 'var(--token-d6c6c240-81d1-457a-acc7-2c9ba215693c, rgb(210, 232, 200))', width: '100%', borderRadius: '24px' }}
+            style={{ backgroundColor: 'var(--bg-d2e8c8, var(--token-d6c6c240-81d1-457a-acc7-2c9ba215693c, rgb(210, 232, 200)))', width: '100%', borderRadius: '24px' }}
           >
             <div className="evc-1umxcnc">
               <div className="evc-nhlghp">
@@ -141,7 +141,7 @@ export function TrendingProperties() {
         >
           <SiteLink
             className="evc-zJSiS evc-yynjtv evc-v-123u998 evc-py66t8"
-            style={{ backgroundColor: 'var(--token-d6c6c240-81d1-457a-acc7-2c9ba215693c, rgb(210, 232, 200))', width: '100%', borderRadius: '24px' }}
+            style={{ backgroundColor: 'var(--bg-d2e8c8, var(--token-d6c6c240-81d1-457a-acc7-2c9ba215693c, rgb(210, 232, 200)))', width: '100%', borderRadius: '24px' }}
           >
             <div className="evc-1umxcnc">
               <div className="evc-1kx9w9b" style={{ borderRadius: '15px' }}>
@@ -226,7 +226,7 @@ export function TrendingProperties() {
         >
           <SiteLink
             className="evc-zJSiS evc-yynjtv evc-v-yynjtv evc-py66t8"
-            style={{ backgroundColor: 'var(--token-d6c6c240-81d1-457a-acc7-2c9ba215693c, rgb(210, 232, 200))', width: '100%', borderRadius: '24px' }}
+            style={{ backgroundColor: 'var(--bg-d2e8c8, var(--token-d6c6c240-81d1-457a-acc7-2c9ba215693c, rgb(210, 232, 200)))', width: '100%', borderRadius: '24px' }}
           >
             <div className="evc-1umxcnc">
               <div className="evc-nhlghp">
@@ -350,7 +350,7 @@ export function TrendingProperties() {
         >
           <SiteLink
             className="evc-meD8Z evc-v3p0go evc-v-14flwlt evc-1dp6sjw"
-            style={{ backgroundColor: 'var(--token-d6c6c240-81d1-457a-acc7-2c9ba215693c, rgb(210, 232, 200))', width: '100%', borderRadius: '24px' }}
+            style={{ backgroundColor: 'var(--bg-d2e8c8, var(--token-d6c6c240-81d1-457a-acc7-2c9ba215693c, rgb(210, 232, 200)))', width: '100%', borderRadius: '24px' }}
           >
             <TheLandIsLocatedPhone />
           </SiteLink>

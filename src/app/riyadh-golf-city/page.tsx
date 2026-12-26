@@ -16,7 +16,7 @@ export const metadata = pageMetadata({
 
 export default function RiyadhGolfCityPage() {
   return (
-    <PageShell className="evc-vIjIS evc-u1NDz evc-gforw8" background="var(--token-f0989dd8-6b42-4981-882e-6f9fe7f602ce, rgb(234, 232, 225))">
+    <PageShell className="evc-vIjIS evc-u1NDz evc-gforw8" background="var(--bg-eae8e1, var(--token-f0989dd8-6b42-4981-882e-6f9fe7f602ce, rgb(234, 232, 225)))">
       <div className="ssr-variant hidden-1o9g8q">
         <EnterOnLoad
           className="evc-1uoxl86-container"

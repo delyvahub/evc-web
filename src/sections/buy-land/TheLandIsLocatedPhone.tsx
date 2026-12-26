@@ -6,7 +6,7 @@ export function TheLandIsLocatedPhone() {
   return (
     <SiteLink
       className="evc-zJSiS evc-yynjtv evc-v-123u998 evc-py66t8"
-      style={{ backgroundColor: 'var(--token-779bf994-c88b-4734-bbca-93a3630b98c8, rgb(220, 228, 234))', width: '100%', borderRadius: '24px' }}
+      style={{ backgroundColor: 'var(--bg-dce4ea, var(--token-779bf994-c88b-4734-bbca-93a3630b98c8, rgb(220, 228, 234)))', width: '100%', borderRadius: '24px' }}
       href="/almond-garden"
     >
       <div className="evc-1umxcnc">
@@ -37,7 +37,7 @@ export function TheLandIsLocatedPhone() {
             <div className="evc-15ld62c-container">
               <div
                 className="evc-3F3Ys evc-13quw5w evc-v-1ylje3l"
-                style={{ backgroundColor: 'var(--token-417e1bc0-fae7-40c5-839b-616fc8857e6c, rgb(204, 211, 217))', width: '100%', borderRadius: '36px' }}
+                style={{ backgroundColor: 'var(--bg-ccd3d9, var(--token-417e1bc0-fae7-40c5-839b-616fc8857e6c, rgb(204, 211, 217)))', width: '100%', borderRadius: '36px' }}
               >
                 <div className="evc-5z9j0c-container">
                   <div style={{ display: 'contents' }} />
@@ -52,7 +52,7 @@ export function TheLandIsLocatedPhone() {
             <div className="evc-1qagllu-container">
               <div
                 className="evc-3F3Ys evc-13quw5w evc-v-1ylje3l"
-                style={{ backgroundColor: 'var(--token-417e1bc0-fae7-40c5-839b-616fc8857e6c, rgb(204, 211, 217))', width: '100%', borderRadius: '36px' }}
+                style={{ backgroundColor: 'var(--bg-ccd3d9, var(--token-417e1bc0-fae7-40c5-839b-616fc8857e6c, rgb(204, 211, 217)))', width: '100%', borderRadius: '36px' }}
               >
                 <div className="evc-5z9j0c-container">
                   <div style={{ display: 'contents' }} />
@@ -67,7 +67,7 @@ export function TheLandIsLocatedPhone() {
             <div className="evc-8nto9e-container">
               <div
                 className="evc-3F3Ys evc-13quw5w evc-v-1ylje3l"
-                style={{ backgroundColor: 'var(--token-417e1bc0-fae7-40c5-839b-616fc8857e6c, rgb(204, 211, 217))', width: '100%', borderRadius: '36px' }}
+                style={{ backgroundColor: 'var(--bg-ccd3d9, var(--token-417e1bc0-fae7-40c5-839b-616fc8857e6c, rgb(204, 211, 217)))', width: '100%', borderRadius: '36px' }}
               >
                 <div className="evc-5z9j0c-container">
                   <div style={{ display: 'contents' }} />

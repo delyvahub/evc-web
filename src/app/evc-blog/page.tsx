@@ -16,7 +16,7 @@ export const metadata = pageMetadata({
 
 export default function EvcBlogPage() {
   return (
-    <PageShell className="evc-5kMjl evc-pXeUb evc-13fqxoo" background="var(--token-f0989dd8-6b42-4981-882e-6f9fe7f602ce, rgb(234, 232, 225))">
+    <PageShell className="evc-5kMjl evc-pXeUb evc-13fqxoo" background="var(--bg-eae8e1, var(--token-f0989dd8-6b42-4981-882e-6f9fe7f602ce, rgb(234, 232, 225)))">
       <div className="ssr-variant hidden-1ddcrho hidden-l2g3zs">
         <EnterOnLoad
           className="evc-1hifqqw-container"

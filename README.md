@@ -43,3 +43,9 @@ npm run test:e2e
 ## Old static copy
 
 The `.html` files at the root, their folders, `public/sites/` and `server.js` are the earlier static copy of the Framer site. The Next.js app does not use the HTML files. `vercel.json` builds the Next.js app, but `netlify.toml` still publishes the repository root, so update it before deploying to Netlify.
+
+## Light, dark and Christmas
+
+The button at the bottom right switches Light, Dark or System. From 1 December to 6 January (Lagos time) it also holds the Christmas switches. Set `NEXT_PUBLIC_SEASONAL_THEME=off` to disable the season.
+
+Dark colours are generated into `src/styles/dark.css`. After adding new colours, run `node tools/theme/darken.mjs`.

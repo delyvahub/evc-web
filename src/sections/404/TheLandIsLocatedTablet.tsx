@@ -5,7 +5,7 @@ export function TheLandIsLocatedTablet() {
   return (
     <SiteLink
       className="evc-meD8Z evc-v3p0go evc-v-v3p0go evc-1dp6sjw"
-      style={{ backgroundColor: 'var(--token-d6c6c240-81d1-457a-acc7-2c9ba215693c, rgb(210, 232, 200))', width: '100%', borderRadius: '24px' }}
+      style={{ backgroundColor: 'var(--bg-d2e8c8, var(--token-d6c6c240-81d1-457a-acc7-2c9ba215693c, rgb(210, 232, 200)))', width: '100%', borderRadius: '24px' }}
     >
       <div className="evc-2g7rdu">
         <div className="evc-1e44n1">

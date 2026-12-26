@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { StickyStack } from '@/components/motion/StickyStack';
+import { ProjectStatus } from '@/components/site/ProjectStatus';
 
 interface PageShellProps {
   className: string;
@@ -16,6 +17,7 @@ export function PageShell({ className, background, children }: PageShellProps) {
         {children}
       </div>
       <StickyStack />
+      <ProjectStatus />
     </div>
   );
 }

@@ -6,7 +6,7 @@ import { GetTheLatestGist } from './GetTheLatestGist';
 export function GetTheLatestGist2() {
   return (
     <div className="evc-12x3pod">
-      <Reveal className="evc-1nieuep" effect="fadeIn" id="cta">
+      <Reveal className="news-card evc-1nieuep" effect="fadeIn" id="cta">
         <GetTheLatestGist />
         <div className="evc-107zqav-container" id="107zqav">
           <div className="ssr-variant hidden-wcbn0n">
@@ -30,7 +30,7 @@ export function GetTheLatestGist2() {
           <CoverImage src="/images/PqZa0FsbZMhbbKr0NwZyz94FZo.svg" width={1038} height={704} sizes="(min-width: 1400px) 468px, (min-width: 1200px) and (max-width: 1399.98px) 468px, (max-width: 767.98px) 468px, (min-width: 768px) and (max-width: 1199.98px) 468px" />
         </div>
       </Reveal>
-      <Reveal className="evc-13mcv5h" effect="fadeUp2">
+      <Reveal className="map-card evc-13mcv5h" effect="fadeUp2">
         <div className="evc-k1awkm-container">
           <div
             style={{ height: '100%', width: '100%', position: 'relative', display: 'flex', justifyContent: 'center', alignItems: 'center', overflow: 'hidden', borderRadius: '0px' }}

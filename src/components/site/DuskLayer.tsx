@@ -38,7 +38,8 @@ export function DuskLayer() {
         const radius = parseFloat(style.borderTopLeftRadius);
         if (radius < 8 || style.backgroundColor === 'rgba(0, 0, 0, 0)') continue;
         if (style.backgroundColor === ORANGE && el.offsetHeight < 90) el.classList.add('dusk-cta');
-        else if (el.offsetWidth > 220 && el.offsetHeight > 160) el.classList.add('dusk-card');
+        // Full-width banners and panels stay flat; only smaller cards catch the light.
+        else if (el.offsetWidth > 220 && el.offsetHeight > 160 && el.offsetWidth < window.innerWidth * 0.7 && !el.closest('.news-card, .map-card')) el.classList.add('dusk-card');
       }
     };
     // Again after a moment for content that appears on scroll or after hydration.

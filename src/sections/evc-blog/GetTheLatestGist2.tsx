@@ -6,7 +6,7 @@ import { GetTheLatestGist } from './GetTheLatestGist';
 export function GetTheLatestGist2() {
   return (
     <div className="evc-16w6kg7">
-      <Reveal className="evc-1jhorcr" effect="fadeIn" id="cta">
+      <Reveal className="news-card evc-1jhorcr" effect="fadeIn" id="cta">
         <GetTheLatestGist />
         <div className="evc-1lne6uq-container" id="1lne6uq">
           <div className="ssr-variant hidden-1ddcrho">

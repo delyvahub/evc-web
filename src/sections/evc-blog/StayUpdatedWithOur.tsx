@@ -2,7 +2,7 @@ import { Reveal } from '@/components/motion/Reveal';
 
 export function StayUpdatedWithOur() {
   return (
-    <div className="evc-1n8gbkx">
+    <div className="evc-1n8gbkx blog-hero">
       <div className="evc-19036jo">
         <div className="ssr-variant hidden-1ddcrho hidden-l2g3zs">
           <Reveal className="evc-xcxf00" effect="fadeUp" data-evc-component-type="RichTextContainer">

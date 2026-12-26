@@ -5,7 +5,7 @@ export function TheProvidenceOmuEpe() {
   return (
     <div className="evc-1eawsyb">
       <div className="ssr-variant hidden-bdd1pn">
-        <SiteLink className="evc-5zemwt evc-13efl9d" href="/">
+        <SiteLink className="evc-5zemwt evc-13efl9d" href="/omu-epe">
           <div className="evc-1rgb6ho">
             <CoverImage src="/images/95oFgmJhGUmueUW57ndCFE0pNBY.png" width={4161} height={5201} sizes="(min-width: 1400px) 320px, (min-width: 1200px) and (max-width: 1399.98px) 320px, (min-width: 768px) and (max-width: 1199.98px) max(max((100vw - 100px) / 2, 50px), 100px), (max-width: 767.98px) 320px" />
           </div>
@@ -57,7 +57,7 @@ export function TheProvidenceOmuEpe() {
         </SiteLink>
       </div>
       <div className="ssr-variant hidden-azke1s hidden-1df5za8 hidden-1ibz9wx">
-        <SiteLink className="evc-5zemwt evc-13efl9d" href="/vision-smart-city">
+        <SiteLink className="evc-5zemwt evc-13efl9d" href="/omu-epe">
           <div className="evc-1rgb6ho">
             <CoverImage src="/images/95oFgmJhGUmueUW57ndCFE0pNBY.png" width={4161} height={5201} sizes="(min-width: 1400px) 320px, (min-width: 1200px) and (max-width: 1399.98px) 320px, (min-width: 768px) and (max-width: 1199.98px) max(max((100vw - 100px) / 2, 50px), 100px), (max-width: 767.98px) 320px" />
           </div>
@@ -101,7 +101,7 @@ export function TheProvidenceOmuEpe() {
           </div>
         </SiteLink>
       </div>
-      <SiteLink className="evc-o7zv7y evc-13efl9d" href="/riyadh-golf-city">
+      <SiteLink className="evc-o7zv7y evc-13efl9d" href="/alabata">
         <div className="evc-tasazw">
           <CoverImage src="/images/7ELlBAYBhgoR8q934aNaAmIOVaI.png" width={4161} height={5201} sizes="(min-width: 1400px) 320px, (min-width: 1200px) and (max-width: 1399.98px) 320px, (min-width: 768px) and (max-width: 1199.98px) 320px, (max-width: 767.98px) 320px" />
         </div>

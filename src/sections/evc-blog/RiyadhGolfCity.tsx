@@ -37,7 +37,7 @@ export function RiyadhGolfCity() {
             </h3>
           </div>
           <div className="ssr-variant hidden-1ddcrho">
-            <SiteLink className="evc-f8vap2 evc-mnryeq">
+            <SiteLink href="/riyadh-golf-city" className="evc-f8vap2 evc-mnryeq">
               <div className="evc-wbvjey" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-29">
                   More Details
@@ -81,7 +81,7 @@ export function RiyadhGolfCity() {
               Vision Smart City
             </h3>
           </div>
-          <SiteLink className="evc-1ycdyn6 evc-mnryeq" href="/">
+          <SiteLink className="evc-1ycdyn6 evc-mnryeq" href="/vision-smart-city">
             <div className="evc-1irijbq" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-29">
                 More Details

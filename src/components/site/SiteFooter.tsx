@@ -20,7 +20,7 @@ function DesktopFooter() {
       <div className="evc-hv9af5 t-406" data-border="true">
         <div className="evc-1secfb0 t-407" data-evc-component-type="RichTextContainer">
           <p className="evc-text t-408">
-            {"© 2025 EVCng  ||  All Rights Reserved"}
+            {"© 2026 EVCng  ||  All Rights Reserved"}
           </p>
         </div>
         <div className="evc-etfxfo t-409" data-evc-component-type="RichTextContainer">
@@ -47,7 +47,7 @@ function PhoneFooter() {
       <div className="evc-hv9af5 t-406" data-border="true">
         <div className="evc-1secfb0 t-413" data-evc-component-type="RichTextContainer">
           <p className="evc-text t-414">
-            © 2025 EVCng, All Rights Reserved
+            © 2026 EVCng, All Rights Reserved
           </p>
         </div>
         <div className="evc-etfxfo t-389" data-evc-component-type="RichTextContainer">
@@ -73,7 +73,7 @@ function TabletFooter() {
       <div className="evc-hv9af5 t-406" data-border="true">
         <div className="evc-1secfb0 t-407" data-evc-component-type="RichTextContainer">
           <p className="evc-text t-408">
-            {"© 2025 EVCng  ||  All Rights Reserved"}
+            {"© 2026 EVCng  ||  All Rights Reserved"}
           </p>
         </div>
         <div className="evc-etfxfo t-409" data-evc-component-type="RichTextContainer">

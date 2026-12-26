@@ -6,7 +6,7 @@ import { NewsletterForm } from '@/components/site/NewsletterForm';
 export function GetTheLatestGist() {
   return (
     <div className="evc-109y23w">
-      <Reveal className="evc-jq4n1b" effect="fadeIn" id="cta">
+      <Reveal className="news-card evc-jq4n1b" effect="fadeIn" id="cta">
         <div className="evc-1uh6t87">
           <div className="evc-1lhjsfl">
             <div className="evc-65bb7n-container">
@@ -90,7 +90,7 @@ export function GetTheLatestGist() {
           <CoverImage src="/images/PqZa0FsbZMhbbKr0NwZyz94FZo.svg" width={1038} height={704} sizes="468px" lazy />
         </div>
       </Reveal>
-      <Reveal className="evc-u11t44" effect="fadeUp2">
+      <Reveal className="map-card evc-u11t44" effect="fadeUp2">
         <div className="evc-1btpgmh-container">
           <div
             style={{ height: '100%', width: '100%', position: 'relative', display: 'flex', justifyContent: 'center', alignItems: 'center', overflow: 'hidden', borderRadius: '0px' }}

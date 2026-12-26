@@ -9,7 +9,7 @@ export function ToBeAReal() {
           <div className="evc-8j5vm4">
             <div className="evc-57zpn6" data-evc-component-type="RichTextContainer">
               <h5 className="evc-text t-367">
-                OUR MISION
+                OUR MISSION
               </h5>
             </div>
             <div className="evc-1skjzj4" data-evc-component-type="RichTextContainer">
@@ -26,7 +26,7 @@ export function ToBeAReal() {
           <div className="evc-8j5vm4">
             <div className="evc-57zpn6" data-evc-component-type="RichTextContainer">
               <h5 className="evc-text t-367">
-                OUR MISION
+                OUR MISSION
               </h5>
             </div>
             <div className="evc-1skjzj4" data-evc-component-type="RichTextContainer">
@@ -43,7 +43,7 @@ export function ToBeAReal() {
           <div className="evc-8j5vm4">
             <div className="evc-57zpn6" data-evc-component-type="RichTextContainer">
               <h5 className="evc-text t-367">
-                OUR MISION
+                OUR MISSION
               </h5>
             </div>
             <div className="evc-1skjzj4" data-evc-component-type="RichTextContainer">

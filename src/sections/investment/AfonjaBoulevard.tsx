@@ -104,7 +104,7 @@ export function AfonjaBoulevard() {
         </SiteLink>
       </div>
       <div className="ssr-variant hidden-f5jffn hidden-1eiqqlf hidden-1ulxgsl">
-        <SiteLink className="evc-1figq6k evc-1jdhlra" href="/vision-smart-city">
+        <SiteLink className="evc-1figq6k evc-1jdhlra" href="/eden-crest">
           <div className="evc-8u9w7w">
             <CoverImage src="/images/IkRFbDpoMDnpxsbQDOf9zBhK8EQ.png" width={1325} height={604} sizes="(min-width: 1225.81px) 320px, (min-width: 1200px) and (max-width: 1224.81px) 320px, (min-width: 768px) and (max-width: 1199.98px) max(max((100vw - 100px) / 2, 50px), 100px), (max-width: 767.98px) 320px" />
           </div>

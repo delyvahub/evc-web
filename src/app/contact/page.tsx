@@ -3,10 +3,9 @@ import { PageShell } from '@/components/site/PageShell';
 import { SiteFooter } from '@/components/site/SiteFooter';
 import { SiteNav } from '@/components/site/SiteNav';
 import { pageMetadata } from '@/lib/metadata';
-import { ContactUs } from '@/sections/contact/ContactUs';
+import { ContactDesk } from '@/components/site/ContactDesk';
 import { GetTheLatestGist } from '@/sections/contact/GetTheLatestGist';
-import { JoinOurTeam } from '@/sections/contact/JoinOurTeam';
-import '@/styles/pages/contact.css';
+import '@/styles/pages/buy-land.css';
 
 export const metadata = pageMetadata({
   path: '/contact',
@@ -14,23 +13,48 @@ export const metadata = pageMetadata({
   description: "Real Estate | Construction | Investment "
 });
 
-export const viewport = { width: 1200 };
-
 export default function ContactPage() {
   return (
-    <PageShell className="evc-MnqdE evc-1v5p016">
-      <EnterOnLoad
-        className="evc-115hmd-container"
-        from={{ opacity: 0.001, y: -50 }}
-        transition={{ type: 'spring', stiffness: 140, damping: 30, mass: 1 }}
-      >
-        <SiteNav layout="desktop" />
-      </EnterOnLoad>
-      <ContactUs />
-      <JoinOurTeam />
+    <PageShell className="evc-vW8YW evc-1qk250e">
+      <div className="ssr-variant hidden-12igxpu">
+        <EnterOnLoad
+          className="evc-3j42i6-container"
+          from={{ opacity: 0.001, y: -50 }}
+          transition={{ type: 'spring', stiffness: 140, damping: 30, mass: 1 }}
+        >
+          <div className="ssr-variant hidden-1nsfbez">
+            <SiteNav layout="desktop" />
+          </div>
+          <div className="ssr-variant hidden-8vauro hidden-1qk250e">
+            <SiteNav layout="tablet" />
+          </div>
+        </EnterOnLoad>
+      </div>
+      <div className="ssr-variant hidden-8vauro hidden-1nsfbez hidden-1qk250e">
+        <EnterOnLoad
+          className="evc-3j42i6-container"
+          from={{ opacity: 0.001, y: -50 }}
+          transition={{ type: 'spring', stiffness: 140, damping: 30, mass: 1 }}
+        >
+          <SiteNav layout="phone" />
+        </EnterOnLoad>
+      </div>
+      <ContactDesk />
       <GetTheLatestGist />
-      <div className="evc-14io7k9-container">
-        <SiteFooter layout="desktop" />
+      <div className="ssr-variant hidden-12igxpu hidden-1nsfbez">
+        <div className="evc-1t904ew-container">
+          <SiteFooter layout="desktop" />
+        </div>
+      </div>
+      <div className="ssr-variant hidden-8vauro hidden-1nsfbez hidden-1qk250e">
+        <div className="evc-1t904ew-container">
+          <SiteFooter layout="phone" />
+        </div>
+      </div>
+      <div className="ssr-variant hidden-8vauro hidden-12igxpu hidden-1qk250e">
+        <div className="evc-1t904ew-container">
+          <SiteFooter layout="tablet" />
+        </div>
       </div>
     </PageShell>
   );

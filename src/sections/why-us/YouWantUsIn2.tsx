@@ -1,5 +1,5 @@
+import { LogoStrip } from '@/components/site/LogoStrip';
 import { Reveal } from '@/components/motion/Reveal';
-import { CoverImage } from '@/components/site/Img';
 import { LeadForm, SubmitButton } from '@/components/site/LeadForm';
 
 export function YouWantUsIn2() {
@@ -24,32 +24,7 @@ export function YouWantUsIn2() {
           </div>
         </div>
       </div>
-      <div className="evc-4es5o1">
-        <div className="evc-114iof7">
-          <div className="evc-ciajmz">
-            <CoverImage src="/images/M4wgDNOJYbxlPkLINNrLRz4Xqw.png" width={1095} height={229} sizes="(min-width: 1225.81px) max(250px, 97.01px), (min-width: 1200px) and (max-width: 1224.81px) max(250px, 97.01px), (max-width: 767px) max(250px, 97.01px), (min-width: 768px) and (max-width: 1199px) max(150px, 97.01px)" fit="contain" />
-          </div>
-          <div className="evc-1mydy7w">
-            <CoverImage src="/images/e3GKNtNOB8XOLxxvzSmyD5xmvKc.png" width={793} height={196} sizes="(min-width: 1225.81px) max(250px, 97.01px), (min-width: 1200px) and (max-width: 1224.81px) max(250px, 97.01px), (max-width: 767px) max(250px, 97.01px), (min-width: 768px) and (max-width: 1199px) max(150px, 97.01px)" fit="contain" />
-          </div>
-        </div>
-        <div className="evc-1p4ajg3">
-          <div className="evc-1h53p6k">
-            <CoverImage src="/images/UsmupdXlDIirjWUi9CJhSJc9sA8.png" width={1543} height={473} sizes="(min-width: 1225.81px) max(250px, 97.9801px), (min-width: 1200px) and (max-width: 1224.81px) max(250px, 97.9801px), (max-width: 767px) max(250px, 97.9801px), (min-width: 768px) and (max-width: 1199px) max(150px, 97.9801px)" fit="contain" />
-          </div>
-          <div className="evc-6607a6">
-            <CoverImage src="/images/ZfW9MXU3RJkYBV5jH90qXilliw.png" width={749} height={332} sizes="(min-width: 1225.81px) max(250px, 97.9801px), (min-width: 1200px) and (max-width: 1224.81px) max(250px, 97.9801px), (max-width: 767px) max(250px, 97.9801px), (min-width: 768px) and (max-width: 1199px) max(150px, 97.9801px)" fit="contain" />
-          </div>
-        </div>
-        <div className="evc-kgvioo">
-          <div className="evc-1loh2a5">
-            <CoverImage src="/images/tUq4UPMXnfD1GXrLOfcptyZmI.png" width={777} height={241} sizes="(min-width: 1225.81px) max(250px, 97.01px), (min-width: 1200px) and (max-width: 1224.81px) max(250px, 97.01px), (max-width: 767px) max(250px, 97.01px), (min-width: 768px) and (max-width: 1199px) max(150px, 97.01px)" fit="contain" />
-          </div>
-          <div className="evc-ppwtyp">
-            <CoverImage src="/images/d0Mw3brjuAZRPUD4yCWRCfY471o.png" width={2973} height={802} sizes="(min-width: 1225.81px) max(250px, 97.01px), (min-width: 1200px) and (max-width: 1224.81px) max(250px, 97.01px), (max-width: 767px) max(250px, 97.01px), (min-width: 768px) and (max-width: 1199px) max(150px, 97.01px)" fit="contain" />
-          </div>
-        </div>
-      </div>
+      <LogoStrip />
       <div className="evc-5xmx6g">
         <LeadForm className="evc-j1ybu9" source="why-us">
           <div className="evc-p4zxp0">

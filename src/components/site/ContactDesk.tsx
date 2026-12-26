@@ -1,0 +1,142 @@
+'use client';
+
+import { useState, type FormEvent } from 'react';
+import { submitForm } from '@/lib/submit';
+
+const CHANNELS = [
+  { label: 'WhatsApp', value: '+234 806 492 4874', note: 'Fastest reply', href: 'https://wa.me/2348064924874' },
+  { label: 'Call', value: '+234 708 293 8870', note: 'Monday to Friday', href: 'tel:+2347082938870' },
+  { label: 'Email', value: 'contact@evcng.com', note: 'For documents and details', href: 'mailto:contact@evcng.com' }
+];
+
+const TOPICS = ['Buy land', 'Book an inspection', 'Invest', 'Something else'];
+
+const OFFICES = [
+  { city: 'Ilorin', address: 'Plot 7A, Adelodun Road, Bodunde Street Flower Garden G.R.A, Ilorin.', map: '8.499050578817483,4.584398437218385' },
+  { city: 'Ibadan', address: 'Plot 11, Oluyoro Avenue, Off Awolowo Rd, Bodija, Ibadan, Oyo State.', map: 'Oluyoro Avenue, Bodija, Ibadan' }
+];
+
+export function ContactDesk() {
+  const [topic, setTopic] = useState(TOPICS[0]!);
+  const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
+  const [office, setOffice] = useState(0);
+  const current = OFFICES[office]!;
+
+  async function onSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (status === 'loading') return;
+    const data = new FormData(event.currentTarget);
+    const field = (name: string) => String(data.get(name) ?? '').trim();
+    setStatus('loading');
+    try {
+      await submitForm('/api/contact', {
+        Name: field('name'),
+        Email: field('email'),
+        Message: [`Topic: ${topic}`, `Phone: ${field('phone') || 'not given'}`, '', field('message')].join('\n'),
+        source: 'contact'
+      });
+      setStatus('success');
+    } catch {
+      setStatus('error');
+    }
+  }
+
+  return (
+    <div className="desk">
+      <section className="desk-top">
+        <div className="desk-intro">
+          <h1>
+            Talk to <em>EVC.</em>
+          </h1>
+          <p className="desk-lead">Ask about a plot, book a site visit, or plan an investment. A person on our team will answer.</p>
+          <ul className="desk-channels">
+            {CHANNELS.map((channel) => (
+              <li key={channel.label}>
+                <a href={channel.href} {...(channel.href.startsWith('https') ? { target: '_blank', rel: 'noreferrer' } : {})}>
+                  <span className="desk-channel-label">{channel.label}</span>
+                  <span className="desk-channel-value">{channel.value}</span>
+                  <span className="desk-channel-note">{channel.note}</span>
+                  <span className="desk-arrow" aria-hidden>
+                    ↗
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div className="desk-door">
+          {status === 'success' ? (
+            <div className="desk-done" role="status">
+              <h2>Message sent.</h2>
+              <p>Thank you. We will reply to the email address you gave.</p>
+              <button type="button" onClick={() => setStatus('idle')}>
+                Send another
+              </button>
+            </div>
+          ) : (
+            <form onSubmit={onSubmit}>
+              <h2>Send a message</h2>
+              <fieldset>
+                <legend>What is it about?</legend>
+                {TOPICS.map((item) => (
+                  <label key={item} className="desk-topic">
+                    <input type="radio" name="topic" checked={topic === item} onChange={() => setTopic(item)} />
+                    <span>{item}</span>
+                  </label>
+                ))}
+              </fieldset>
+              <div className="desk-row">
+                <label>
+                  Name
+                  <input name="name" autoComplete="name" required />
+                </label>
+                <label>
+                  Phone (optional)
+                  <input name="phone" type="tel" autoComplete="tel" />
+                </label>
+              </div>
+              <label>
+                Email
+                <input name="email" type="email" autoComplete="email" required />
+              </label>
+              <label>
+                Message
+                <textarea name="message" rows={4} required />
+              </label>
+              {status === 'error' ? (
+                <p className="desk-error" role="alert">
+                  Your message did not send. Try again, or email contact@evcng.com.
+                </p>
+              ) : null}
+              <button type="submit" disabled={status === 'loading'}>
+                {status === 'loading' ? 'Sending...' : 'Send message'}
+              </button>
+            </form>
+          )}
+        </div>
+      </section>
+
+      <section className="desk-visit">
+        <div className="desk-offices">
+          <h2>Visit an office</h2>
+          {OFFICES.map((item, i) => (
+            <button key={item.city} type="button" aria-pressed={i === office} onClick={() => setOffice(i)}>
+              <strong>{item.city}</strong>
+              <span>{item.address}</span>
+            </button>
+          ))}
+        </div>
+        <iframe title={`Map of the ${current.city} office`} loading="lazy" src={`https://maps.google.com/maps?q=${encodeURIComponent(current.map)}&z=15&output=embed`} />
+      </section>
+
+      <section className="desk-join">
+        <div>
+          <h2>Join our team</h2>
+          <p>Help reshape real estate investment with a simpler experience for the modern investor.</p>
+        </div>
+        <a href="mailto:contact@evcng.com?subject=Open%20positions%20at%20EVC">Ask about open roles</a>
+      </section>
+    </div>
+  );
+}

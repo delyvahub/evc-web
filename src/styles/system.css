@@ -1,0 +1,19 @@
+/* EVC design rules (DESIGN.md): one set of corners, type and surfaces. No motion is set here. */
+:root { --r-card: 20px; --r-field: 12px; --r-pill: 999px; --font-head: 'Darker Grotesque', sans-serif; }
+
+#main :is(.news-card, .map-card, .blog-hero::before), #main .desk-door, #main .desk-visit iframe, #main .desk-offices button, .logo-chip { border-radius: var(--r-card) !important; }
+#main .blog-hero::before { border-radius: var(--r-card) !important; }
+#main :is(input:not([type="radio"]):not([type="submit"]), textarea, select), #main .evc-3F3Ys, html[data-theme="dark"] #main .desk :is(input, textarea) { border-radius: var(--r-field) !important; }
+#main .evc-3F3Ys { min-height: 52px !important; }
+
+#main :is(.desk h1, .desk h2, .blog-hero h1, .desk-channel-value) { font-family: var(--font-head) !important; font-weight: 800 !important; }
+#main .desk { width: min(100% - 40px, 1120px); }
+#main .desk h1 { font-size: clamp(48px, 7vw, 88px); }
+#main .desk h2 { font-size: clamp(28px, 3vw, 36px); }
+#main .blog-hero h1 { font-size: clamp(40px, 5vw, 64px) !important; letter-spacing: -0.01em; }
+
+/* Flat surfaces: no glows or coloured shadows. */
+html[data-theme="dark"] #main :is(.dusk-card, .dusk-card:hover, .dusk-cta, .dusk-cta:hover) { box-shadow: none !important; }
+
+/* Bands behind the blog header and newsletter card sit on the page ground, not a lighter strip. */
+html[data-theme="dark"] #main .blog-hero, html[data-theme="dark"] #main div:has(> .news-card) { background-color: #06070a !important; }

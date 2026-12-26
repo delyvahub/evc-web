@@ -36,6 +36,10 @@ export function StickyStack() {
       frame = 0;
       for (const cards of stacks) {
         const boxes = cards.map((card) => ({ top: card.getBoundingClientRect().top, height: card.offsetHeight }));
+        // Keeps the cards' own z-order inside their column, so they never paint over the header.
+        let column = cards[0]!.parentElement!;
+        while (getComputedStyle(column).display === 'contents') column = column.parentElement!;
+        column.style.isolation = 'isolate';
         cards.forEach((card, i) => {
           let depth = 0;
           for (let j = i + 1; j < cards.length; j++) {
@@ -53,6 +57,10 @@ export function StickyStack() {
       const header = [...document.querySelectorAll<HTMLElement>('.site-nav')].find((nav) => nav.getClientRects().length)?.offsetHeight ?? 80;
       const step = window.innerWidth < 768 ? 12 : 22;
       for (const cards of stacks) {
+        // Keeps the cards' own z-order inside their column, so they never paint over the header.
+        let column = cards[0]!.parentElement!;
+        while (getComputedStyle(column).display === 'contents') column = column.parentElement!;
+        column.style.isolation = 'isolate';
         cards.forEach((card, i) => {
           const top = Math.min(header + 16 + Math.min(i, 3) * step, window.innerHeight - card.offsetHeight - 16);
           card.dataset.stackTop = String(top);

@@ -84,7 +84,7 @@ function walk(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(dir, e.name)) : [path.join(dir, e.name)]));
 }
 
-const SKIP = /(dark|season|dusk|fonts)\.css$|DisplaySettings|DuskLayer|api[\\/]/;
+const SKIP = /(dark|season|dusk|footer|fonts)\.css$|DisplaySettings|DuskLayer|api[\\/]/;
 let changed = 0;
 for (const file of walk('src')) {
   if (SKIP.test(file) || !/\.(css|tsx)$/.test(file)) continue;

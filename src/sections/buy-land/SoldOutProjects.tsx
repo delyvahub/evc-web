@@ -66,34 +66,19 @@ export function SoldOutProjects() {
         </div>
       </div>
       <div className="ssr-variant hidden-12igxpu hidden-1nsfbez">
-        <ScrollLinked
-          className="evc-1ffhgj9-container"
-          spring={{ stiffness: 422, damping: 69, mass: 2.9 }}
-          threshold={0.5}
-          steps={[{ to: {} }, { target: '.evc-gh72u2-container', to: { scale: 0.95 } }]}
-        >
+        <div className="evc-1ffhgj9-container">
           <AProjectThatAimsDesktop />
-        </ScrollLinked>
+        </div>
       </div>
       <div className="ssr-variant hidden-8vauro hidden-1nsfbez hidden-1qk250e">
-        <ScrollLinked
-          className="evc-1ffhgj9-container"
-          spring={{ stiffness: 422, damping: 69, mass: 2.9 }}
-          threshold={0.5}
-          steps={[{ to: {} }, { target: '.evc-gh72u2-container', to: { scale: 0.95 } }]}
-        >
+        <div className="evc-1ffhgj9-container">
           <AProjectThatAimsPhone />
-        </ScrollLinked>
+        </div>
       </div>
       <div className="ssr-variant hidden-8vauro hidden-12igxpu hidden-1qk250e">
-        <ScrollLinked
-          className="evc-1ffhgj9-container"
-          spring={{ stiffness: 422, damping: 69, mass: 2.9 }}
-          threshold={0.5}
-          steps={[{ to: {} }, { target: '.evc-gh72u2-container', to: { scale: 0.95 } }]}
-        >
+        <div className="evc-1ffhgj9-container">
           <AProjectThatAimsTablet3 />
-        </ScrollLinked>
+        </div>
       </div>
       <div className="ssr-variant hidden-12igxpu hidden-1nsfbez">
         <div

@@ -1,5 +1,4 @@
 import { Reveal } from '@/components/motion/Reveal';
-import { ScrollLinked } from '@/components/motion/ScrollLinked';
 import { SiteLink } from '@/components/site/SiteLink';
 import { AProjectThatAimsDesktop } from './AProjectThatAimsDesktop';
 import { AProjectThatAimsPhone } from './AProjectThatAimsPhone';
@@ -77,34 +76,19 @@ export function TrendingProperties() {
         </div>
       </div>
       <div className="ssr-variant hidden-wcbn0n hidden-1atk43w">
-        <ScrollLinked
-          className="evc-we0d0k-container"
-          spring={{ stiffness: 422, damping: 69, mass: 2.9 }}
-          threshold={0.5}
-          steps={[{ to: {} }, { target: '.evc-1mdrtam-container', to: { scale: 0.95 } }]}
-        >
+        <div className="evc-we0d0k-container">
           <AProjectThatAimsDesktop />
-        </ScrollLinked>
+        </div>
       </div>
       <div className="ssr-variant hidden-hhj99y hidden-6sf1v9 hidden-1atk43w">
-        <ScrollLinked
-          className="evc-we0d0k-container"
-          spring={{ stiffness: 422, damping: 69, mass: 2.9 }}
-          threshold={0.5}
-          steps={[{ to: {} }, { target: '.evc-1mdrtam-container', to: { scale: 0.95 } }]}
-        >
+        <div className="evc-we0d0k-container">
           <AProjectThatAimsPhone />
-        </ScrollLinked>
+        </div>
       </div>
       <div className="ssr-variant hidden-hhj99y hidden-6sf1v9 hidden-wcbn0n">
-        <ScrollLinked
-          className="evc-we0d0k-container"
-          spring={{ stiffness: 422, damping: 69, mass: 2.9 }}
-          threshold={0.5}
-          steps={[{ to: {} }, { target: '.evc-1mdrtam-container', to: { scale: 0.95 } }]}
-        >
+        <div className="evc-we0d0k-container">
           <AProjectThatAimsTablet3 />
-        </ScrollLinked>
+        </div>
       </div>
       <div className="ssr-variant hidden-wcbn0n hidden-1atk43w">
         <div

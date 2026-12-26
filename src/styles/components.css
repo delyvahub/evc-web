@@ -178,3 +178,6 @@
 .nav-projects.evc-v-1xhlwp6 { gap: 0; padding: 20px 0 0 20px; }
 .nav-projects.evc-v-1xhlwp6 > div:not(:first-child) { height: 56px; }
 .nav-projects.evc-v-1xhlwp6 > div > div + div { position: relative; order: -1; flex: none; width: 15px; height: 22px; }
+
+/* Stacked cards (components/motion/StickyStack.tsx): a soft edge separates each from the one behind. */
+.stack-card > :first-child { box-shadow: 0 -18px 40px -26px rgba(0, 0, 0, 0.45); }

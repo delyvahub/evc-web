@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import { StickyStack } from '@/components/motion/StickyStack';
 
 interface PageShellProps {
   className: string;
@@ -14,6 +15,7 @@ export function PageShell({ className, background, children }: PageShellProps) {
       <div className={className} style={{ minHeight: '100vh', width: 'auto' }}>
         {children}
       </div>
+      <StickyStack />
     </div>
   );
 }

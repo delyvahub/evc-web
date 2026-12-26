@@ -29,3 +29,6 @@ body:has(#main .news-card) .ft-news { display: none; }
 .ft-bottom .ft-legal { text-decoration: underline; text-underline-offset: 4px; }
 @media (max-width: 1199px) { .ft-grid { grid-template-columns: 1fr 1fr; } .ft-brand, .ft-touch { grid-column: 1 / -1; } }
 @media (max-width: 809px) { .ft { border-radius: 28px 28px 0 0; padding-top: 48px; } .ft-news { grid-template-columns: 1fr; } .ft-news form { flex-direction: column; } .ft-offices { grid-template-columns: 1fr; } }
+/* The newsletter and map section and the footer read as one black block, edge to edge. */
+#main div:has(> .news-card):has(> .map-card) { background: #06070a !important; box-shadow: 0 0 0 100vmax #06070a !important; clip-path: inset(0 -100vmax) !important; }
+body:has(#main .news-card) .ft { border-radius: 0; margin-top: 0; }

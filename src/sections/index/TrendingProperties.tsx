@@ -1,4 +1,5 @@
 import { Reveal } from '@/components/motion/Reveal';
+import { NEW_PROJECTS } from '@/components/site/newProjects';
 import { SiteLink } from '@/components/site/SiteLink';
 import { AProjectThatAimsDesktop } from './AProjectThatAimsDesktop';
 import { AProjectThatAimsPhone } from './AProjectThatAimsPhone';
@@ -41,6 +42,64 @@ export function TrendingProperties() {
               Take a look at some of our portfolios that are FAST SELLING!
             </p>
           </Reveal>
+        </div>
+      </div>
+      <div className="ssr-variant hidden-wcbn0n hidden-1atk43w">
+        <div
+          className="evc-1mdrtam-container"
+          style={{ opacity: 1, transform: 'perspective(1200px)' }}
+        >
+          <WhereInnovationMeetsEleganceDesktop project={NEW_PROJECTS[0]} />
+        </div>
+      </div>
+      <div className="ssr-variant hidden-hhj99y hidden-6sf1v9 hidden-1atk43w">
+        <div
+          className="evc-1mdrtam-container"
+          style={{ opacity: 1, transform: 'perspective(1200px)' }}
+        >
+          <SiteLink
+            className="evc-zJSiS evc-yynjtv evc-v-123u998 evc-py66t8"
+            style={{ backgroundColor: 'var(--bg-dce4ea, var(--token-7df4512d-fde4-4dc3-8272-5a2dba68f2c7, rgb(220, 228, 234)))', width: '100%', borderRadius: '24px' }}
+          >
+            <WhereInnovationMeetsElegancePhone project={NEW_PROJECTS[0]} />
+          </SiteLink>
+        </div>
+      </div>
+      <div className="ssr-variant hidden-hhj99y hidden-6sf1v9 hidden-wcbn0n">
+        <div
+          className="evc-1mdrtam-container"
+          style={{ opacity: 1, transform: 'perspective(1200px)' }}
+        >
+          <WhereInnovationMeetsEleganceTablet3 project={NEW_PROJECTS[0]} />
+        </div>
+      </div>
+      <div className="ssr-variant hidden-wcbn0n hidden-1atk43w">
+        <div
+          className="evc-1mdrtam-container"
+          style={{ opacity: 1, transform: 'perspective(1200px)' }}
+        >
+          <WhereInnovationMeetsEleganceDesktop project={NEW_PROJECTS[1]} />
+        </div>
+      </div>
+      <div className="ssr-variant hidden-hhj99y hidden-6sf1v9 hidden-1atk43w">
+        <div
+          className="evc-1mdrtam-container"
+          style={{ opacity: 1, transform: 'perspective(1200px)' }}
+        >
+          <SiteLink
+            className="evc-zJSiS evc-yynjtv evc-v-123u998 evc-py66t8"
+            style={{ backgroundColor: 'var(--bg-dce4ea, var(--token-7df4512d-fde4-4dc3-8272-5a2dba68f2c7, rgb(220, 228, 234)))', width: '100%', borderRadius: '24px' }}
+          >
+            <WhereInnovationMeetsElegancePhone project={NEW_PROJECTS[1]} />
+          </SiteLink>
+        </div>
+      </div>
+      <div className="ssr-variant hidden-hhj99y hidden-6sf1v9 hidden-wcbn0n">
+        <div
+          className="evc-1mdrtam-container"
+          style={{ opacity: 1, transform: 'perspective(1200px)' }}
+        >
+          <WhereInnovationMeetsEleganceTablet3 project={NEW_PROJECTS[1]} />
         </div>
       </div>
       <div className="ssr-variant hidden-wcbn0n hidden-1atk43w">

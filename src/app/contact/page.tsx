@@ -4,7 +4,7 @@ import { SiteFooter } from '@/components/site/SiteFooter';
 import { SiteNav } from '@/components/site/SiteNav';
 import { pageMetadata } from '@/lib/metadata';
 import { ContactDesk } from '@/components/site/ContactDesk';
-import { GetTheLatestGist } from '@/sections/contact/GetTheLatestGist';
+import { GetTheLatestGist2 } from '@/sections/buy-land/GetTheLatestGist2';
 import '@/styles/pages/buy-land.css';
 
 export const metadata = pageMetadata({
@@ -40,7 +40,7 @@ export default function ContactPage() {
         </EnterOnLoad>
       </div>
       <ContactDesk />
-      <GetTheLatestGist />
+      <GetTheLatestGist2 />
       <div className="ssr-variant hidden-12igxpu hidden-1nsfbez">
         <div className="evc-1t904ew-container">
           <SiteFooter layout="desktop" />

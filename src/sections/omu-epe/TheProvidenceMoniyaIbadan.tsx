@@ -4,6 +4,102 @@ import { SiteLink } from '@/components/site/SiteLink';
 export function TheProvidenceMoniyaIbadan() {
   return (
     <div className="evc-1kmsbae">
+      <SiteLink className="evc-17zbty evc-10eex0c" href="/capital-gardens">
+        <div className="evc-1w2p4ya">
+          <CoverImage src="/images/estates/capital-gardens/gate-house.jpg" width={4161} height={5201} sizes="(min-width: 1400px) 320px, (min-width: 1200px) and (max-width: 1399.98px) 320px, (min-width: 768px) and (max-width: 1199.98px) 320px, (max-width: 767.98px) 320px" />
+        </div>
+        <div className="evc-1c9o9uo" />
+        <div className="evc-mk79kc">
+          <div className="evc-loe6l1">
+            <div className="evc-19r1kby">
+              <div className="evc-11gjwmm">
+                <div className="evc-nm4i0" data-evc-component-type="RichTextContainer">
+                  <h3 className="evc-text t-135">
+                    Capital Gardens
+                  </h3>
+                </div>
+                <div className="evc-1gnlci0">
+                  <div className="evc-1hn5xr1">
+                    <CoverImage src="/images/HrO43y0sp8u0dS7ypvhghvwjQk.png" width={1048} height={1695} sizes="(min-width: 1400px) 17px, (min-width: 1200px) and (max-width: 1399.98px) 17px, (min-width: 768px) and (max-width: 1199.98px) 17px, (max-width: 767.98px) 17px" fit="contain" />
+                  </div>
+                  <div className="evc-qv5fjh" data-evc-component-type="RichTextContainer">
+                    <p className="evc-text t-27">
+                        Kuje, Abuja.
+                      </p>
+                  </div>
+                </div>
+              </div>
+              <div className="evc-ozfsq7" data-border="true">
+                <div className="ssr-variant hidden-o6qkrv hidden-1hdl0g">
+                  <div className="evc-2wzq01" style={{ transform: 'translateX(-50%)' }}>
+                    <CoverImage src="/images/2oqMeB0pv6HtJVCpaOtX0ZdWq0.svg" width={16} height={12} />
+                  </div>
+                </div>
+                <div className="ssr-variant hidden-366wx7 hidden-m3i0j8">
+                  <div className="evc-2wzq01" style={{ transform: 'translateX(-50%)' }}>
+                    <CoverImage src="/images/2oqMeB0pv6HtJVCpaOtX0ZdWq0.svg" width={16} height={12} lazy />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="evc-10osyvf">
+              <div className="evc-ew4lyk" data-evc-component-type="RichTextContainer">
+                <p className="evc-text t-136">
+                  Available
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </SiteLink>
+      <SiteLink className="evc-17zbty evc-10eex0c" href="/grandville">
+        <div className="evc-1w2p4ya">
+          <CoverImage src="/images/estates/grandville/gate.jpg" width={4161} height={5201} sizes="(min-width: 1400px) 320px, (min-width: 1200px) and (max-width: 1399.98px) 320px, (min-width: 768px) and (max-width: 1199.98px) 320px, (max-width: 767.98px) 320px" />
+        </div>
+        <div className="evc-1c9o9uo" />
+        <div className="evc-mk79kc">
+          <div className="evc-loe6l1">
+            <div className="evc-19r1kby">
+              <div className="evc-11gjwmm">
+                <div className="evc-nm4i0" data-evc-component-type="RichTextContainer">
+                  <h3 className="evc-text t-135">
+                    Grandville Estate
+                  </h3>
+                </div>
+                <div className="evc-1gnlci0">
+                  <div className="evc-1hn5xr1">
+                    <CoverImage src="/images/HrO43y0sp8u0dS7ypvhghvwjQk.png" width={1048} height={1695} sizes="(min-width: 1400px) 17px, (min-width: 1200px) and (max-width: 1399.98px) 17px, (min-width: 768px) and (max-width: 1199.98px) 17px, (max-width: 767.98px) 17px" fit="contain" />
+                  </div>
+                  <div className="evc-qv5fjh" data-evc-component-type="RichTextContainer">
+                    <p className="evc-text t-27">
+                        Idu, Abuja.
+                      </p>
+                  </div>
+                </div>
+              </div>
+              <div className="evc-ozfsq7" data-border="true">
+                <div className="ssr-variant hidden-o6qkrv hidden-1hdl0g">
+                  <div className="evc-2wzq01" style={{ transform: 'translateX(-50%)' }}>
+                    <CoverImage src="/images/2oqMeB0pv6HtJVCpaOtX0ZdWq0.svg" width={16} height={12} />
+                  </div>
+                </div>
+                <div className="ssr-variant hidden-366wx7 hidden-m3i0j8">
+                  <div className="evc-2wzq01" style={{ transform: 'translateX(-50%)' }}>
+                    <CoverImage src="/images/2oqMeB0pv6HtJVCpaOtX0ZdWq0.svg" width={16} height={12} lazy />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="evc-10osyvf">
+              <div className="evc-ew4lyk" data-evc-component-type="RichTextContainer">
+                <p className="evc-text t-136">
+                  Available
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </SiteLink>
       <SiteLink className="evc-17zbty evc-10eex0c" href="/moniya">
         <div className="evc-1w2p4ya">
           <CoverImage src="/images/dJ4DsaWLcjmQNZd18IOgK1IRCv4.png" width={4161} height={5201} sizes="(min-width: 1400px) 320px, (min-width: 1200px) and (max-width: 1399.98px) 320px, (min-width: 768px) and (max-width: 1199.98px) 320px, (max-width: 767.98px) 320px" />

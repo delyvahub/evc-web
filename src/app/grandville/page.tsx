@@ -4,7 +4,7 @@ import { SiteFooter } from '@/components/site/SiteFooter';
 import { SiteNav } from '@/components/site/SiteNav';
 import { pageMetadata } from '@/lib/metadata';
 import { EstatePage } from '@/components/site/EstatePage';
-import { GetTheLatestGist } from '@/sections/contact/GetTheLatestGist';
+import { GetTheLatestGist2 } from '@/sections/buy-land/GetTheLatestGist2';
 import { getPropertyBySlug } from '@/data/properties';
 import '@/styles/pages/buy-land.css';
 import '@/styles/estate.css';
@@ -42,7 +42,7 @@ export default function GrandvillePage() {
         </EnterOnLoad>
       </div>
       <EstatePage property={getPropertyBySlug('grandville')!} />
-      <GetTheLatestGist />
+      <GetTheLatestGist2 />
       <div className="ssr-variant hidden-12igxpu hidden-1nsfbez">
         <div className="evc-1t904ew-container">
           <SiteFooter layout="desktop" />

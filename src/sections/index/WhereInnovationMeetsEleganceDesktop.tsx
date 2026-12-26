@@ -1,8 +1,9 @@
+import type { CardProject } from '@/components/site/newProjects';
 import { CoverImage } from '@/components/site/Img';
 import { NestedLink } from '@/components/site/NestedLink';
 import { SiteLink } from '@/components/site/SiteLink';
 
-export function WhereInnovationMeetsEleganceDesktop() {
+export function WhereInnovationMeetsEleganceDesktop({ project }: { project?: CardProject }) {
   return (
     <SiteLink
       className="evc-zJSiS evc-yynjtv evc-v-yynjtv evc-py66t8"
@@ -14,18 +15,18 @@ export function WhereInnovationMeetsEleganceDesktop() {
             <div className="evc-iv3sbq">
               <div className="evc-1c7j5cj t-228" data-evc-component-type="RichTextContainer">
                 <h5 className="evc-text t-45">
-                  Broadway Residentials
+                  {project?.name ?? 'Broadway Residentials'}
                 </h5>
               </div>
             </div>
             <div className="evc-1pyq8fe t-229" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-47">
-                {"Where innovation meets elegance,  where visionary design converge to create the ultimate  urban lifestyle."}
+                {project?.tagline ?? "Where innovation meets elegance,  where visionary design converge to create the ultimate  urban lifestyle."}
               </p>
             </div>
             <div className="evc-2oerxu t-48" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-49">
-                Malete, Kwara State University.
+                {project?.location ?? 'Malete, Kwara State University.'}
               </p>
             </div>
           </div>
@@ -40,7 +41,7 @@ export function WhereInnovationMeetsEleganceDesktop() {
                 </div>
                 <div className="evc-1mtm7dv t-50" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-51">
-                    Solar Powered Estate
+                    {project?.tags[0] ?? 'Solar Powered Estate'}
                   </p>
                 </div>
               </div>
@@ -55,7 +56,7 @@ export function WhereInnovationMeetsEleganceDesktop() {
                 </div>
                 <div className="evc-1mtm7dv t-50" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-51">
-                    Available in Studio Apartment, 2 and 3 Bedroom Flat
+                    {project?.tags[1] ?? 'Available in Studio Apartment, 2 and 3 Bedroom Flat'}
                   </p>
                 </div>
               </div>
@@ -70,7 +71,7 @@ export function WhereInnovationMeetsEleganceDesktop() {
                 </div>
                 <div className="evc-1mtm7dv t-50" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-51">
-                    Serene Environment
+                    {project?.tags[2] ?? 'Serene Environment'}
                   </p>
                 </div>
               </div>
@@ -79,7 +80,7 @@ export function WhereInnovationMeetsEleganceDesktop() {
         </div>
         <NestedLink
           className="evc-t9lgj3 evc-py66t8"
-          href="/broadway-residentials"
+          href={project?.href ?? '/broadway-residentials'}
           data-nested-link="true"
         >
           <div className="evc-1dagx18-container">
@@ -98,10 +99,10 @@ export function WhereInnovationMeetsEleganceDesktop() {
       </div>
       <div className="evc-1uejt58">
         <div className="evc-1hrcu0v" style={{ borderRadius: '16px' }}>
-          <CoverImage src="/images/kbRFYh9OoPZpzrl0d7cY7dJZGk8.png" width={512} height={379} />
+          <CoverImage src={project?.image ?? '/images/kbRFYh9OoPZpzrl0d7cY7dJZGk8.png'} width={512} height={379} />
         </div>
         <div className="evc-13oow1d" style={{ borderRadius: '16px' }}>
-          <CoverImage src="/images/4Tb7BuM5ZXAEoaIlC9k8xdoug.png" width={2160} height={1059} sizes="(min-width: 1400px) max(min(100vw - 100px, 1280px) - 128px, 1px), (min-width: 1200px) and (max-width: 1399.98px) max(min(100vw - 100px, 1280px) - 128px, 1px)" />
+          <CoverImage src={project?.image ?? '/images/4Tb7BuM5ZXAEoaIlC9k8xdoug.png'} width={2160} height={1059} sizes="(min-width: 1400px) max(min(100vw - 100px, 1280px) - 128px, 1px), (min-width: 1200px) and (max-width: 1399.98px) max(min(100vw - 100px, 1280px) - 128px, 1px)" />
         </div>
       </div>
     </SiteLink>

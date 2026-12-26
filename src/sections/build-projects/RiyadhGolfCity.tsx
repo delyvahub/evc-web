@@ -7,6 +7,154 @@ export function RiyadhGolfCity() {
       <div className="evc-xy34ve">
         <div className="ssr-variant hidden-1timo5b">
           <div className="evc-1ryfkm8">
+            <CoverImage src="/images/estates/capital-gardens/gate-house.jpg" width={521} height={520} sizes="(min-width: 1225.81px) 320px, (min-width: 1200px) and (max-width: 1224.81px) 320px, (min-width: 768px) and (max-width: 1199px) 320px" />
+          </div>
+        </div>
+        <div className="ssr-variant hidden-1prwtue hidden-1wpt6l0 hidden-sm7g0g">
+          <div className="evc-1ryfkm8">
+            <CoverImage src="/images/ShZHFc2W5LjWZSqlOFseIXtCric.png" width={758} height={536} sizes="(max-width: 767px) 320px" />
+          </div>
+        </div>
+        <div className="evc-4zpcd3" />
+        <div className="evc-jscjec">
+          <div className="evc-1nsjvcy">
+            <div className="evc-1y3rafy">
+              <CoverImage src="/images/HrO43y0sp8u0dS7ypvhghvwjQk.png" width={1048} height={1695} sizes="(min-width: 1225.81px) 17px, (min-width: 1200px) and (max-width: 1224.81px) 17px, (min-width: 768px) and (max-width: 1199px) 17px, (max-width: 767px) 17px" fit="contain" />
+            </div>
+            <div className="ssr-variant hidden-1timo5b">
+              <div className="evc-mpllcq" data-evc-component-type="RichTextContainer">
+                <p className="evc-text t-27">
+                  Asa-Dam, Ilorin.
+                </p>
+              </div>
+            </div>
+            <div className="ssr-variant hidden-1prwtue hidden-1wpt6l0 hidden-sm7g0g">
+              <div className="evc-mpllcq" data-evc-component-type="RichTextContainer">
+                <p className="evc-text t-27">
+                  Oke Oyi, Ilorin.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div className="ssr-variant hidden-1timo5b">
+            <div
+              className="evc-49cv88"
+              style={{ transform: 'translateX(-50%)' }}
+              data-evc-component-type="RichTextContainer"
+            >
+              <h3 className="evc-text t-172">
+                    Capital Gardens
+                  </h3>
+            </div>
+          </div>
+          <div className="ssr-variant hidden-1prwtue hidden-1wpt6l0 hidden-sm7g0g">
+            <div
+              className="evc-49cv88"
+              style={{ transform: 'translateX(-50%)' }}
+              data-evc-component-type="RichTextContainer"
+            >
+              <h3 className="evc-text t-172">
+                    Capital Gardens
+                  </h3>
+            </div>
+          </div>
+          <div className="ssr-variant hidden-1timo5b">
+            <SiteLink className="evc-ldyx1k evc-129mpbe" href="/capital-gardens">
+              <div className="evc-1rpcf8h" data-evc-component-type="RichTextContainer">
+                <p className="evc-text t-29">
+                        Kuje, Abuja.
+                      </p>
+              </div>
+            </SiteLink>
+          </div>
+          <div className="ssr-variant hidden-1prwtue hidden-1wpt6l0 hidden-sm7g0g">
+            <SiteLink className="evc-ldyx1k evc-129mpbe" href="/capital-gardens">
+              <div className="evc-1rpcf8h" data-evc-component-type="RichTextContainer">
+                <p className="evc-text t-30">
+                  More Details
+                </p>
+              </div>
+            </SiteLink>
+          </div>
+        </div>
+      </div>
+      <div className="evc-xy34ve">
+        <div className="ssr-variant hidden-1timo5b">
+          <div className="evc-1ryfkm8">
+            <CoverImage src="/images/estates/grandville/gate.jpg" width={521} height={520} sizes="(min-width: 1225.81px) 320px, (min-width: 1200px) and (max-width: 1224.81px) 320px, (min-width: 768px) and (max-width: 1199px) 320px" />
+          </div>
+        </div>
+        <div className="ssr-variant hidden-1prwtue hidden-1wpt6l0 hidden-sm7g0g">
+          <div className="evc-1ryfkm8">
+            <CoverImage src="/images/ShZHFc2W5LjWZSqlOFseIXtCric.png" width={758} height={536} sizes="(max-width: 767px) 320px" />
+          </div>
+        </div>
+        <div className="evc-4zpcd3" />
+        <div className="evc-jscjec">
+          <div className="evc-1nsjvcy">
+            <div className="evc-1y3rafy">
+              <CoverImage src="/images/HrO43y0sp8u0dS7ypvhghvwjQk.png" width={1048} height={1695} sizes="(min-width: 1225.81px) 17px, (min-width: 1200px) and (max-width: 1224.81px) 17px, (min-width: 768px) and (max-width: 1199px) 17px, (max-width: 767px) 17px" fit="contain" />
+            </div>
+            <div className="ssr-variant hidden-1timo5b">
+              <div className="evc-mpllcq" data-evc-component-type="RichTextContainer">
+                <p className="evc-text t-27">
+                  Asa-Dam, Ilorin.
+                </p>
+              </div>
+            </div>
+            <div className="ssr-variant hidden-1prwtue hidden-1wpt6l0 hidden-sm7g0g">
+              <div className="evc-mpllcq" data-evc-component-type="RichTextContainer">
+                <p className="evc-text t-27">
+                  Oke Oyi, Ilorin.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div className="ssr-variant hidden-1timo5b">
+            <div
+              className="evc-49cv88"
+              style={{ transform: 'translateX(-50%)' }}
+              data-evc-component-type="RichTextContainer"
+            >
+              <h3 className="evc-text t-172">
+                    Grandville Estate
+                  </h3>
+            </div>
+          </div>
+          <div className="ssr-variant hidden-1prwtue hidden-1wpt6l0 hidden-sm7g0g">
+            <div
+              className="evc-49cv88"
+              style={{ transform: 'translateX(-50%)' }}
+              data-evc-component-type="RichTextContainer"
+            >
+              <h3 className="evc-text t-172">
+                    Grandville Estate
+                  </h3>
+            </div>
+          </div>
+          <div className="ssr-variant hidden-1timo5b">
+            <SiteLink className="evc-ldyx1k evc-129mpbe" href="/grandville">
+              <div className="evc-1rpcf8h" data-evc-component-type="RichTextContainer">
+                <p className="evc-text t-29">
+                        Idu, Abuja.
+                      </p>
+              </div>
+            </SiteLink>
+          </div>
+          <div className="ssr-variant hidden-1prwtue hidden-1wpt6l0 hidden-sm7g0g">
+            <SiteLink className="evc-ldyx1k evc-129mpbe" href="/grandville">
+              <div className="evc-1rpcf8h" data-evc-component-type="RichTextContainer">
+                <p className="evc-text t-30">
+                  More Details
+                </p>
+              </div>
+            </SiteLink>
+          </div>
+        </div>
+      </div>
+      <div className="evc-xy34ve">
+        <div className="ssr-variant hidden-1timo5b">
+          <div className="evc-1ryfkm8">
             <CoverImage src="/images/cYaWvddfaKJoHAnZNEXZL1RIPwE.png" width={521} height={520} sizes="(min-width: 1225.81px) 320px, (min-width: 1200px) and (max-width: 1224.81px) 320px, (min-width: 768px) and (max-width: 1199px) 320px" />
           </div>
         </div>

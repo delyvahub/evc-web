@@ -5,6 +5,102 @@ import { SiteLink } from '@/components/site/SiteLink';
 export function AfonjaBoulevard() {
   return (
     <div className="evc-12l3rh6">
+      <SiteLink className="evc-t33ej8 evc-1jdhlra" href="/capital-gardens">
+        <div className="evc-1gpzvan">
+          <CoverImage src="/images/estates/capital-gardens/gate-house.jpg" width={758} height={536} sizes="(min-width: 1225.81px) 320px, (min-width: 1200px) and (max-width: 1224.81px) 320px, (min-width: 768px) and (max-width: 1199.98px) 320px, (max-width: 767.98px) 320px" />
+        </div>
+        <div className="evc-1bxrbhi" />
+        <NestedLink className="evc-16c9fcy evc-1jdhlra" href="/capital-gardens" data-nested-link="true">
+          <div className="evc-9yi855">
+            <div className="evc-p8nh0n">
+              <div className="evc-hymxl3">
+                <div className="evc-1cxjhjx" data-evc-component-type="RichTextContainer">
+                  <h3 className="evc-text t-137">
+                    Capital Gardens
+                  </h3>
+                </div>
+                <div className="evc-1eojk49">
+                  <div className="evc-nlq7c1">
+                    <CoverImage src="/images/HrO43y0sp8u0dS7ypvhghvwjQk.png" width={1048} height={1695} sizes="(min-width: 1225.81px) 17px, (min-width: 1200px) and (max-width: 1224.81px) 17px, (min-width: 768px) and (max-width: 1199.98px) 17px, (max-width: 767.98px) 17px" fit="contain" />
+                  </div>
+                  <div className="evc-8n355x" data-evc-component-type="RichTextContainer">
+                    <p className="evc-text t-138">
+                        Kuje, Abuja.
+                      </p>
+                  </div>
+                </div>
+              </div>
+              <div className="evc-voavzn" data-border="true">
+                <div className="ssr-variant hidden-f5jffn hidden-1zjhh6">
+                  <div className="evc-14h1c1c" style={{ transform: 'translateX(-50%)' }}>
+                    <CoverImage src="/images/2oqMeB0pv6HtJVCpaOtX0ZdWq0.svg" width={16} height={12} />
+                  </div>
+                </div>
+                <div className="ssr-variant hidden-1eiqqlf hidden-1ulxgsl">
+                  <div className="evc-14h1c1c" style={{ transform: 'translateX(-50%)' }}>
+                    <CoverImage src="/images/2oqMeB0pv6HtJVCpaOtX0ZdWq0.svg" width={16} height={12} lazy />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="evc-1ozqld9">
+              <div className="evc-19z9p4u" data-evc-component-type="RichTextContainer">
+                <p className="evc-text t-136">
+                  Available
+                </p>
+              </div>
+            </div>
+          </div>
+        </NestedLink>
+      </SiteLink>
+      <SiteLink className="evc-t33ej8 evc-1jdhlra" href="/grandville">
+        <div className="evc-1gpzvan">
+          <CoverImage src="/images/estates/grandville/gate.jpg" width={758} height={536} sizes="(min-width: 1225.81px) 320px, (min-width: 1200px) and (max-width: 1224.81px) 320px, (min-width: 768px) and (max-width: 1199.98px) 320px, (max-width: 767.98px) 320px" />
+        </div>
+        <div className="evc-1bxrbhi" />
+        <NestedLink className="evc-16c9fcy evc-1jdhlra" href="/grandville" data-nested-link="true">
+          <div className="evc-9yi855">
+            <div className="evc-p8nh0n">
+              <div className="evc-hymxl3">
+                <div className="evc-1cxjhjx" data-evc-component-type="RichTextContainer">
+                  <h3 className="evc-text t-137">
+                    Grandville Estate
+                  </h3>
+                </div>
+                <div className="evc-1eojk49">
+                  <div className="evc-nlq7c1">
+                    <CoverImage src="/images/HrO43y0sp8u0dS7ypvhghvwjQk.png" width={1048} height={1695} sizes="(min-width: 1225.81px) 17px, (min-width: 1200px) and (max-width: 1224.81px) 17px, (min-width: 768px) and (max-width: 1199.98px) 17px, (max-width: 767.98px) 17px" fit="contain" />
+                  </div>
+                  <div className="evc-8n355x" data-evc-component-type="RichTextContainer">
+                    <p className="evc-text t-138">
+                        Idu, Abuja.
+                      </p>
+                  </div>
+                </div>
+              </div>
+              <div className="evc-voavzn" data-border="true">
+                <div className="ssr-variant hidden-f5jffn hidden-1zjhh6">
+                  <div className="evc-14h1c1c" style={{ transform: 'translateX(-50%)' }}>
+                    <CoverImage src="/images/2oqMeB0pv6HtJVCpaOtX0ZdWq0.svg" width={16} height={12} />
+                  </div>
+                </div>
+                <div className="ssr-variant hidden-1eiqqlf hidden-1ulxgsl">
+                  <div className="evc-14h1c1c" style={{ transform: 'translateX(-50%)' }}>
+                    <CoverImage src="/images/2oqMeB0pv6HtJVCpaOtX0ZdWq0.svg" width={16} height={12} lazy />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="evc-1ozqld9">
+              <div className="evc-19z9p4u" data-evc-component-type="RichTextContainer">
+                <p className="evc-text t-136">
+                  Available
+                </p>
+              </div>
+            </div>
+          </div>
+        </NestedLink>
+      </SiteLink>
       <SiteLink className="evc-t33ej8 evc-1jdhlra" href="/afonja-boulevard">
         <div className="evc-1gpzvan">
           <CoverImage src="/images/ShZHFc2W5LjWZSqlOFseIXtCric.png" width={758} height={536} sizes="(min-width: 1225.81px) 320px, (min-width: 1200px) and (max-width: 1224.81px) 320px, (min-width: 768px) and (max-width: 1199.98px) 320px, (max-width: 767.98px) 320px" />

@@ -32,3 +32,6 @@ body:has(#main .news-card) .ft-news { display: none; }
 /* The newsletter and map section and the footer read as one black block, edge to edge. */
 #main div:has(> .news-card):has(> .map-card) { background: #06070a !important; box-shadow: 0 0 0 100vmax #06070a !important; clip-path: inset(0 -100vmax) !important; }
 body:has(#main .news-card) .ft { border-radius: 0; margin-top: 0; }
+/* Same side spacing as the navbar: 80px, or 20px on phones. */
+.ft .ft-wrap { width: auto; margin-inline: 80px; }
+@media (max-width: 809px) { .ft .ft-wrap { margin-inline: 20px; } }

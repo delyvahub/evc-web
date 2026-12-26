@@ -12,7 +12,7 @@ export function COfO2() {
           <SiteLink
             className="evc-1bd5tjb evc-aj1qae"
             data-border="true"
-            href="https://drive.google.com/file/d/1YYzQMyIB3fqsrMZizMdUZ4qwnUzd9_4A/view?usp=drive_link"
+            href="/brochures/broadway-residentials.pdf"
             target="_blank"
           >
             <div className="evc-16jgtgi">
@@ -246,7 +246,7 @@ export function COfO2() {
           <SiteLink
             className="evc-i2flkn evc-aj1qae"
             data-border="true"
-            href="https://drive.google.com/file/d/1YYzQMyIB3fqsrMZizMdUZ4qwnUzd9_4A/view?usp=drive_link"
+            href="/brochures/broadway-residentials.pdf"
             target="_blank"
           >
             <div className="evc-1ld7cce">

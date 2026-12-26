@@ -10,7 +10,7 @@ export function COfOIn2() {
           <SiteLink
             className="evc-1rrdemb evc-migpxw"
             data-border="true"
-            href="https://drive.google.com/file/d/16RdPDF2kwLVvTxx4wywEJ15B7Yd8JP97/view?usp=drive_link"
+            href="/brochures/idera-farm-city.pdf"
             target="_blank"
           >
             <div className="evc-ga0zix">
@@ -346,7 +346,7 @@ export function COfOIn2() {
           <SiteLink
             className="evc-1h1peei evc-migpxw"
             data-border="true"
-            href="https://drive.google.com/file/d/16RdPDF2kwLVvTxx4wywEJ15B7Yd8JP97/view?usp=drive_link"
+            href="/brochures/idera-farm-city.pdf"
             target="_blank"
           >
             <div className="evc-zmmrht">

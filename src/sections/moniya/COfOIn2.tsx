@@ -10,7 +10,7 @@ export function COfOIn2() {
           <SiteLink
             className="evc-1bnz4z8 evc-13efl9d"
             data-border="true"
-            href="https://drive.google.com/file/d/1HhgPm7WJmvIc9rQ2exuy8LWDVN8nHgo2/view?usp=drivesdk"
+            href="/brochures/the-providence-moniya.pdf"
             target="_blank"
           >
             <div className="evc-9cqprq">
@@ -287,7 +287,7 @@ export function COfOIn2() {
           <SiteLink
             className="evc-41o6cd evc-13efl9d"
             data-border="true"
-            href="https://drive.google.com/file/d/1HhgPm7WJmvIc9rQ2exuy8LWDVN8nHgo2/view?usp=drivesdk"
+            href="/brochures/the-providence-moniya.pdf"
             target="_blank"
           >
             <div className="evc-51omo1">

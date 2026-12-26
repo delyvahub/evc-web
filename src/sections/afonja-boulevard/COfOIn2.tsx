@@ -42,7 +42,7 @@ export function COfOIn2() {
               </div>
             </div>
           </SiteLink>
-          <SiteLink className="evc-156vqmm evc-1v2rawg" href="https://marketplace.evcng.com/" target="_blank">
+          <SiteLink className="evc-156vqmm evc-1v2rawg" href="https://evc-marketplace.vercel.app/shop" target="_blank">
             <div className="evc-4yljog" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-116">
                 Purchase
@@ -322,7 +322,7 @@ export function COfOIn2() {
               </div>
             </div>
           </SiteLink>
-          <SiteLink className="evc-1yc3uiz evc-1v2rawg" href="https://marketplace.evcng.com/" target="_blank">
+          <SiteLink className="evc-1yc3uiz evc-1v2rawg" href="https://evc-marketplace.vercel.app/shop" target="_blank">
             <div className="evc-59m6tg" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-116">
                 Purchase

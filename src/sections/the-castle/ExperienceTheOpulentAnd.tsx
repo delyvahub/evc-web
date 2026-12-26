@@ -169,7 +169,7 @@ export function ExperienceTheOpulentAnd() {
             </p>
           </div>
         </SiteLink>
-        <SiteLink className="evc-bhjk76 evc-17h35s7" href="https://marketplace.evcng.com/">
+        <SiteLink className="evc-bhjk76 evc-17h35s7" href="https://evc-marketplace.vercel.app/shop">
           <div className="evc-1ayquki" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-151">
               Purchase

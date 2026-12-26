@@ -169,7 +169,7 @@ export function AsaDamIsA() {
             </p>
           </div>
         </SiteLink>
-        <SiteLink className="evc-1xem3x4 evc-v7qbui" href="https://marketplace.evcng.com/">
+        <SiteLink className="evc-1xem3x4 evc-v7qbui" href="https://evc-marketplace.vercel.app/shop">
           <div className="evc-1csj1w2" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-151">
               Purchase

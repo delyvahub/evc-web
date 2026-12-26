@@ -36,7 +36,7 @@ export function ExploreASymphonyOf() {
                 </p>
               </div>
             </SiteLink>
-            <SiteLink className="evc-dqywu7 evc-uro1q5" href="https://marketplace.evcng.com/">
+            <SiteLink className="evc-dqywu7 evc-uro1q5" href="https://evc-marketplace.vercel.app/shop">
               <div className="evc-1jo3xf4" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-151">
                   Purchase
@@ -82,7 +82,7 @@ export function ExploreASymphonyOf() {
                 </p>
               </div>
             </SiteLink>
-            <SiteLink className="evc-178k6i3 evc-uro1q5" href="https://marketplace.evcng.com/">
+            <SiteLink className="evc-178k6i3 evc-uro1q5" href="https://evc-marketplace.vercel.app/shop">
               <div className="evc-w2cj47" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-151">
                   Purchase
@@ -118,7 +118,7 @@ export function ExploreASymphonyOf() {
                 </p>
               </div>
             </SiteLink>
-            <SiteLink className="evc-1spce7p evc-uro1q5" href="https://marketplace.evcng.com/">
+            <SiteLink className="evc-1spce7p evc-uro1q5" href="https://evc-marketplace.vercel.app/shop">
               <div className="evc-1htccsz" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-151">
                   Purchase

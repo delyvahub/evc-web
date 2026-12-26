@@ -169,7 +169,7 @@ export function WithEverRisingPopulation() {
             </p>
           </div>
         </SiteLink>
-        <SiteLink className="evc-l3wijb evc-1c1z7k1" href="https://marketplace.evcng.com/">
+        <SiteLink className="evc-l3wijb evc-1c1z7k1" href="https://evc-marketplace.vercel.app/shop">
           <div className="evc-1riifmc" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-151">
               Purchase

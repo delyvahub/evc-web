@@ -38,7 +38,7 @@ export function AffordabilityHasANew2() {
                     </p>
                   </div>
                 </SiteLink>
-                <SiteLink className="evc-1uj8z7t evc-1c1z7k1" href="https://marketplace.evcng.com/">
+                <SiteLink className="evc-1uj8z7t evc-1c1z7k1" href="https://evc-marketplace.vercel.app/shop">
                   <div className="evc-1tvto8k" data-evc-component-type="RichTextContainer">
                     <p className="evc-text t-151">
                       Purchase

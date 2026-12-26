@@ -35,7 +35,7 @@ export function Block1stSmartCityIn() {
                 </p>
               </div>
             </SiteLink>
-            <SiteLink className="evc-zrf8us evc-v7qbui" href="https://marketplace.evcng.com/">
+            <SiteLink className="evc-zrf8us evc-v7qbui" href="https://evc-marketplace.vercel.app/shop">
               <div className="evc-1rhtbgz" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-151">
                   Purchase
@@ -79,7 +79,7 @@ export function Block1stSmartCityIn() {
                 </p>
               </div>
             </SiteLink>
-            <SiteLink className="evc-oc3npo evc-v7qbui" href="https://marketplace.evcng.com/">
+            <SiteLink className="evc-oc3npo evc-v7qbui" href="https://evc-marketplace.vercel.app/shop">
               <div className="evc-1mf77qv" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-151">
                   Purchase
@@ -113,7 +113,7 @@ export function Block1stSmartCityIn() {
                 </p>
               </div>
             </SiteLink>
-            <SiteLink className="evc-me0rk3 evc-v7qbui" href="https://marketplace.evcng.com/">
+            <SiteLink className="evc-me0rk3 evc-v7qbui" href="https://evc-marketplace.vercel.app/shop">
               <div className="evc-8lb8ny" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-151">
                   Purchase

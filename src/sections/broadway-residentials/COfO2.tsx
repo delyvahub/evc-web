@@ -37,7 +37,7 @@ export function COfO2() {
               </div>
             </div>
           </SiteLink>
-          <SiteLink className="evc-kivj7f evc-aj1qae" href="https://marketplace.evcng.com/" target="_blank">
+          <SiteLink className="evc-kivj7f evc-aj1qae" href="https://evc-marketplace.vercel.app/shop" target="_blank">
             <div className="evc-1htrxh8" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-116">
                 Purchase
@@ -278,7 +278,7 @@ export function COfO2() {
               </div>
             </div>
           </SiteLink>
-          <SiteLink className="evc-5m7qj0 evc-aj1qae" href="https://marketplace.evcng.com/" target="_blank">
+          <SiteLink className="evc-5m7qj0 evc-aj1qae" href="https://evc-marketplace.vercel.app/shop" target="_blank">
             <div className="evc-t760h8" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-116">
                 Purchase

@@ -33,7 +33,7 @@ export function AffordabilityHasANew() {
               </p>
             </div>
           </SiteLink>
-          <SiteLink className="evc-5988hc evc-1c1z7k1" href="https://evc-marketplace.vercel.app/shop">
+          <SiteLink className="evc-5988hc evc-1c1z7k1" href="https://marketplace.evcng.com/shop">
             <div className="evc-1vgh1iu" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-151">
                 Purchase
@@ -67,7 +67,7 @@ export function AffordabilityHasANew() {
               </p>
             </div>
           </SiteLink>
-          <SiteLink className="evc-cemmoa evc-1c1z7k1" href="https://evc-marketplace.vercel.app/shop">
+          <SiteLink className="evc-cemmoa evc-1c1z7k1" href="https://marketplace.evcng.com/shop">
             <div className="evc-1ntks9h" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-151">
                 Purchase

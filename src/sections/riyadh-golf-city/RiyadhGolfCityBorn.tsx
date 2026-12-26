@@ -205,7 +205,7 @@ export function RiyadhGolfCityBorn() {
             </p>
           </div>
         </SiteLink>
-        <SiteLink className="evc-1iwilqa evc-uro1q5" href="https://evc-marketplace.vercel.app/shop">
+        <SiteLink className="evc-1iwilqa evc-uro1q5" href="https://marketplace.evcng.com/shop">
           <div className="evc-1nrrg55" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-151">
               Purchase

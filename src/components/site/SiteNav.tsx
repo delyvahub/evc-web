@@ -8,7 +8,7 @@ import { SiteLink } from './SiteLink';
 
 type Layout = 'desktop' | 'tablet' | 'phone';
 
-const MARKETPLACE = 'https://evc-marketplace.vercel.app/shop';
+const MARKETPLACE = 'https://marketplace.evcng.com/shop';
 const SPRING = { type: 'spring', stiffness: 500, damping: 60 } as const;
 
 const LINKS = [

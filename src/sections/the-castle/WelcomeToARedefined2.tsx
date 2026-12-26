@@ -33,7 +33,7 @@ export function WelcomeToARedefined2() {
                 </p>
               </div>
             </SiteLink>
-            <SiteLink className="evc-18w2fuv evc-17h35s7" href="https://evc-marketplace.vercel.app/shop">
+            <SiteLink className="evc-18w2fuv evc-17h35s7" href="https://marketplace.evcng.com/shop">
               <div className="evc-10yn0gg" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-151">
                   Purchase

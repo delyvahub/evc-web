@@ -70,7 +70,7 @@ export function WeAreACompany() {
           </div>
           <div className="evc-8t5xj3 t-389" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-390">
-              <SiteLink className="evc-text evc-styles-preset-zyszi5" href="https://evc-marketplace.vercel.app/shop">
+              <SiteLink className="evc-text evc-styles-preset-zyszi5" href="https://marketplace.evcng.com/shop">
                 Marketplace
               </SiteLink>
             </p>

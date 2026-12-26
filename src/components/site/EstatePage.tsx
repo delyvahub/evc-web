@@ -60,7 +60,7 @@ export function EstatePage({ property }: { property: EstateProperty }) {
         <SiteLink className="estate-ghost" href="/book-inspection">
           Book Inspection
         </SiteLink>
-        <a className="estate-button" href="https://evc-marketplace.vercel.app/shop" target="_blank" rel="noopener">
+        <a className="estate-button" href="https://marketplace.evcng.com/shop" target="_blank" rel="noopener">
           Purchase
         </a>
       </div>

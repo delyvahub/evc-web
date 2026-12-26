@@ -27,10 +27,10 @@ export const PORTFOLIO_DROPDOWN_ITEMS: NavLinkItem[] = [
 
 export const MAIN_NAV_LINKS: NavLinkItem[] = [
   { label: 'Why Us', href: '/why-us' },
-  { label: 'Marketplace', href: 'https://evc-marketplace.vercel.app/shop', external: true },
+  { label: 'Marketplace', href: 'https://marketplace.evcng.com/shop', external: true },
   { label: 'Blog', href: '/evc-blog' },
   { label: 'Book Inspection', href: '/book-inspection' },
-  { label: 'Become a Realtor', href: 'https://evc-marketplace.vercel.app/shop', external: true, accent: true }
+  { label: 'Become a Realtor', href: 'https://marketplace.evcng.com/shop', external: true, accent: true }
 ];
 
 export const FOOTER_BRAND_SUMMARY =
@@ -45,7 +45,7 @@ export const FOOTER_PORTFOLIO_LINKS: NavLinkItem[] = [
 
 export const FOOTER_EVC_LINKS: NavLinkItem[] = [
   { label: 'Why EVC', href: '/why-us' },
-  { label: 'Marketplace', href: 'https://evc-marketplace.vercel.app/shop', external: true },
+  { label: 'Marketplace', href: 'https://marketplace.evcng.com/shop', external: true },
   { label: 'Blog', href: '/evc-blog' },
   { label: 'Book Inspection', href: '/book-inspection' }
 ];

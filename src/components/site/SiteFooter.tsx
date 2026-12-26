@@ -45,7 +45,7 @@ export function SiteFooter(_props: { layout: 'desktop' | 'tablet' | 'phone' }) {
           <h4>EVC</h4>
           <ul>
             <li><SiteLink href="/why-us">Why EVC</SiteLink></li>
-            <li><SiteLink href="https://evc-marketplace.vercel.app/shop">Marketplace</SiteLink></li>
+            <li><SiteLink href="https://marketplace.evcng.com/shop">Marketplace</SiteLink></li>
             <li><SiteLink href="/evc-blog">Blog</SiteLink></li>
             <li><SiteLink href="/book-inspection">Book Inspection</SiteLink></li>
           </ul>

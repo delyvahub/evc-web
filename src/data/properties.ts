@@ -120,9 +120,9 @@ export const PROPERTIES: EstateProperty[] = [
         ]
       }
     ],
-    "heroImage": "/images/estates/capital-gardens/gate.jpg",
-    "cardImage": "/images/estates/capital-gardens/gate.jpg",
-    galleryImages: ['/images/estates/capital-gardens/gate.jpg', '/images/estates/capital-gardens/street.jpg', '/images/estates/capital-gardens/aerial.jpg', '/images/FpbAiiHc6SRnQoorGDVdhhixGHc.jpeg'],
+    "heroImage": "/images/estates/capital-gardens/gate-house.jpg",
+    "cardImage": "/images/estates/capital-gardens/gate-house.jpg",
+    galleryImages: ['/images/estates/capital-gardens/gate-house.jpg', '/images/estates/capital-gardens/roads.jpg', '/images/estates/capital-gardens/homes.jpg', '/images/estates/capital-gardens/plots.jpg'],
     "relatedSlugs": [
       "grandville",
       "eden-crest",

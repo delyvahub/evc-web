@@ -90,3 +90,25 @@ html:not([data-theme="dark"]) .estate--grandville { --e-line: rgba(26, 76, 156, 
 .bn-split .bn-offer { background: linear-gradient(#cfe6fb, #7cc0e8 70%, #2b3446); }
 .bn-note { color: #fff; font-size: 1.2cqw; }
 .estate-slider { position: relative; aspect-ratio: 1920 / 1003; overflow: hidden; border-radius: 20px; }
+/* Phones: the banner panels stack into a tall slide with readable text. */
+@media (max-width: 767px) {
+  .estate-slider { aspect-ratio: 9 / 17; }
+  .bn { aspect-ratio: 9 / 17; }
+  .bn-cover { grid-template-columns: minmax(0, 1fr); grid-template-rows: 27% 21% 52%; }
+  .bn-split { grid-template-columns: minmax(0, 1fr); grid-template-rows: 42% 58%; }
+  .bn-brand { gap: 2cqw; padding: 4cqw 3cqw 3cqw; }
+  .bn-brand img { width: 30cqw; }
+  .bn-tag { border-width: 0.4cqw; font-size: 3.6cqw; }
+  .bn-photo p { width: 100%; padding: 3cqw 5cqw; background: rgba(255, 255, 255, 0.86); font-size: 5cqw; text-align: center; }
+  .bn-heading { text-wrap: balance; }
+  .bn-offer, .bn-split .bn-offer { gap: 2.4cqw; padding: 3cqw 6cqw; }
+  .bn-offer img { width: 24cqw; }
+  .bn-heading { font-size: 5.6cqw; }
+  .bn-pill { max-width: none; padding: 1.8cqw 2cqw; border-width: 0.4cqw; border-radius: 8cqw; font-size: 4.2cqw; }
+  .bn-chips { gap: 2cqw; }
+  .bn-chips span { padding: 1.4cqw 5cqw; border-width: 0.4cqw; border-radius: 4cqw; font-size: 3.8cqw; }
+  .bn-kicker { font-size: 3cqw; }
+  .bn-features { flex-wrap: wrap; gap: 1.5cqw 4cqw; font-size: 2.9cqw; }
+  .bn-features li::before { width: 1.6cqw; height: 1.6cqw; margin-bottom: 1cqw; }
+  .bn-note { font-size: 3.2cqw; }
+}

@@ -17,3 +17,21 @@ html[data-theme="dark"] #main :is(.dusk-card, .dusk-card:hover, .dusk-cta, .dusk
 
 /* Bands behind the blog header and newsletter card sit on the page ground, not a lighter strip. */
 html[data-theme="dark"] #main .blog-hero, html[data-theme="dark"] #main div:has(> .news-card) { background-color: #06070a !important; }
+
+/* Newsletter and office map as one section: sign-up card beside the map, stacked on small screens. */
+#main div:has(> .news-card):has(> .map-card) { display: grid !important; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px !important; align-items: stretch; width: min(100% - 32px, 1120px) !important; margin-inline: auto !important; padding: 64px 0 !important; background: transparent !important; }
+#main div:has(> .news-card):has(> .map-card) > :is(.news-card, .map-card) { width: 100% !important; max-width: none !important; margin: 0 !important; height: auto !important; min-height: 420px; border-radius: var(--r-card) !important; overflow: hidden; }
+#main div:has(> .map-card) > .news-card { justify-content: center !important; padding: 40px 32px !important; }
+#main div:has(> .news-card) > .map-card { position: relative !important; padding: 0 !important; }
+#main div:has(> .news-card) > .map-card > div { position: absolute !important; inset: 0; width: 100% !important; height: 100% !important; }
+@media (max-width: 809px) { #main div:has(> .news-card):has(> .map-card) { grid-template-columns: minmax(0, 1fr); padding: 40px 0 !important; } #main div:has(> .news-card) > .map-card { min-height: 320px; } }
+/* The sign-up card's blocks were sized for a full-width card: let them follow the column. */
+#main div:has(> .map-card) > .news-card > * { width: 100% !important; max-width: 100% !important; min-width: 0 !important; }
+#main div:has(> .map-card) > .news-card *:not(img):not(svg) { max-width: 100% !important; min-width: 0 !important; }
+#main div:has(> .map-card) > .news-card :is(form, form > div, div:has(> [data-border="true"])) { flex-wrap: wrap !important; justify-content: center !important; }
+#main div:has(> .map-card) > .news-card h2 { white-space: normal !important; font-size: clamp(28px, 2.6vw, 38px) !important; }
+/* The three sign-up tags always share one line (row is marked by components/site/TagRow.tsx). */
+#main .news-card .tag-row.tag-row.tag-row { display: flex !important; flex-flow: row nowrap !important; justify-content: center !important; align-items: center !important; gap: 6px !important; width: 100% !important; max-width: 100% !important; }
+#main .news-card .tag-row.tag-row.tag-row > * { flex: 0 1 auto !important; width: auto !important; min-width: 0 !important; }
+#main .news-card .tag-row.tag-row.tag-row [data-border="true"] { width: auto !important; padding: 8px 10px !important; }
+#main .news-card .tag-row.tag-row.tag-row .evc-text { white-space: nowrap !important; font-size: clamp(10.5px, 2.9vw, 13px) !important; }

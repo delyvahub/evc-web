@@ -4,7 +4,57 @@ import { SiteLink } from '@/components/site/SiteLink';
 
 export function EVCMarksFourthAnniversaryTablet() {
   return (
-    <Slideshow perView={1} gap={15} startFrom={2}>
+    <Slideshow perView={1} gap={15} startFrom={0}>
+      <div className="evc-9zs4da">
+        <div className="evc-14msenh">
+          <div className="evc-kgz9ag">
+            <CoverImage src="/images/estates/capital-gardens/gate-house.jpg" width={500} height={281} />
+          </div>
+          <div className="evc-ypkktk">
+            <div className="evc-1wprsjv" data-evc-component-type="RichTextContainer">
+              <h3 className="evc-text t-91">
+                EVC expands to Abuja, unveils two estates in prime locations
+              </h3>
+            </div>
+            <SiteLink
+              className="evc-8ycsop evc-1p2sbz"
+              href="https://businessday.ng/news-2/article/evc-expands-to-abuja-unveils-two-estates-in-prime-locations/"
+              target="_blank"
+            >
+              <div className="evc-x19978" data-evc-component-type="RichTextContainer">
+                <p className="evc-text t-29">
+                  Read More
+                </p>
+              </div>
+            </SiteLink>
+          </div>
+        </div>
+      </div>
+      <div className="evc-9zs4da">
+        <div className="evc-14msenh">
+          <div className="evc-kgz9ag">
+            <CoverImage src="/images/muiJ09qW6MPVwhdBWtKvIdvdWs.png" width={500} height={281} fit="contain" />
+          </div>
+          <div className="evc-ypkktk">
+            <div className="evc-1wprsjv" data-evc-component-type="RichTextContainer">
+              <h3 className="evc-text t-91">
+                EVC completes allocation of three-in-one real estate project in 2026
+              </h3>
+            </div>
+            <SiteLink
+              className="evc-8ycsop evc-1p2sbz"
+              href="https://guardian.ng/property/real-estate/evc-completes-allocation-of-three-in-one-real-estate-project-in-2026/"
+              target="_blank"
+            >
+              <div className="evc-x19978" data-evc-component-type="RichTextContainer">
+                <p className="evc-text t-29">
+                  Read More
+                </p>
+              </div>
+            </SiteLink>
+          </div>
+        </div>
+      </div>
       <div className="evc-14gon2s">
         <div className="evc-1lq6kno">
           <div className="evc-ge2tfs">

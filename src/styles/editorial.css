@@ -154,3 +154,11 @@ html[data-theme="dark"] .ed { --ink: #f3ede1; --soft: #a9b0c2; --panel: #111728;
 @media (prefers-reduced-motion: reduce) { .ed * { transition: none !important; } }
 /* "hidden" on the page shell would stop the drawing sheet from sticking. */
 .evc-vW8YW:has(.ed-build), .evc-vW8YW:has(.ed-walk) { overflow: clip; }
+
+/* Press coverage on the blog page. */
+.ed-news { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; }
+.ed-news a { display: block; height: 100%; padding: 20px 0; border-top: 1px solid rgba(127, 134, 153, 0.35); color: inherit; text-decoration: none; }
+.ed-news small { display: block; margin-bottom: 6px; font-size: 13px; opacity: 0.75; }
+.ed-news strong { display: block; font: 800 22px/1.2 'Darker Grotesque', sans-serif; }
+.ed-news a:hover strong, .ed-news a:focus-visible strong { color: #f57f25; }
+@media (max-width: 767px) { .ed-news { grid-template-columns: minmax(0, 1fr); } }

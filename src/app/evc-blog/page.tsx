@@ -1,6 +1,7 @@
 import { ArticleCard } from '@/components/editorial/ArticleCard';
 import { EditorialFrame } from '@/components/editorial/EditorialFrame';
 import { ARTICLES } from '@/data/articles';
+import { NEWS } from '@/data/news';
 import { pageMetadata } from '@/lib/metadata';
 
 export const metadata = pageMetadata({
@@ -28,6 +29,19 @@ export default function EvcBlogPage() {
               <ArticleCard key={article.slug} article={article} />
             ))}
           </div>
+        </section>
+        <section className="ed-section" id="news">
+          <h2>EVC in the news</h2>
+          <ul className="ed-news">
+            {NEWS.map((item) => (
+              <li key={item.href}>
+                <a href={item.href} target="_blank" rel="noopener noreferrer">
+                  <small>{item.outlet}</small>
+                  <strong>{item.title}</strong>
+                </a>
+              </li>
+            ))}
+          </ul>
         </section>
       </div>
     </EditorialFrame>

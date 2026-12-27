@@ -257,8 +257,8 @@ export const PROPERTIES: EstateProperty[] = [
       }
     ],
     heroImage: '/images/RbQbI6tcH466lV1Ac7bijsLVw.png',
-    cardImage: '/images/jYqc15Nu84m2ZoP6eOY7LowXOk.png',
-    galleryImages: ['/images/SCUdBotjsyVdBgyySJI0ucFu1Y.png', '/images/P4ndptReiYenfDbbkHTUf9Mt4.jpeg', '/images/estates/broadway/studio.jpg', '/images/estates/broadway/two-bedroom.jpg'],
+    cardImage: '/images/estates/broadway/gate.jpg',
+    galleryImages: ['/images/estates/broadway/gate.jpg', '/images/estates/broadway/studio-block.jpg', '/images/estates/broadway/bungalow.jpg', '/images/estates/broadway/living.jpg', '/images/estates/broadway/kitchen.jpg'],
     relatedSlugs: ['afonja-boulevard', 'eden-crest', 'idera-farm-city']
   },
   {
@@ -316,8 +316,8 @@ export const PROPERTIES: EstateProperty[] = [
       }
     ],
     heroImage: '/images/IkRFbDpoMDnpxsbQDOf9zBhK8EQ.png',
-    cardImage: '/images/IkRFbDpoMDnpxsbQDOf9zBhK8EQ.png',
-    galleryImages: ['/images/estates/eden-crest/gate.jpg', '/images/P4ndptReiYenfDbbkHTUf9Mt4.jpeg', '/images/v5zzfDLItaj4gx4tVGVG2oO5Pg4.jpeg'],
+    cardImage: '/images/estates/eden-crest/entrance.jpg',
+    galleryImages: ['/images/estates/eden-crest/entrance.jpg', '/images/v5zzfDLItaj4gx4tVGVG2oO5Pg4.jpeg'],
     relatedSlugs: ['afonja-boulevard', 'broadway-residentials', 'idera-farm-city']
   },
   {
@@ -379,8 +379,8 @@ export const PROPERTIES: EstateProperty[] = [
       }
     ],
     heroImage: '/images/G9uTJ1zaMXb8x7hYRKfrQQlu8c.png',
-    cardImage: '/images/KNIElSTrdisOJNKtbFfOZc4mzA.png',
-    galleryImages: ['/images/G9uTJ1zaMXb8x7hYRKfrQQlu8c.png', '/images/Y0eFfLFNqI6YRiKJCcCQbxn5LXo.png', '/images/VDK01MkEvZA1IkIHmPx4ANwd4wk.jpg'],
+    cardImage: '/images/estates/idera/farm.jpg',
+    galleryImages: ['/images/estates/idera/farm.jpg', '/images/estates/idera/farmer.jpg', '/images/estates/idera/drone.jpg', '/images/estates/idera/harvest.jpg'],
     relatedSlugs: ['afonja-boulevard', 'eden-crest', 'broadway-residentials']
   },
   {
@@ -421,7 +421,7 @@ export const PROPERTIES: EstateProperty[] = [
     ],
     heroImage: '/images/T6j9XjxzmbLmuO8ygeXmh8pJNEM.png',
     cardImage: '/images/ShZHFc2W5LjWZSqlOFseIXtCric.png',
-    galleryImages: ['/images/T6j9XjxzmbLmuO8ygeXmh8pJNEM.png', '/images/P4ndptReiYenfDbbkHTUf9Mt4.jpeg', '/images/v6e2QGOukcBK33svqHyfV3yYQ8.jpeg'],
+    galleryImages: ['/images/T6j9XjxzmbLmuO8ygeXmh8pJNEM.png', '/images/v6e2QGOukcBK33svqHyfV3yYQ8.jpeg'],
     relatedSlugs: ['alabata', 'broadway-residentials', 'idera-farm-city']
   },
   {
@@ -462,7 +462,7 @@ export const PROPERTIES: EstateProperty[] = [
     ],
     heroImage: '/images/dJ4DsaWLcjmQNZd18IOgK1IRCv4.png',
     cardImage: '/images/dJ4DsaWLcjmQNZd18IOgK1IRCv4.png',
-    galleryImages: ['/images/dJ4DsaWLcjmQNZd18IOgK1IRCv4.png', '/images/P4ndptReiYenfDbbkHTUf9Mt4.jpeg', '/images/FpbAiiHc6SRnQoorGDVdhhixGHc.jpeg'],
+    galleryImages: ['/images/dJ4DsaWLcjmQNZd18IOgK1IRCv4.png', '/images/FpbAiiHc6SRnQoorGDVdhhixGHc.jpeg'],
     relatedSlugs: ['omu-epe', 'alabata', 'broadway-residentials']
   },
   {
@@ -504,7 +504,7 @@ export const PROPERTIES: EstateProperty[] = [
     ],
     heroImage: '/images/95oFgmJhGUmueUW57ndCFE0pNBY.png',
     cardImage: '/images/95oFgmJhGUmueUW57ndCFE0pNBY.png',
-    galleryImages: ['/images/95oFgmJhGUmueUW57ndCFE0pNBY.png', '/images/P4ndptReiYenfDbbkHTUf9Mt4.jpeg', '/images/OpsShYNmBQ6tq7N5rwHkddlrkhk.jpeg'],
+    galleryImages: ['/images/95oFgmJhGUmueUW57ndCFE0pNBY.png', '/images/OpsShYNmBQ6tq7N5rwHkddlrkhk.jpeg'],
     relatedSlugs: ['moniya', 'alabata', 'idera-farm-city']
   },
   {
@@ -546,7 +546,7 @@ export const PROPERTIES: EstateProperty[] = [
     ],
     heroImage: '/images/7ELlBAYBhgoR8q934aNaAmIOVaI.png',
     cardImage: '/images/7ELlBAYBhgoR8q934aNaAmIOVaI.png',
-    galleryImages: ['/images/7ELlBAYBhgoR8q934aNaAmIOVaI.png', '/images/P4ndptReiYenfDbbkHTUf9Mt4.jpeg', '/images/S9grLRzX6K5g1RDW7Zlp6ID1eyg.jpeg'],
+    galleryImages: ['/images/7ELlBAYBhgoR8q934aNaAmIOVaI.png', '/images/S9grLRzX6K5g1RDW7Zlp6ID1eyg.jpeg'],
     relatedSlugs: ['omu-epe', 'moniya', 'almond-garden']
   },
   {
@@ -587,7 +587,7 @@ export const PROPERTIES: EstateProperty[] = [
     ],
     heroImage: '/images/AONfpWfc0Kh6HV9vx9KFwgjydxg.png',
     cardImage: '/images/5eqGm69BuZHVq1GCk7XxuBW9Ig.png',
-    galleryImages: ['/images/estates/vision/gate.jpg', '/images/P4ndptReiYenfDbbkHTUf9Mt4.jpeg', '/images/KHwU499X9jvz1xFfrAuZiUftpc4.jpeg'],
+    galleryImages: [],
     relatedSlugs: ['afonja-boulevard', 'eden-crest', 'broadway-residentials']
   },
 
@@ -619,8 +619,8 @@ export const PROPERTIES: EstateProperty[] = [
       { size: '500SQM', price: 'N1.5M Outright Payment', deposit: 'N200K Initial Deposit' }
     ],
     heroImage: '/images/sl5PcJHaYEnJk65qJjnFbJQPwhM.png',
-    cardImage: '/images/A6SUnqTWpzbAJ0GJd3yYXhPpUM.png',
-    galleryImages: ['/images/sl5PcJHaYEnJk65qJjnFbJQPwhM.png', '/images/P4ndptReiYenfDbbkHTUf9Mt4.jpeg', '/images/FpbAiiHc6SRnQoorGDVdhhixGHc.jpeg', '/images/OpsShYNmBQ6tq7N5rwHkddlrkhk.jpeg', '/images/S9grLRzX6K5g1RDW7Zlp6ID1eyg.jpeg'],
+    cardImage: '/images/sl5PcJHaYEnJk65qJjnFbJQPwhM.png',
+    galleryImages: ['/images/sl5PcJHaYEnJk65qJjnFbJQPwhM.png', '/images/FpbAiiHc6SRnQoorGDVdhhixGHc.jpeg', '/images/OpsShYNmBQ6tq7N5rwHkddlrkhk.jpeg', '/images/S9grLRzX6K5g1RDW7Zlp6ID1eyg.jpeg'],
     subEstateSlugs: ['moniya', 'omu-epe', 'alabata'],
     relatedSlugs: ['eden-crest', 'broadway-residentials', 'idera-farm-city'],
     hasMap: true,
@@ -656,7 +656,7 @@ export const PROPERTIES: EstateProperty[] = [
     ],
     heroImage: '/images/cYaWvddfaKJoHAnZNEXZL1RIPwE.png',
     cardImage: '/images/cYaWvddfaKJoHAnZNEXZL1RIPwE.png',
-    galleryImages: ['/images/cYaWvddfaKJoHAnZNEXZL1RIPwE.png', '/images/P4ndptReiYenfDbbkHTUf9Mt4.jpeg', '/images/v6e2QGOukcBK33svqHyfV3yYQ8.jpeg'],
+    galleryImages: ['/images/cYaWvddfaKJoHAnZNEXZL1RIPwE.png', '/images/v6e2QGOukcBK33svqHyfV3yYQ8.jpeg'],
     relatedSlugs: ['eden-crest', 'broadway-residentials', 'idera-farm-city'],
     hasMap: true,
     hasNewsletter: true
@@ -687,9 +687,9 @@ export const PROPERTIES: EstateProperty[] = [
       { size: '300SQM', price: 'N1 Million Outright Payment', deposit: 'N200K Initial Deposit' },
       { size: '500SQM', price: 'N1.5 Million Outright Payment', deposit: 'N250K Initial Deposit' }
     ],
-    heroImage: '/images/rxcjacbPYTvNuqhWwirONVZJQZk.jpg',
+    heroImage: '/images/v6e2QGOukcBK33svqHyfV3yYQ8.jpeg',
     cardImage: '/images/3567dUTcokeWcTEEk7jZzt4zaE.png',
-    galleryImages: ['/images/3567dUTcokeWcTEEk7jZzt4zaE.png', '/images/rxcjacbPYTvNuqhWwirONVZJQZk.jpg', '/images/v5zzfDLItaj4gx4tVGVG2oO5Pg4.jpeg'],
+    galleryImages: ['/images/3567dUTcokeWcTEEk7jZzt4zaE.png', '/images/v5zzfDLItaj4gx4tVGVG2oO5Pg4.jpeg'],
     relatedSlugs: ['riyadh-golf-city', 'afonja-boulevard', 'vision-smart-city'],
     hasMap: true,
     hasNewsletter: true
@@ -720,8 +720,8 @@ export const PROPERTIES: EstateProperty[] = [
       { size: '600SQM', price: 'N3 Million Outright Payment', deposit: 'N1 Million Initial Deposit' }
     ],
     heroImage: '/images/qxr5RlG86cBxRuuHc2cOwQ9z5E.png',
-    cardImage: '/images/MCM2PlCECWPqCN3voEfgTzmVwc.png',
-    galleryImages: ['/images/qxr5RlG86cBxRuuHc2cOwQ9z5E.png', '/images/P4ndptReiYenfDbbkHTUf9Mt4.jpeg', '/images/AZCkl4klEZXeCDWrjQlMBSGw.jpeg'],
+    cardImage: '/images/qxr5RlG86cBxRuuHc2cOwQ9z5E.png',
+    galleryImages: ['/images/qxr5RlG86cBxRuuHc2cOwQ9z5E.png', '/images/AZCkl4klEZXeCDWrjQlMBSGw.jpeg'],
     relatedSlugs: ['riyadh-golf-city', 'vision-smart-city', 'afonja-boulevard'],
     hasMap: true,
     hasNewsletter: true
@@ -750,8 +750,8 @@ export const PROPERTIES: EstateProperty[] = [
       { size: '450SQM', price: 'N800K Outright Payment', deposit: 'N200K Initial Deposit' }
     ],
     heroImage: '/images/Tb6tgPkGuF2MzuTVITysXm8.png',
-    cardImage: '/images/k2OwjUBlB76NyQVxznLcm7dwg0.png',
-    galleryImages: ['/images/Tb6tgPkGuF2MzuTVITysXm8.png', '/images/P4ndptReiYenfDbbkHTUf9Mt4.jpeg', '/images/WDafiueZMfQul9ybUGa6uNLibHA.jpeg'],
+    cardImage: '/images/Tb6tgPkGuF2MzuTVITysXm8.png',
+    galleryImages: ['/images/Tb6tgPkGuF2MzuTVITysXm8.png', '/images/WDafiueZMfQul9ybUGa6uNLibHA.jpeg'],
     relatedSlugs: ['riyadh-golf-city', 'vision-smart-city', 'afonja-boulevard'],
     hasMap: true,
     hasNewsletter: true

@@ -9,8 +9,8 @@ import '@/styles/realtor.css';
 const ESTATES = [
   { slug: 'grandville', image: '/images/estates/grandville/cover.jpg' },
   { slug: 'capital-gardens', image: '/images/estates/capital-gardens/gate-house.jpg' },
-  { slug: 'eden-crest', image: '/images/estates/eden-crest/gate.jpg' },
-  { slug: 'broadway-residentials', image: '/images/estates/broadway/two-bedroom.jpg' }
+  { slug: 'eden-crest', image: '/images/estates/eden-crest/entrance.jpg' },
+  { slug: 'broadway-residentials', image: '/images/estates/broadway/bungalow.jpg' }
 ].map(({ slug, image }) => ({ name: estate(slug).name, place: estate(slug).shortLocation, href: `/${slug}`, image }));
 
 const PATH = [

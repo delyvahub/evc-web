@@ -50,12 +50,12 @@ export function AffordabilityHasANew2() {
             </div>
             <div className="ssr-variant hidden-1eqehmd">
               <div className="evc-1d0rszz">
-                <CoverImage src="/images/rxcjacbPYTvNuqhWwirONVZJQZk.jpg" width={3840} height={2160} sizes="(min-width: 1225.81px) 100vw, (min-width: 1200px) and (max-width: 1224.81px) 100vw, (max-width: 767px) 100vw, (min-width: 768px) and (max-width: 1199px) calc(100vw - 120px)" />
+                <CoverImage src="/images/v6e2QGOukcBK33svqHyfV3yYQ8.jpeg" width={3840} height={2160} sizes="(min-width: 1225.81px) 100vw, (min-width: 1200px) and (max-width: 1224.81px) 100vw, (max-width: 767px) 100vw, (min-width: 768px) and (max-width: 1199px) calc(100vw - 120px)" />
               </div>
             </div>
             <div className="ssr-variant hidden-1wn0w5g hidden-153uqbc hidden-tsj167">
               <div className="evc-1d0rszz">
-                <CoverImage src="/images/rxcjacbPYTvNuqhWwirONVZJQZk.jpg" width={3840} height={2160} sizes="(min-width: 1225.81px) 100vw, (min-width: 1200px) and (max-width: 1224.81px) 100vw, (max-width: 767px) 100vw, (min-width: 768px) and (max-width: 1199px) calc(100vw - 120px)" />
+                <CoverImage src="/images/v6e2QGOukcBK33svqHyfV3yYQ8.jpeg" width={3840} height={2160} sizes="(min-width: 1225.81px) 100vw, (min-width: 1200px) and (max-width: 1224.81px) 100vw, (max-width: 767px) 100vw, (min-width: 768px) and (max-width: 1199px) calc(100vw - 120px)" />
               </div>
             </div>
             <div className="evc-12lnrh3" data-border="true">

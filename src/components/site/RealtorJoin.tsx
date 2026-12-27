@@ -1,15 +1,17 @@
 'use client';
 
 import { useState, type FormEvent } from 'react';
+import { estate } from '@/data/properties';
+import { CONTACT_CHANNELS } from '@/data/site';
 import { submitForm } from '@/lib/submit';
 import '@/styles/realtor.css';
 
 const ESTATES = [
-  { name: 'Grandville', place: 'Idu, Abuja', href: '/grandville', image: '/images/estates/grandville/cover.jpg' },
-  { name: 'Capital Gardens', place: 'Kuje, Abuja', href: '/capital-gardens', image: '/images/estates/capital-gardens/gate-house.jpg' },
-  { name: 'Eden Crest', place: 'See the estate', href: '/eden-crest', image: '/images/estates/eden-crest/gate.jpg' },
-  { name: 'Broadway Residentials', place: 'Malete, Kwara', href: '/broadway-residentials', image: '/images/estates/broadway/two-bedroom.jpg' }
-];
+  { slug: 'grandville', image: '/images/estates/grandville/cover.jpg' },
+  { slug: 'capital-gardens', image: '/images/estates/capital-gardens/gate-house.jpg' },
+  { slug: 'eden-crest', image: '/images/estates/eden-crest/gate.jpg' },
+  { slug: 'broadway-residentials', image: '/images/estates/broadway/two-bedroom.jpg' }
+].map(({ slug, image }) => ({ name: estate(slug).name, place: estate(slug).shortLocation, href: `/${slug}`, image }));
 
 const PATH = [
   { title: 'Apply', body: 'Send the short form on this page. It takes about two minutes.' },
@@ -122,7 +124,7 @@ export function RealtorJoin() {
               We use these details to handle your application. See our <a href="/privacy-policy#privacy-policy">Privacy Policy</a>.
             </p>
             {status === 'error' ? (
-              <p className="rj-note" role="alert">Your application did not send. Try again, or email contact@evcng.com.</p>
+              <p className="rj-note" role="alert">Your application did not send. Try again, or email {CONTACT_CHANNELS.email}.</p>
             ) : null}
             <button type="submit" disabled={status === 'loading'}>{status === 'loading' ? 'Sending...' : 'Send application'}</button>
           </form>

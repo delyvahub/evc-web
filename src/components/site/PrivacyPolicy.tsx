@@ -1,3 +1,4 @@
+import { CONTACT_CHANNELS } from '@/data/site';
 import '@/styles/legal.css';
 
 // Drafted from what the site and marketplace collect. EVC should have it reviewed by a lawyer.
@@ -9,7 +10,7 @@ const SECTIONS: { title: string; body: string }[] = [
   { title: 'Cookies and browser storage', body: 'Your browser stores your display choices, such as light or dark theme. The marketplace also stores what you need to sign in and keep a cart. Embedded maps are provided by Google, which may set its own cookies.' },
   { title: 'How long we keep it', body: 'For as long as we need it for the purpose you gave it, and for as long as the law requires us to keep records of transactions.' },
   { title: 'Your rights', body: 'Under the Nigeria Data Protection Act 2023 you may ask to see your information, correct it, delete it, restrict or object to its use, receive a copy, or withdraw consent. You may also complain to the Nigeria Data Protection Commission.' },
-  { title: 'Contact', body: 'For any privacy request, email contact@evcng.com.' }
+  { title: 'Contact', body: `For any privacy request, email ${CONTACT_CHANNELS.email}.` }
 ];
 
 export function PrivacyPolicy() {

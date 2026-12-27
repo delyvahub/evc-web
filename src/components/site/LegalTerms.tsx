@@ -1,3 +1,4 @@
+import { Fragment, type CSSProperties } from 'react';
 import { CONTACT_CHANNELS } from '@/data/site';
 import '@/styles/legal.css';
 
@@ -35,11 +36,14 @@ export function LegalTerms() {
           </ul>
         </nav>
         <article>
-          {SECTIONS.map((s) => (
-            <section key={s.id} id={s.id}>
-              <h2>{s.title}</h2>
-              <p>{s.body}</p>
-            </section>
+          {SECTIONS.map((s, i) => (
+            <Fragment key={s.id}>
+              <span id={s.id} className="legal-anchor" />
+              <section style={{ '--i': Math.min(i, 4) } as CSSProperties}>
+                <h2>{s.title}</h2>
+                <p>{s.body}</p>
+              </section>
+            </Fragment>
           ))}
           <aside className="legal-contact">
             <p>If you have any questions or comments about these Terms of Use, please contact us.</p>

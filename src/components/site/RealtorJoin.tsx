@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, type FormEvent } from 'react';
+import { useState, type CSSProperties, type FormEvent } from 'react';
 import { estate } from '@/data/properties';
 import { CONTACT_CHANNELS } from '@/data/site';
 import { submitForm } from '@/lib/submit';
@@ -27,13 +27,25 @@ const QUESTIONS = [
   { q: 'Who can apply?', a: 'Anyone aged 18 or older.' }
 ];
 
+const STEPS = ['About you', 'Experience', 'Message'];
+
 export function RealtorJoin() {
+  const [step, setStep] = useState(0);
+  const last = step === STEPS.length - 1;
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
 
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (status === 'loading') return;
-    const data = new FormData(event.currentTarget);
+    const form = event.currentTarget;
+    // Only the step on screen is checked, so a hidden field never blocks the button silently.
+    const fields = form.querySelectorAll<HTMLInputElement>(`[data-step="${step}"] :is(input, select, textarea)`);
+    if (![...fields].every((el) => el.reportValidity())) return;
+    if (!last) {
+      setStep(step + 1);
+      return;
+    }
+    const data = new FormData(form);
     const field = (name: string) => String(data.get(name) ?? '').trim();
     setStatus('loading');
     try {
@@ -77,11 +89,11 @@ export function RealtorJoin() {
         </ul>
       </section>
 
-      <section>
+      <section className="rj-process">
         <h2>From application to first client</h2>
         <ol className="rj-path">
-          {PATH.map((item) => (
-            <li key={item.title}>
+          {PATH.map((item, i) => (
+            <li key={item.title} style={{ '--i': i } as CSSProperties}>
               <h3>{item.title}</h3>
               <p>{item.body}</p>
             </li>
@@ -105,28 +117,46 @@ export function RealtorJoin() {
             <p>Thank you. We will contact you using the details you gave.</p>
           </div>
         ) : (
-          <form className="rj-form" onSubmit={onSubmit}>
+          <form className="rj-form" onSubmit={onSubmit} noValidate>
             <h2>Your application</h2>
-            <label>Full name<input name="name" autoComplete="name" required /></label>
-            <label>Phone<input name="phone" type="tel" autoComplete="tel" required /></label>
-            <label>Email<input name="email" type="email" autoComplete="email" required /></label>
-            <label>City<input name="city" autoComplete="address-level2" required /></label>
-            <label>
-              Sales experience
-              <select name="experience">
-                <option>None yet</option>
-                <option>Under 2 years</option>
-                <option>2 years or more</option>
-              </select>
-            </label>
-            <label>Anything else (optional)<textarea name="about" rows={3} /></label>
-            <p className="rj-note">
-              We use these details to handle your application. See our <a href="/privacy-policy#privacy-policy">Privacy Policy</a>.
-            </p>
+            <ol className="rj-steps">
+              {STEPS.map((name, i) => (
+                <li key={name} data-done={i <= step || undefined} aria-current={i === step ? 'step' : undefined}>{name}</li>
+              ))}
+            </ol>
+            <div className="rj-step" data-step="0" hidden={step !== 0}>
+              <label>Full name<input name="name" autoComplete="name" required /></label>
+              <label>Phone<input name="phone" type="tel" autoComplete="tel" required /></label>
+              <label>Email<input name="email" type="email" autoComplete="email" required /></label>
+            </div>
+            <div className="rj-step" data-step="1" hidden={step !== 1}>
+              <label>City<input name="city" autoComplete="address-level2" required /></label>
+              <label>
+                Sales experience
+                <select name="experience">
+                  <option>None yet</option>
+                  <option>Under 2 years</option>
+                  <option>2 years or more</option>
+                </select>
+              </label>
+            </div>
+            <div className="rj-step" data-step="2" hidden={step !== 2}>
+              <label>Anything else (optional)<textarea name="about" rows={4} /></label>
+              <p className="rj-note">
+                We use these details to handle your application. See our <a href="/privacy-policy#privacy-policy">Privacy Policy</a>.
+              </p>
+            </div>
             {status === 'error' ? (
               <p className="rj-note" role="alert">Your application did not send. Try again, or email {CONTACT_CHANNELS.email}.</p>
             ) : null}
-            <button type="submit" disabled={status === 'loading'}>{status === 'loading' ? 'Sending...' : 'Send application'}</button>
+            <div className="rj-nav">
+              {step > 0 ? (
+                <button type="button" className="rj-back" onClick={() => setStep(step - 1)}>Back</button>
+              ) : null}
+              <button type="submit" disabled={status === 'loading'}>
+                {!last ? 'Continue' : status === 'loading' ? 'Sending...' : 'Send application'}
+              </button>
+            </div>
           </form>
         )}
       </section>

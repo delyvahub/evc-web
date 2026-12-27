@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react';
 import { CONTACT_CHANNELS } from '@/data/site';
 import '@/styles/legal.css';
 
@@ -18,12 +19,14 @@ export function PrivacyPolicy() {
     <div className="legal legal-policy" id="privacy-policy">
       <article>
         <h2 className="legal-policy-title">Privacy Policy</h2>
-        {SECTIONS.map((section) => (
-          <section key={section.title}>
+        <div className="legal-stack">
+        {SECTIONS.map((section, i) => (
+          <section key={section.title} style={{ '--i': Math.min(i, 4) } as CSSProperties}>
             <h2>{section.title}</h2>
             <p>{section.body}</p>
           </section>
         ))}
+        </div>
       </article>
     </div>
   );

@@ -30,3 +30,20 @@ html[data-theme="dark"] .legal { --l-ink: #f3ede1; --l-soft: #b9c0d0; --l-panel:
 }
 .legal.legal-policy { padding-top: 0; }
 .legal article h2.legal-policy-title { margin-bottom: 32px; font-size: clamp(30px, 4vw, 44px); }
+.legal .legal-anchor { display: block; height: 0; scroll-margin-top: 110px; }
+.legal article { background: none; padding: 0; }
+.legal section, .legal-contact { background: var(--l-panel); border: 1px solid var(--l-line); border-radius: 24px; padding: 32px; }
+.legal section + section, .legal .legal-anchor + section { margin-top: 24px; }
+.legal-policy article { display: grid; grid-template-columns: 240px minmax(0, 1fr); column-gap: 64px; }
+.legal-stack { grid-column: 2; grid-row: 1; }
+.legal article h2.legal-policy-title { grid-column: 1; grid-row: 1; align-self: start; position: sticky; top: 130px; margin: 0; font-size: 32px; }
+@media (min-height: 640px) {
+  .legal section { position: sticky; top: calc(110px + var(--i) * 12px); box-shadow: 0 -10px 30px rgba(7, 10, 22, 0.14); }
+}
+@media (max-width: 860px) {
+  .legal article { padding: 0; }
+  .legal section, .legal-contact { padding: 24px 20px; }
+  .legal-policy article { display: block; }
+  .legal article h2.legal-policy-title { position: static; margin-bottom: 20px; }
+  .legal section { top: calc(92px + var(--i) * 10px); }
+}

@@ -6,7 +6,7 @@
 #main :is(input:not([type="radio"]):not([type="submit"]), textarea, select), #main .evc-3F3Ys, html[data-theme="dark"] #main .desk :is(input, textarea) { border-radius: var(--r-field) !important; }
 #main .evc-3F3Ys { min-height: 52px !important; }
 
-#main :is(.desk h1, .desk h2, .blog-hero h1, .desk-channel-value, .legal h1, .legal h2) { font-family: var(--font-head) !important; font-weight: 800 !important; }
+#main :is(.desk h1, .desk h2, .blog-hero h1, .desk-channel-value, .legal h1, .legal h2, .rj h1, .rj h2) { font-family: var(--font-head) !important; font-weight: 800 !important; }
 #main .desk { width: min(100% - 40px, 1120px); }
 #main .desk h1 { font-size: clamp(48px, 7vw, 88px); }
 #main .desk h2 { font-size: clamp(28px, 3vw, 36px); }

@@ -1,6 +1,7 @@
 import { EnterOnLoad } from '@/components/motion/EnterOnLoad';
 import { PageShell } from '@/components/site/PageShell';
 import { LegalTerms } from '@/components/site/LegalTerms';
+import { PrivacyPolicy } from '@/components/site/PrivacyPolicy';
 import { SiteFooter } from '@/components/site/SiteFooter';
 import { SiteNav } from '@/components/site/SiteNav';
 import { pageMetadata } from '@/lib/metadata';
@@ -48,6 +49,7 @@ export default function PrivacyPolicyPage() {
       </div>
       <div className="evc-rbgjhe-container hidden-10xv86z hidden-1p9e3wr hidden-1919alp" />
       <LegalTerms />
+      <PrivacyPolicy />
       <GetTheLatestGist2 />
       <div className="ssr-variant hidden-1gevu6f hidden-1919alp">
         <div className="evc-1jwmr4d-container">

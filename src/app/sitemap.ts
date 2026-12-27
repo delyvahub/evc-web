@@ -14,7 +14,8 @@ const STATIC_ROUTES = [
   '/contact',
   '/evc-blog',
   '/exchange',
-  '/privacy-policy'
+  '/privacy-policy',
+  '/become-a-realtor'
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

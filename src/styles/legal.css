@@ -28,3 +28,5 @@ html[data-theme="dark"] .legal { --l-ink: #f3ede1; --l-soft: #b9c0d0; --l-panel:
   .legal-toc a { padding: 10px 14px; border: 1px solid var(--l-line); border-radius: 40px; }
   .legal article { padding: 28px 20px; }
 }
+.legal.legal-policy { padding-top: 0; }
+.legal article h2.legal-policy-title { margin-bottom: 32px; font-size: clamp(30px, 4vw, 44px); }

@@ -49,3 +49,11 @@ html[data-theme="dark"] #main img[src*="2oqMeB0pv6HtJVCpaOtX0ZdWq0"] { filter: b
 
 /* The sticky header sits above page content (some sections use z-index 1 too). */
 #main div:has(> .site-nav) { z-index: 5 !important; }
+
+/* Phones: the header is fixed over the page, so written pages start below it. */
+@media (max-width: 809.98px) {
+  html .ed-hero, html .ed-article-head, html .estate, html .legal, html .rj, html .desk { padding-top: 112px; }
+}
+
+/* The black back arrow on project pages turns light on dark. */
+html[data-theme="dark"] #main img[alt="Black Arrow Icon"] { filter: invert(1) !important; }

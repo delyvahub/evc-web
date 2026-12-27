@@ -8,7 +8,7 @@ const recent = new Map<string, number[]>();
 function tooMany(ip: string) {
   const now = Date.now();
   const times = (recent.get(ip) ?? []).filter((t) => now - t < 60 * 60 * 1000);
-  if (times.length >= 5) return true;
+  if (times.length >= 3) return true;
   recent.set(ip, [...times, now]);
   return false;
 }

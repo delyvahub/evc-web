@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { NestedLink } from '@/components/site/NestedLink';
 import { SiteLink } from '@/components/site/SiteLink';
@@ -17,18 +18,18 @@ export function AProjectThatAimsPhone() {
             <div className="evc-2vqt3s">
               <div className="evc-1u5vs7 t-231" data-evc-component-type="RichTextContainer">
                 <h5 className="evc-text t-56">
-                  Eden Crest
+                  {estate('eden-crest').name}
                 </h5>
               </div>
             </div>
             <div className="evc-kzj94d t-57" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-58">
-                A project that aims to re-awaken the heritage and excellence that Ikorodu is known for.
+                {estate('eden-crest').cardSummary}
               </p>
             </div>
             <div className="evc-1dlp91k t-59" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-60">
-                Off Agbowa Ikosi, Ikorodu.
+                {estate('eden-crest').location}.
               </p>
             </div>
           </div>
@@ -43,7 +44,7 @@ export function AProjectThatAimsPhone() {
                 </div>
                 <div className="evc-1mtm7dv t-61" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-54">
-                    {"Available in Acres & Square Meters"}
+                    {estate('eden-crest').cardHighlights[1]!}
                   </p>
                 </div>
               </div>
@@ -73,7 +74,7 @@ export function AProjectThatAimsPhone() {
                 </div>
                 <div className="evc-1mtm7dv t-61" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-54">
-                    Perimeter Fencing
+                    {estate('eden-crest').features[5]!}
                   </p>
                 </div>
               </div>

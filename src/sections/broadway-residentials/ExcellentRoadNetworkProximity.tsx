@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 export function ExcellentRoadNetworkProximity() {
   return (
     <div className="evc-1pdund3">
@@ -21,22 +22,22 @@ export function ExcellentRoadNetworkProximity() {
         <div className="ssr-variant hidden-auq9s0">
           <div className="evc-1tod0d7" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-131">
-              {"• Excellent Road Network"}
+              {`• ${estate('broadway-residentials').features[0]!}`}
               <br className="evc-text" />
-              {"• Proximity to the Expressway"}
+              {`• ${estate('broadway-residentials').features[1]!}`}
               <br className="evc-text" />
-              {"• Solar Powered EState Energy"}
+              {`• ${estate('broadway-residentials').features[2]!}`}
             </p>
             <p className="evc-text t-131">
-              {"• Gate House"}
+              {`• ${estate('broadway-residentials').features[3]!}`}
               <br className="evc-text" />
-              {"• 24-Hour Security"}
+              {`• ${estate('broadway-residentials').features[4]!}`}
               <br className="evc-text" />
-              {"• Perimeter Fencing"}
+              {`• ${estate('broadway-residentials').features[5]!}`}
               <br className="evc-text" />
-              {"• Central Estate Borehole"}
+              {`• ${estate('broadway-residentials').features[6]!}`}
               <br className="evc-text" />
-              {"• Efficient Drainage System"}
+              {`• ${estate('broadway-residentials').features[7]!}`}
             </p>
           </div>
         </div>
@@ -44,48 +45,48 @@ export function ExcellentRoadNetworkProximity() {
           <div className="evc-1tod0d7" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-132">
               <span className="evc-text t-210">
-                • Excellent Road Network
+                • {estate('broadway-residentials').features[0]!}
               </span>
               <span className="evc-text t-210">
                 <br className="evc-text" />
               </span>
               <span className="evc-text t-210">
-                • Proximity to the Expressway
+                • {estate('broadway-residentials').features[1]!}
               </span>
               <span className="evc-text t-210">
                 <br className="evc-text" />
               </span>
               <span className="evc-text t-210">
-                • Solar Powered EState Energy
+                • {estate('broadway-residentials').features[2]!}
               </span>
             </p>
             <p className="evc-text t-132">
               <span className="evc-text t-210">
-                • Gate House
+                • {estate('broadway-residentials').features[3]!}
               </span>
               <span className="evc-text t-210">
                 <br className="evc-text" />
               </span>
               <span className="evc-text t-210">
-                • 24-Hour Security
+                • {estate('broadway-residentials').features[4]!}
               </span>
               <span className="evc-text t-210">
                 <br className="evc-text" />
               </span>
               <span className="evc-text t-210">
-                • Perimeter Fencing
+                • {estate('broadway-residentials').features[5]!}
               </span>
               <span className="evc-text t-210">
                 <br className="evc-text" />
               </span>
               <span className="evc-text t-210">
-                • Central Estate Borehole
+                • {estate('broadway-residentials').features[6]!}
               </span>
               <span className="evc-text t-210">
                 <br className="evc-text" />
               </span>
               <span className="evc-text t-210">
-                • Efficient Drainage System
+                • {estate('broadway-residentials').features[7]!}
               </span>
             </p>
           </div>

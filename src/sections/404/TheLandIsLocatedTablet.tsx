@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 import { NestedLink } from '@/components/site/NestedLink';
 import { SiteLink } from '@/components/site/SiteLink';
 
@@ -13,7 +14,7 @@ export function TheLandIsLocatedTablet() {
             <div className="evc-h6wxcb">
               <div className="evc-1ag0tyw t-64" data-evc-component-type="RichTextContainer">
                 <h5 className="evc-text t-65">
-                  Riyadh Golf City
+                  {estate('riyadh-golf-city').name}
                 </h5>
               </div>
             </div>
@@ -24,7 +25,7 @@ export function TheLandIsLocatedTablet() {
             </div>
             <div className="evc-nmk3sj t-48" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-49">
-                Asa Dam, Ilorin, Kwara State.
+                {estate('riyadh-golf-city').location}
               </p>
             </div>
           </div>
@@ -69,7 +70,7 @@ export function TheLandIsLocatedTablet() {
                 </div>
                 <div className="evc-1mtm7dv t-61" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-51">
-                    Mini Golf Course
+                    {estate('riyadh-golf-city').cardHighlights[2]!}
                   </p>
                 </div>
               </div>

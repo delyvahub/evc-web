@@ -1,3 +1,4 @@
+import { MARKETPLACE_URL, officeAddress, OFFICES, CONTACT_CHANNELS } from '@/data/site';
 import { NewsletterForm } from './NewsletterForm';
 import { SiteLink } from './SiteLink';
 
@@ -45,7 +46,7 @@ export function SiteFooter(_props: { layout: 'desktop' | 'tablet' | 'phone' }) {
           <h4>EVC</h4>
           <ul>
             <li><SiteLink href="/why-us">Why EVC</SiteLink></li>
-            <li><SiteLink href="https://marketplace.evcng.com/shop">Marketplace</SiteLink></li>
+            <li><SiteLink href={MARKETPLACE_URL}>Marketplace</SiteLink></li>
             <li><SiteLink href="/evc-blog">Blog</SiteLink></li>
             <li><SiteLink href="/book-inspection">Book Inspection</SiteLink></li>
           </ul>
@@ -55,7 +56,7 @@ export function SiteFooter(_props: { layout: 'desktop' | 'tablet' | 'phone' }) {
             <div className="ft-offices">
               <div>
                 <strong>Ilorin office</strong>
-                <p>Plot 7A, Adelodun Road, Bodunde Street Flower Garden G.R.A, Ilorin.</p>
+                <p>{officeAddress(OFFICES.ilorin)}</p>
               </div>
               <div>
                 <strong>Ibadan office</strong>
@@ -63,8 +64,8 @@ export function SiteFooter(_props: { layout: 'desktop' | 'tablet' | 'phone' }) {
               </div>
             </div>
             <div className="ft-contact">
-              <a href="tel:+2347082938870">+234 708 293 8870</a>
-              <a href="mailto:contact@evcng.com">contact@evcng.com</a>
+              <a href={CONTACT_CHANNELS.phoneHref}>+234 708 293 8870</a>
+              <a href={CONTACT_CHANNELS.emailHref}>{CONTACT_CHANNELS.email}</a>
             </div>
           </div>
         </div>

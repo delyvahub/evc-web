@@ -1,3 +1,5 @@
+import { MARKETPLACE_URL } from '@/data/site';
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 import { COfOIn } from './COfOIn';
@@ -35,7 +37,7 @@ export function COfOIn2() {
               </div>
             </div>
           </SiteLink>
-          <SiteLink className="evc-1ksac3 evc-migpxw" href="https://marketplace.evcng.com/shop" target="_blank">
+          <SiteLink className="evc-1ksac3 evc-migpxw" href={MARKETPLACE_URL} target="_blank">
             <div className="evc-kh6v6t" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-301">
                 Purchase
@@ -65,7 +67,7 @@ export function COfOIn2() {
         <div className="evc-pntodu">
           <div className="evc-1m7jifo" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-191">
-              Tucked Between Nature and Promise
+              {estate('idera-farm-city').tagline}
             </p>
           </div>
         </div>
@@ -73,38 +75,38 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-lv3crn">
             <div className="evc-1uu7dbl" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-263">
-                {"“Idera, ” meaning Ease, Peace & Relief, reflects our commitment to building agricultural communities that offer ease of entry, peace of mind, and long term financial relief through land appreciation and optional agricultural earnings."}
+                {estate('idera-farm-city').descriptionParagraphs[0]!}
               </p>
               <p className="evc-text t-263">
                 <br className="evc-text trailing-break" />
               </p>
               <p className="evc-text t-263">
-                {"IDERA FARMS is more than farmland—it's a doorway into long term wealth, food security relevance, and inter-generational prosperity. With rising demand for agricultural land and ongoing infrastructural expansion, investors are positioned for strong appreciation and optional agricultural earnings."}
+                {estate('idera-farm-city').descriptionParagraphs[1]!}
               </p>
               <p className="evc-text t-263">
                 <br className="evc-text trailing-break" />
               </p>
               <p className="evc-text t-263">
-                EVCNG continues to lead Nigerians into profitable and sustainable agriculture—truly reflecting the meaning of IDERA: Ease. Peace. Relief.
+                {estate('idera-farm-city').descriptionParagraphs[2]!}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-1ldo03v hidden-h0olpm hidden-q5w1n">
             <div className="evc-1uu7dbl" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-264">
-                {"“Idera, ” meaning Ease, Peace & Relief, reflects our commitment to building agricultural communities that offer ease of entry, peace of mind, and long term financial relief through land appreciation and optional agricultural earnings."}
+                {estate('idera-farm-city').descriptionParagraphs[0]!}
               </p>
               <p className="evc-text t-265">
                 <br className="evc-text trailing-break" />
               </p>
               <p className="evc-text t-264">
-                {"IDERA FARMS is more than farmland—it's a doorway into long term wealth, food security relevance, and inter-generational prosperity. With rising demand for agricultural land and ongoing infrastructural expansion, investors are positioned for strong appreciation and optional agricultural earnings."}
+                {estate('idera-farm-city').descriptionParagraphs[1]!}
               </p>
               <p className="evc-text t-265">
                 <br className="evc-text trailing-break" />
               </p>
               <p className="evc-text t-264">
-                EVCNG continues to lead Nigerians into profitable and sustainable agriculture—truly reflecting the meaning of IDERA: Ease. Peace. Relief.
+                {estate('idera-farm-city').descriptionParagraphs[2]!}
               </p>
             </div>
           </div>
@@ -154,26 +156,26 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-lv3crn">
             <div className="evc-q3ahm4" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-129">
-                {"IDERA FARMS is a pioneering Agro-Realty Development designed to empower investors with secure, high value agricultural land ownership in Ado Awaye, Iseyin, Oyo State. "}
+                {estate('idera-farm-city').locationDescription[0]!}
               </p>
               <p className="evc-text t-129">
                 <br className="evc-text trailing-break" />
               </p>
               <p className="evc-text t-129">
-                It can bring potential economic benefits and growth opportunities to the city, making it an attractive location for investors. It is a potentially good choice for Farm land investment.
+                {estate('idera-farm-city').locationDescription[1]!}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-1ldo03v hidden-h0olpm hidden-q5w1n">
             <div className="evc-q3ahm4" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-307">
-                {"IDERA FARMS is a pioneering Agro-Realty Development designed to empower investors with secure, high value agricultural land ownership in Ado Awaye, Iseyin, Oyo State. "}
+                {estate('idera-farm-city').locationDescription[0]!}
               </p>
               <p className="evc-text t-148">
                 <br className="evc-text trailing-break" />
               </p>
               <p className="evc-text t-307">
-                It can bring potential economic benefits and growth opportunities to the city, making it an attractive location for investors. It is a potentially good choice for Farm land investment.
+                {estate('idera-farm-city').locationDescription[1]!}
               </p>
             </div>
           </div>
@@ -201,28 +203,28 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-lv3crn">
             <div className="evc-numvn6" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-131">
-                {"• Surveyed farmland parcels "}
+                {`• ${estate('idera-farm-city').features[0]!}`}
               </p>
               <p className="evc-text t-131">
-                {"• Pegged and mapped plots "}
+                {`• ${estate('idera-farm-city').features[1]!}`}
               </p>
               <p className="evc-text t-131">
-                {"• Access road layout "}
+                {`• ${estate('idera-farm-city').features[2]!}`}
               </p>
               <p className="evc-text t-131">
-                {"• Farm management services "}
+                {`• ${estate('idera-farm-city').features[3]!}`}
               </p>
               <p className="evc-text t-131">
-                {"• Crop cultivation packages (optional) "}
+                {`• ${estate('idera-farm-city').features[4]!}`}
               </p>
               <p className="evc-text t-131">
-                {"• Livestock packages (optional) "}
+                {`• ${estate('idera-farm-city').features[5]!}`}
               </p>
               <p className="evc-text t-131">
-                {"• Water access plan "}
+                {`• ${estate('idera-farm-city').features[6]!}`}
               </p>
               <p className="evc-text t-131">
-                {"• Security and controlled farm access "}
+                {`• ${estate('idera-farm-city').features[7]!}`}
               </p>
               <p className="evc-text t-131">
                 • Professional agr
@@ -232,28 +234,28 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-1ldo03v hidden-h0olpm hidden-q5w1n">
             <div className="evc-numvn6" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-308">
-                {"• Surveyed farmland parcels "}
+                {`• ${estate('idera-farm-city').features[0]!}`}
               </p>
               <p className="evc-text t-308">
-                {"• Pegged and mapped plots "}
+                {`• ${estate('idera-farm-city').features[1]!}`}
               </p>
               <p className="evc-text t-308">
-                {"• Access road layout "}
+                {`• ${estate('idera-farm-city').features[2]!}`}
               </p>
               <p className="evc-text t-308">
-                {"• Farm management services "}
+                {`• ${estate('idera-farm-city').features[3]!}`}
               </p>
               <p className="evc-text t-308">
-                {"• Crop cultivation packages (optional) "}
+                {`• ${estate('idera-farm-city').features[4]!}`}
               </p>
               <p className="evc-text t-308">
-                {"• Livestock packages (optional) "}
+                {`• ${estate('idera-farm-city').features[5]!}`}
               </p>
               <p className="evc-text t-308">
-                {"• Water access plan "}
+                {`• ${estate('idera-farm-city').features[6]!}`}
               </p>
               <p className="evc-text t-308">
-                {"• Security and controlled farm access "}
+                {`• ${estate('idera-farm-city').features[7]!}`}
               </p>
               <p className="evc-text t-308">
                 • Professional agr
@@ -284,17 +286,17 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-lv3crn">
             <div className="evc-aaw7cs" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-131">
-                {"• Free Provisional Survey (in client’s name)"}
+                {`• ${estate('idera-farm-city').documents![0]!}`}
                 <br className="evc-text" />
-                {"• Deed of Assignment"}
+                {`• ${estate('idera-farm-city').documents![1]!}`}
                 <br className="evc-text" />
-                {"• Contract of Sale of Land"}
+                {`• ${estate('idera-farm-city').documents![2]!}`}
                 <br className="evc-text" />
-                {"• Allocation Letter"}
+                {`• ${estate('idera-farm-city').documents![3]!}`}
                 <br className="evc-text" />
-                {"• Acknowledgment Letter"}
+                {`• ${estate('idera-farm-city').documents![4]!}`}
                 <br className="evc-text" />
-                {"• Payment Receipt"}
+                {`• ${estate('idera-farm-city').documents![5]!}`}
               </p>
             </div>
           </div>
@@ -302,37 +304,37 @@ export function COfOIn2() {
             <div className="evc-aaw7cs" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-149">
                 <span className="evc-text t-210">
-                  • Free Provisional Survey (in client’s name)
+                  • {estate('idera-farm-city').documents![0]!}
                 </span>
                 <span className="evc-text t-210">
                   <br className="evc-text" />
                 </span>
                 <span className="evc-text t-210">
-                  • Deed of Assignment
+                  • {estate('idera-farm-city').documents![1]!}
                 </span>
                 <span className="evc-text t-210">
                   <br className="evc-text" />
                 </span>
                 <span className="evc-text t-210">
-                  • Contract of Sale of Land
+                  • {estate('idera-farm-city').documents![2]!}
                 </span>
                 <span className="evc-text t-210">
                   <br className="evc-text" />
                 </span>
                 <span className="evc-text t-210">
-                  • Allocation Letter
+                  • {estate('idera-farm-city').documents![3]!}
                 </span>
                 <span className="evc-text t-210">
                   <br className="evc-text" />
                 </span>
                 <span className="evc-text t-210">
-                  • Acknowledgment Letter
+                  • {estate('idera-farm-city').documents![4]!}
                 </span>
                 <span className="evc-text t-210">
                   <br className="evc-text" />
                 </span>
                 <span className="evc-text t-210">
-                  • Payment Receipt
+                  • {estate('idera-farm-city').documents![5]!}
                 </span>
               </p>
             </div>
@@ -378,7 +380,7 @@ export function COfOIn2() {
               </div>
             </div>
           </SiteLink>
-          <SiteLink className="evc-1idq983 evc-migpxw" href="https://marketplace.evcng.com/shop" target="_blank">
+          <SiteLink className="evc-1idq983 evc-migpxw" href={MARKETPLACE_URL} target="_blank">
             <div className="evc-dve1o9" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-301">
                 Purchase

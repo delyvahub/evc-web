@@ -1,3 +1,5 @@
+import { MARKETPLACE_URL } from '@/data/site';
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 import { COfOIn } from './COfOIn';
@@ -42,7 +44,7 @@ export function COfOIn2() {
               </div>
             </div>
           </SiteLink>
-          <SiteLink className="evc-1t9f5l5 evc-1gbd4j9" href="https://marketplace.evcng.com/shop" target="_blank">
+          <SiteLink className="evc-1t9f5l5 evc-1gbd4j9" href={MARKETPLACE_URL} target="_blank">
             <div className="evc-bj3ygp" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-116">
                 Purchase
@@ -72,7 +74,7 @@ export function COfOIn2() {
         <div className="evc-1jp2jc3">
           <div className="evc-ie7tce" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-119">
-              Tucked Between Nature and Promise
+              {estate('alabata').tagline}
             </p>
           </div>
         </div>
@@ -80,26 +82,26 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-k8mgvt">
             <div className="evc-1yy5cdj" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-121">
-                The future belongs to those with vision and foresight. This project seeks to create an estate in line with SDG goals 7 and 11. Imagine an estate, serene yet secure where you don’t have to deal with the daily combustion, the peace it brings. You and your family do not bother about any form of pollution whether noise, water or air pollution. We bring to you peace of mind and comfort.
+                {estate('alabata').descriptionParagraphs[0]!}
               </p>
               <p className="evc-text t-121">
                 <br className="evc-text trailing-break" />
               </p>
               <p className="evc-text t-121">
-                The providence is here to make that your envisioned future a reality. Welcome to comfort, welcome to THE PROVIDENCE
+                {estate('alabata').cardSummary}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-ni5x61 hidden-28hnnd hidden-1ki8ahe">
             <div className="evc-1yy5cdj" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-122">
-                The future belongs to those with vision and foresight. This project seeks to create an estate in line with SDG goals 7 and 11. Imagine an estate, serene yet secure where you don’t have to deal with the daily combustion, the peace it brings. You and your family do not bother about any form of pollution whether noise, water or air pollution. We bring to you peace of mind and comfort.
+                {estate('alabata').descriptionParagraphs[0]!}
               </p>
               <p className="evc-text t-145">
                 <br className="evc-text trailing-break" />
               </p>
               <p className="evc-text t-122">
-                The providence is here to make that your envisioned future a reality. Welcome to comfort, welcome to THE PROVIDENCE
+                {estate('alabata').cardSummary}
               </p>
             </div>
           </div>
@@ -149,14 +151,14 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-k8mgvt">
             <div className="evc-11btjbe" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-129">
-                {"Abeokuta is a city located in southwestern Nigeria and the capital of Ogun State. Abeokuta's location is strategic, as it is situated close to Lagos, one of Nigeria's major economic hubs. Being in proximity to Lagos can bring potential economic benefits and growth opportunities to the city, making it an attractive location for investors. It is a potentially good choice for land investment."}
+                {estate('alabata').locationDescription[0]!}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-ni5x61 hidden-28hnnd hidden-1ki8ahe">
             <div className="evc-11btjbe" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-148">
-                {"Abeokuta is a city located in southwestern Nigeria and the capital of Ogun State. Abeokuta's location is strategic, as it is situated close to Lagos, one of Nigeria's major economic hubs. Being in proximity to Lagos can bring potential economic benefits and growth opportunities to the city, making it an attractive location for investors. It is a potentially good choice for land investment."}
+                {estate('alabata').locationDescription[0]!}
               </p>
             </div>
           </div>
@@ -184,42 +186,42 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-k8mgvt">
             <div className="evc-57g9fr" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-131">
-                {"• Excellent Road Network"}
+                {`• ${estate('alabata').features[0]!}`}
                 <br className="evc-text" />
-                {"• Proximity to the Expressway"}
+                {`• ${estate('alabata').features[1]!}`}
                 <br className="evc-text" />
-                {"• Green Space (Gardens)"}
+                {`• ${estate('alabata').features[2]!}`}
                 <br className="evc-text" />
-                {"• Gate House"}
+                {`• ${estate('alabata').features[3]!}`}
                 <br className="evc-text" />
-                {"• 24-Hour Security"}
+                {`• ${estate('alabata').features[4]!}`}
                 <br className="evc-text" />
-                {"• Perimeter Fencing"}
+                {`• ${estate('alabata').features[5]!}`}
                 <br className="evc-text" />
-                {"• Power – Street Lights"}
+                {`• ${estate('alabata').features[6]!}`}
                 <br className="evc-text" />
-                {"• Efficient Drainage System"}
+                {`• ${estate('alabata').features[7]!}`}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-ni5x61 hidden-28hnnd hidden-1ki8ahe">
             <div className="evc-57g9fr" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-149">
-                {"• Excellent Road Network"}
+                {`• ${estate('alabata').features[0]!}`}
                 <br className="evc-text" />
-                {"• Proximity to the Expressway"}
+                {`• ${estate('alabata').features[1]!}`}
                 <br className="evc-text" />
-                {"• Green Space (Gardens)"}
+                {`• ${estate('alabata').features[2]!}`}
                 <br className="evc-text" />
-                {"• Gate House"}
+                {`• ${estate('alabata').features[3]!}`}
                 <br className="evc-text" />
-                {"• 24-Hour Security"}
+                {`• ${estate('alabata').features[4]!}`}
                 <br className="evc-text" />
-                {"• Perimeter Fencing"}
+                {`• ${estate('alabata').features[5]!}`}
                 <br className="evc-text" />
-                {"• Power – Street Lights"}
+                {`• ${estate('alabata').features[6]!}`}
                 <br className="evc-text" />
-                {"• Efficient Drainage System"}
+                {`• ${estate('alabata').features[7]!}`}
               </p>
             </div>
           </div>
@@ -247,34 +249,34 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-k8mgvt">
             <div className="evc-1ncq5bv" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-131">
-                {"• Free Provisional Survey (in client’s name)"}
+                {`• ${estate('alabata').documents![0]!}`}
                 <br className="evc-text" />
-                {"• Deed of Assignment"}
+                {`• ${estate('alabata').documents![1]!}`}
                 <br className="evc-text" />
-                {"• Contract of Sale of Land"}
+                {`• ${estate('alabata').documents![2]!}`}
                 <br className="evc-text" />
-                {"• Allocation Letter"}
+                {`• ${estate('alabata').documents![3]!}`}
                 <br className="evc-text" />
-                {"• Acknowledgment Letter"}
+                {`• ${estate('alabata').documents![4]!}`}
                 <br className="evc-text" />
-                {"• Payment Receipt"}
+                {`• ${estate('alabata').documents![5]!}`}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-ni5x61 hidden-28hnnd hidden-1ki8ahe">
             <div className="evc-1ncq5bv" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-149">
-                {"• Free Provisional Survey (in client’s name)"}
+                {`• ${estate('alabata').documents![0]!}`}
                 <br className="evc-text" />
-                {"• Deed of Assignment"}
+                {`• ${estate('alabata').documents![1]!}`}
                 <br className="evc-text" />
-                {"• Contract of Sale of Land"}
+                {`• ${estate('alabata').documents![2]!}`}
                 <br className="evc-text" />
-                {"• Allocation Letter"}
+                {`• ${estate('alabata').documents![3]!}`}
                 <br className="evc-text" />
-                {"• Acknowledgment Letter"}
+                {`• ${estate('alabata').documents![4]!}`}
                 <br className="evc-text" />
-                {"• Payment Receipt"}
+                {`• ${estate('alabata').documents![5]!}`}
               </p>
             </div>
           </div>
@@ -319,7 +321,7 @@ export function COfOIn2() {
               </div>
             </div>
           </SiteLink>
-          <SiteLink className="evc-cviile evc-1gbd4j9" href="https://marketplace.evcng.com/shop" target="_blank">
+          <SiteLink className="evc-cviile evc-1gbd4j9" href={MARKETPLACE_URL} target="_blank">
             <div className="evc-1umueog" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-116">
                 Purchase

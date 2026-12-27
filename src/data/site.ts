@@ -5,6 +5,8 @@ export interface NavLinkItem {
   accent?: boolean;
 }
 
+export const MARKETPLACE_URL = 'https://marketplace.evcng.com/shop';
+
 export const SITE_META = {
   name: 'Experience Vision Creations',
   shortName: 'EVC',
@@ -27,10 +29,10 @@ export const PORTFOLIO_DROPDOWN_ITEMS: NavLinkItem[] = [
 
 export const MAIN_NAV_LINKS: NavLinkItem[] = [
   { label: 'Why Us', href: '/why-us' },
-  { label: 'Marketplace', href: 'https://marketplace.evcng.com/shop', external: true },
+  { label: 'Marketplace', href: MARKETPLACE_URL, external: true },
   { label: 'Blog', href: '/evc-blog' },
   { label: 'Book Inspection', href: '/book-inspection' },
-  { label: 'Become a Realtor', href: 'https://marketplace.evcng.com/shop', external: true, accent: true }
+  { label: 'Become a Realtor', href: MARKETPLACE_URL, external: true, accent: true }
 ];
 
 export const FOOTER_BRAND_SUMMARY =
@@ -45,21 +47,25 @@ export const FOOTER_PORTFOLIO_LINKS: NavLinkItem[] = [
 
 export const FOOTER_EVC_LINKS: NavLinkItem[] = [
   { label: 'Why EVC', href: '/why-us' },
-  { label: 'Marketplace', href: 'https://marketplace.evcng.com/shop', external: true },
+  { label: 'Marketplace', href: MARKETPLACE_URL, external: true },
   { label: 'Blog', href: '/evc-blog' },
   { label: 'Book Inspection', href: '/book-inspection' }
 ];
+
+export const officeAddress = (office: { lines: readonly string[] }) => office.lines.join(' ');
 
 export const OFFICES = {
   ilorin: {
     labelDesktop: 'ILORIN OFFICE',
     labelMobile: 'ILORIN BRANCH',
-    address: 'Plot 7A, Adelodun Road, Bodunde Street Flower Garden G.R.A, Ilorin.'
+    lines: ['Plot 7A, Adelodun Road,', 'Bodunde Street Flower', 'Garden G.R.A, Ilorin.'],
+    map: '8.499050578817483,4.584398437218385'
   },
   ibadan: {
     labelDesktop: 'IBADAN OFFICE',
     labelMobile: 'IBADAN BRANCH',
-    address: 'Plot 11, Oluyoro Avenue, Off Awolowo Rd, Bodija, Ibadan, Oyo State.'
+    lines: ['Plot 11, Oluyoro Avenue,', 'Off Awolowo Rd, Bodija,', 'Ibadan, Oyo State.'],
+    map: undefined
   }
 } as const;
 
@@ -67,6 +73,8 @@ export const CONTACT_CHANNELS = {
   email: 'contact@evcng.com',
   emailHref: 'mailto:contact@evcng.com',
   phoneDisplay: 'Schedule Call',
+  phoneNumber: '+234 708 293 8870',
+  whatsappNumber: '+234 806 492 4874',
   phoneHours: 'Available Mon - Fri',
   phoneHref: 'tel:+2347082938870',
   whatsappHref: 'https://wa.me/2348064924874',

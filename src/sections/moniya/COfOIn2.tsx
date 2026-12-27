@@ -1,3 +1,5 @@
+import { MARKETPLACE_URL } from '@/data/site';
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 import { COfOIn } from './COfOIn';
@@ -42,7 +44,7 @@ export function COfOIn2() {
               </div>
             </div>
           </SiteLink>
-          <SiteLink className="evc-fitl3c evc-13efl9d" href="https://marketplace.evcng.com/shop" target="_blank">
+          <SiteLink className="evc-fitl3c evc-13efl9d" href={MARKETPLACE_URL} target="_blank">
             <div className="evc-dfcbmk" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-116">
                 Purchase
@@ -72,7 +74,7 @@ export function COfOIn2() {
         <div className="evc-1jp9qev">
           <div className="evc-18zjdgs" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-119">
-              Planting Your Dreams on Solid Grounds!
+              {estate('moniya').tagline}
             </p>
           </div>
         </div>
@@ -80,26 +82,26 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-bdd1pn">
             <div className="evc-vtbo10" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-121">
-                The future belongs to those with vision and foresight. This project seeks to create an estate in line with SDG goals 7 and 11. Imagine an estate, serene yet secure where you don’t have to deal with the daily combustion, the peace it brings. You and your family do not bother about any form of pollution whether noise, water or air pollution. We bring to you peace of mind and comfort.
+                {estate('moniya').descriptionParagraphs[0]!}
               </p>
               <p className="evc-text t-121">
                 <br className="evc-text trailing-break" />
               </p>
               <p className="evc-text t-121">
-                The providence is here to make that your envisioned future a reality. Welcome to comfort, welcome to THE PROVIDENCE
+                {estate('moniya').cardSummary}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-azke1s hidden-1df5za8 hidden-1ibz9wx">
             <div className="evc-vtbo10" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-122">
-                The future belongs to those with vision and foresight. This project seeks to create an estate in line with SDG goals 7 and 11. Imagine an estate, serene yet secure where you don’t have to deal with the daily combustion, the peace it brings. You and your family do not bother about any form of pollution whether noise, water or air pollution. We bring to you peace of mind and comfort.
+                {estate('moniya').descriptionParagraphs[0]!}
               </p>
               <p className="evc-text t-145">
                 <br className="evc-text trailing-break" />
               </p>
               <p className="evc-text t-122">
-                The providence is here to make that your envisioned future a reality. Welcome to comfort, welcome to THE PROVIDENCE
+                {estate('moniya').cardSummary}
               </p>
             </div>
           </div>
@@ -149,14 +151,14 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-bdd1pn">
             <div className="evc-u6vudm" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-129">
-                Moniya, located on the northern edge of Ibadan, has rapidly become a prime destination for land buyers due to its strategic location and infrastructural growth. As the gateway to cities like Iseyin and Oyo town, it benefits from direct access to major roads and the newly revamped Moniya–Iseyin road, making transportation seamless. The presence of the modern Moniya Railway Station, part of the Lagos–Ibadan rail project, enhances connectivity and makes the area ideal for logistics, commercial, and residential developments. Additionally, the proposed Ibadan Inland Dry Port in Moniya is set to boost economic activity, attracting more businesses and increasing the value of nearby properties.
+                {estate('moniya').locationDescription[0]!}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-azke1s hidden-1df5za8 hidden-1ibz9wx">
             <div className="evc-u6vudm" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-315">
-                Moniya, located on the northern edge of Ibadan, has rapidly become a prime destination for land buyers due to its strategic location and infrastructural growth. As the gateway to cities like Iseyin and Oyo town, it benefits from direct access to major roads and the newly revamped Moniya–Iseyin road, making transportation seamless. The presence of the modern Moniya Railway Station, part of the Lagos–Ibadan rail project, enhances connectivity and makes the area ideal for logistics, commercial, and residential developments. Additionally, the proposed Ibadan Inland Dry Port in Moniya is set to boost economic activity, attracting more businesses and increasing the value of nearby properties.
+                {estate('moniya').locationDescription[0]!}
               </p>
             </div>
           </div>
@@ -184,42 +186,42 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-bdd1pn">
             <div className="evc-14ahgiu" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-131">
-                {"• Excellent Road Network"}
+                {`• ${estate('moniya').features[0]!}`}
                 <br className="evc-text" />
-                {"• Proximity to the Expressway"}
+                {`• ${estate('moniya').features[1]!}`}
                 <br className="evc-text" />
-                {"• Green Space (Gardens)"}
+                {`• ${estate('moniya').features[2]!}`}
                 <br className="evc-text" />
-                {"• Gate House"}
+                {`• ${estate('moniya').features[3]!}`}
                 <br className="evc-text" />
-                {"• 24-Hour Security"}
+                {`• ${estate('moniya').features[4]!}`}
                 <br className="evc-text" />
-                {"• Perimeter Fencing"}
+                {`• ${estate('moniya').features[5]!}`}
                 <br className="evc-text" />
-                {"• Power – Street Lights"}
+                {`• ${estate('moniya').features[6]!}`}
                 <br className="evc-text" />
-                {"• Efficient Drainage System"}
+                {`• ${estate('moniya').features[7]!}`}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-azke1s hidden-1df5za8 hidden-1ibz9wx">
             <div className="evc-14ahgiu" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-149">
-                {"• Excellent Road Network"}
+                {`• ${estate('moniya').features[0]!}`}
                 <br className="evc-text" />
-                {"• Proximity to the Expressway"}
+                {`• ${estate('moniya').features[1]!}`}
                 <br className="evc-text" />
-                {"• Green Space (Gardens)"}
+                {`• ${estate('moniya').features[2]!}`}
                 <br className="evc-text" />
-                {"• Gate House"}
+                {`• ${estate('moniya').features[3]!}`}
                 <br className="evc-text" />
-                {"• 24-Hour Security"}
+                {`• ${estate('moniya').features[4]!}`}
                 <br className="evc-text" />
-                {"• Perimeter Fencing"}
+                {`• ${estate('moniya').features[5]!}`}
                 <br className="evc-text" />
-                {"• Power – Street Lights"}
+                {`• ${estate('moniya').features[6]!}`}
                 <br className="evc-text" />
-                {"• Efficient Drainage System"}
+                {`• ${estate('moniya').features[7]!}`}
               </p>
             </div>
           </div>
@@ -247,34 +249,34 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-bdd1pn">
             <div className="evc-1s7cftb" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-131">
-                {"• Free Provisional Survey (in client’s name)"}
+                {`• ${estate('moniya').documents![0]!}`}
                 <br className="evc-text" />
-                {"• Deed of Assignment"}
+                {`• ${estate('moniya').documents![1]!}`}
                 <br className="evc-text" />
-                {"• Contract of Sale of Land"}
+                {`• ${estate('moniya').documents![2]!}`}
                 <br className="evc-text" />
-                {"• Allocation Letter"}
+                {`• ${estate('moniya').documents![3]!}`}
                 <br className="evc-text" />
-                {"• Acknowledgment Letter"}
+                {`• ${estate('moniya').documents![4]!}`}
                 <br className="evc-text" />
-                {"• Payment Receipt"}
+                {`• ${estate('moniya').documents![5]!}`}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-azke1s hidden-1df5za8 hidden-1ibz9wx">
             <div className="evc-1s7cftb" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-149">
-                {"• Free Provisional Survey (in client’s name)"}
+                {`• ${estate('moniya').documents![0]!}`}
                 <br className="evc-text" />
-                {"• Deed of Assignment"}
+                {`• ${estate('moniya').documents![1]!}`}
                 <br className="evc-text" />
-                {"• Contract of Sale of Land"}
+                {`• ${estate('moniya').documents![2]!}`}
                 <br className="evc-text" />
-                {"• Allocation Letter"}
+                {`• ${estate('moniya').documents![3]!}`}
                 <br className="evc-text" />
-                {"• Acknowledgment Letter"}
+                {`• ${estate('moniya').documents![4]!}`}
                 <br className="evc-text" />
-                {"• Payment Receipt"}
+                {`• ${estate('moniya').documents![5]!}`}
               </p>
             </div>
           </div>
@@ -319,7 +321,7 @@ export function COfOIn2() {
               </div>
             </div>
           </SiteLink>
-          <SiteLink className="evc-1cmxd58 evc-13efl9d" href="https://marketplace.evcng.com/shop" target="_blank">
+          <SiteLink className="evc-1cmxd58 evc-13efl9d" href={MARKETPLACE_URL} target="_blank">
             <div className="evc-bvlv1h" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-116">
                 Purchase

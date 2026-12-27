@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 
@@ -33,14 +34,14 @@ export function RiyadhGolfCity() {
             data-evc-component-type="RichTextContainer"
           >
             <h3 className="evc-text t-172">
-                    Capital Gardens
+                    {estate('capital-gardens').name}
                   </h3>
           </div>
           <div className="ssr-variant hidden-1ddcrho">
             <SiteLink href="/capital-gardens" className="evc-f8vap2 evc-mnryeq">
               <div className="evc-wbvjey" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-29">
-                        Kuje, Abuja.
+                        {estate('capital-gardens').shortLocation}.
                       </p>
               </div>
             </SiteLink>
@@ -85,14 +86,14 @@ export function RiyadhGolfCity() {
             data-evc-component-type="RichTextContainer"
           >
             <h3 className="evc-text t-172">
-                    Grandville Estate
+                    {estate('grandville').name}
                   </h3>
           </div>
           <div className="ssr-variant hidden-1ddcrho">
             <SiteLink href="/grandville" className="evc-f8vap2 evc-mnryeq">
               <div className="evc-wbvjey" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-29">
-                        Idu, Abuja.
+                        {estate('grandville').shortLocation}.
                       </p>
               </div>
             </SiteLink>
@@ -127,7 +128,7 @@ export function RiyadhGolfCity() {
             </div>
             <div className="evc-142eis" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-27">
-                Asa-Dam, Ilorin.
+                {estate('riyadh-golf-city').shortLocation}
               </p>
             </div>
           </div>
@@ -137,7 +138,7 @@ export function RiyadhGolfCity() {
             data-evc-component-type="RichTextContainer"
           >
             <h3 className="evc-text t-172">
-              Riyadh Golf City
+              {estate('riyadh-golf-city').name}
             </h3>
           </div>
           <div className="ssr-variant hidden-1ddcrho">
@@ -172,7 +173,7 @@ export function RiyadhGolfCity() {
             </div>
             <div className="evc-1hj7tr2" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-27">
-                Ido, Ibadan.
+                {estate('vision-smart-city').location}.
               </p>
             </div>
           </div>
@@ -182,7 +183,7 @@ export function RiyadhGolfCity() {
             data-evc-component-type="RichTextContainer"
           >
             <h3 className="evc-text t-172">
-              Vision Smart City
+              {estate('vision-smart-city').name}
             </h3>
           </div>
           <SiteLink className="evc-1ycdyn6 evc-mnryeq" href="/vision-smart-city">
@@ -206,7 +207,7 @@ export function RiyadhGolfCity() {
             </div>
             <div className="evc-15hh0wo" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-27">
-                Malete, Kwara State.
+                {estate('almond-garden').location}
               </p>
             </div>
           </div>
@@ -216,7 +217,7 @@ export function RiyadhGolfCity() {
             data-evc-component-type="RichTextContainer"
           >
             <h3 className="evc-text t-172">
-              Almond Garden
+              {estate('almond-garden').name}
             </h3>
           </div>
           <SiteLink className="evc-1wa4e02 evc-mnryeq" href="/almond-garden">

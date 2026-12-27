@@ -1,3 +1,4 @@
+import { MARKETPLACE_URL } from '@/data/site';
 import { Reveal } from '@/components/motion/Reveal';
 import { GlowButton } from '@/components/site/GlowButton';
 import { CoverImage } from '@/components/site/Img';
@@ -35,7 +36,7 @@ export function Block1stSmartCityIn() {
                 </p>
               </div>
             </SiteLink>
-            <SiteLink className="evc-zrf8us evc-v7qbui" href="https://marketplace.evcng.com/shop">
+            <SiteLink className="evc-zrf8us evc-v7qbui" href={MARKETPLACE_URL}>
               <div className="evc-1rhtbgz" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-151">
                   Purchase
@@ -79,7 +80,7 @@ export function Block1stSmartCityIn() {
                 </p>
               </div>
             </SiteLink>
-            <SiteLink className="evc-oc3npo evc-v7qbui" href="https://marketplace.evcng.com/shop">
+            <SiteLink className="evc-oc3npo evc-v7qbui" href={MARKETPLACE_URL}>
               <div className="evc-1mf77qv" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-151">
                   Purchase
@@ -113,7 +114,7 @@ export function Block1stSmartCityIn() {
                 </p>
               </div>
             </SiteLink>
-            <SiteLink className="evc-me0rk3 evc-v7qbui" href="https://marketplace.evcng.com/shop">
+            <SiteLink className="evc-me0rk3 evc-v7qbui" href={MARKETPLACE_URL}>
               <div className="evc-8lb8ny" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-151">
                   Purchase

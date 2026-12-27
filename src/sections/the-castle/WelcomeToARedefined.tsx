@@ -1,3 +1,5 @@
+import { MARKETPLACE_URL } from '@/data/site';
+import { estate, tierAmount, tierKind } from '@/data/properties';
 import { Reveal } from '@/components/motion/Reveal';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
@@ -33,7 +35,7 @@ export function WelcomeToARedefined() {
               </p>
             </div>
           </SiteLink>
-          <SiteLink className="evc-1vtil13 evc-17h35s7" href="https://marketplace.evcng.com/shop">
+          <SiteLink className="evc-1vtil13 evc-17h35s7" href={MARKETPLACE_URL}>
             <div className="evc-j4kxen" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-151">
                 Purchase
@@ -68,7 +70,7 @@ export function WelcomeToARedefined() {
               </p>
             </div>
           </SiteLink>
-          <SiteLink className="evc-dpn0gs evc-17h35s7" href="https://marketplace.evcng.com/shop">
+          <SiteLink className="evc-dpn0gs evc-17h35s7" href={MARKETPLACE_URL}>
             <div className="evc-1ark6ok" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-151">
                 Purchase
@@ -111,27 +113,27 @@ export function WelcomeToARedefined() {
                   <div className="evc-4sxtrc" data-evc-component-type="RichTextContainer">
                     <h2 className="evc-text t-166">
                       <span className="evc-text t-167">
-                        N800K
+                        {tierAmount('the-castle', 0, 'price')}
                       </span>
                       <br className="evc-text" />
-                      {"Outright Payment"}
+                      {tierKind('the-castle', 0, 'price')}
                     </h2>
                   </div>
                   <div className="evc-di6gz8" data-evc-component-type="RichTextContainer">
                     <h2 className="evc-text t-166">
                       <span className="evc-text t-167">
-                        N200K
+                        {tierAmount('the-castle', 0, 'deposit')}
                       </span>
                       <span className="evc-text t-167">
                         <br className="evc-text" />
                       </span>
-                      {"Initial Deposit"}
+                      {tierKind('the-castle', 0, 'deposit')}
                     </h2>
                   </div>
                   <div className="evc-1j1v001">
                     <div className="evc-k4opm6" data-evc-component-type="RichTextContainer">
                       <h5 className="evc-text t-153">
-                        450SQM
+                        {estate('the-castle').pricingTiers![0]!.size}
                       </h5>
                     </div>
                   </div>

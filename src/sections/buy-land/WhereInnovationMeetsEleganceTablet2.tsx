@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 import { NestedLink } from '@/components/site/NestedLink';
 import { SiteLink } from '@/components/site/SiteLink';
 
@@ -14,7 +15,7 @@ export function WhereInnovationMeetsEleganceTablet2() {
             <div className="evc-iv3sbq">
               <div className="evc-1c7j5cj t-44" data-evc-component-type="RichTextContainer">
                 <h5 className="evc-text t-45">
-                  Afonja Boulevard
+                  {estate('afonja-boulevard').name}
                 </h5>
               </div>
             </div>
@@ -25,7 +26,7 @@ export function WhereInnovationMeetsEleganceTablet2() {
             </div>
             <div className="evc-2oerxu t-48" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-49">
-                Oke Oyi, Ilorin.
+                {estate('afonja-boulevard').location}.
               </p>
             </div>
           </div>
@@ -55,7 +56,7 @@ export function WhereInnovationMeetsEleganceTablet2() {
                 </div>
                 <div className="evc-1mtm7dv t-61" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-51">
-                    {"Available in Acres & Square Meters"}
+                    {estate('afonja-boulevard').cardHighlights[1]!}
                   </p>
                 </div>
               </div>

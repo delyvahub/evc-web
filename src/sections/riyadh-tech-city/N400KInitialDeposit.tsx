@@ -1,3 +1,4 @@
+import { estate, tierAmount, tierKind } from '@/data/properties';
 export function N400KInitialDeposit() {
   return (
     <div className="evc-sugjos">
@@ -14,26 +15,26 @@ export function N400KInitialDeposit() {
           <div className="evc-8egak9">
             <div className="evc-8yxf73" data-evc-component-type="RichTextContainer">
               <h5 className="evc-text t-153">
-                150SQM
+                {estate('riyadh-tech-city').pricingTiers![0]!.size}
               </h5>
             </div>
           </div>
           <div className="evc-vt9pxe" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-154">
               <span className="evc-text t-155">
-                N400K
+                {tierAmount('riyadh-tech-city', 0, 'price')}
               </span>
               <br className="evc-text" />
-              {"Initial Deposit"}
+              {tierKind('riyadh-tech-city', 0, 'price')}
             </h2>
           </div>
           <div className="evc-1cg55is" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-154">
               <span className="evc-text t-155">
-                N100K
+                {tierAmount('riyadh-tech-city', 0, 'deposit')}
               </span>
               <br className="evc-text" />
-              {"Initial Deposit"}
+              {tierKind('riyadh-tech-city', 0, 'deposit')}
             </h2>
           </div>
         </div>
@@ -43,25 +44,25 @@ export function N400KInitialDeposit() {
           <div className="evc-1b0t5qf" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-154">
               <span className="evc-text t-155">
-                N800K
+                {tierAmount('riyadh-tech-city', 1, 'price')}
               </span>
               <br className="evc-text" />
-              {"Outright Payment"}
+              {tierKind('riyadh-tech-city', 1, 'price')}
             </h2>
           </div>
           <div className="evc-1t4fc30" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-154">
               <span className="evc-text t-155">
-                N150K
+                {tierAmount('riyadh-tech-city', 1, 'deposit')}
               </span>
               <br className="evc-text" />
-              {"Initial Deposit"}
+              {tierKind('riyadh-tech-city', 1, 'deposit')}
             </h2>
           </div>
           <div className="evc-q4f42p">
             <div className="evc-1o52n8w" data-evc-component-type="RichTextContainer">
               <h5 className="evc-text t-153">
-                150SQM
+                {estate('riyadh-tech-city').pricingTiers![1]!.size}
               </h5>
             </div>
           </div>
@@ -72,26 +73,26 @@ export function N400KInitialDeposit() {
           <div className="evc-1l35xof">
             <div className="evc-av6vbl" data-evc-component-type="RichTextContainer">
               <h5 className="evc-text t-153">
-                150SQM
+                {estate('riyadh-tech-city').pricingTiers![2]!.size}
               </h5>
             </div>
           </div>
           <div className="evc-10lh37e" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-154">
               <span className="evc-text t-155">
-                N1.5M
+                {tierAmount('riyadh-tech-city', 2, 'price')}
               </span>
               <br className="evc-text" />
-              {"Outright Payment"}
+              {tierKind('riyadh-tech-city', 2, 'price')}
             </h2>
           </div>
           <div className="evc-1dt1roz" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-154">
               <span className="evc-text t-155">
-                N200K
+                {tierAmount('riyadh-tech-city', 2, 'deposit')}
               </span>
               <br className="evc-text" />
-              {"Initial Deposit"}
+              {tierKind('riyadh-tech-city', 2, 'deposit')}
             </h2>
           </div>
         </div>

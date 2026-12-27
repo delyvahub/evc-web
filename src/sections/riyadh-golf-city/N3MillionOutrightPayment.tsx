@@ -1,3 +1,4 @@
+import { estate, tierAmount, tierKind } from '@/data/properties';
 export function N3MillionOutrightPayment() {
   return (
     <div className="evc-1qd0hbp">
@@ -25,26 +26,26 @@ export function N3MillionOutrightPayment() {
           <div className="evc-z6ckyo">
             <div className="evc-1beea69" data-evc-component-type="RichTextContainer">
               <h5 className="evc-text t-153">
-                300SQM
+                {estate('riyadh-golf-city').pricingTiers![0]!.size}
               </h5>
             </div>
           </div>
           <div className="evc-1d66xig" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-166">
               <span className="evc-text t-167">
-                N3 Million
+                {tierAmount('riyadh-golf-city', 0, 'price')}
               </span>
               <br className="evc-text" />
-              {"Outright Payment"}
+              {tierKind('riyadh-golf-city', 0, 'price')}
             </h2>
           </div>
           <div className="evc-1q2jf8g" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-166">
               <span className="evc-text t-167">
-                N500K
+                {tierAmount('riyadh-golf-city', 0, 'deposit')}
               </span>
               <br className="evc-text" />
-              {"Initial Deposit"}
+              {tierKind('riyadh-golf-city', 0, 'deposit')}
             </h2>
           </div>
         </div>
@@ -54,25 +55,25 @@ export function N3MillionOutrightPayment() {
           <div className="evc-zd5smd" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-166">
               <span className="evc-text t-167">
-                N4.5 Million
+                {tierAmount('riyadh-golf-city', 1, 'price')}
               </span>
               <br className="evc-text" />
-              {"Outright Payment"}
+              {tierKind('riyadh-golf-city', 1, 'price')}
             </h2>
           </div>
           <div className="evc-9ozt16" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-166">
               <span className="evc-text t-167">
-                {"N1 Million"}
+                {tierAmount('riyadh-golf-city', 1, 'deposit')}
                 <br className="evc-text" />
               </span>
-              {"Initial Deposit"}
+              {tierKind('riyadh-golf-city', 1, 'deposit')}
             </h2>
           </div>
           <div className="evc-1johkm0">
             <div className="evc-1mcx3wn" data-evc-component-type="RichTextContainer">
               <h5 className="evc-text t-153">
-                450SQM
+                {estate('riyadh-golf-city').pricingTiers![1]!.size}
               </h5>
             </div>
           </div>
@@ -83,26 +84,26 @@ export function N3MillionOutrightPayment() {
           <div className="evc-uo555x">
             <div className="evc-8p1glr" data-evc-component-type="RichTextContainer">
               <h5 className="evc-text t-153">
-                600SQM
+                {estate('riyadh-golf-city').pricingTiers![2]!.size}
               </h5>
             </div>
           </div>
           <div className="evc-12a47l9" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-166">
               <span className="evc-text t-167">
-                {"N6 Million"}
+                {tierAmount('riyadh-golf-city', 2, 'price')}
                 <br className="evc-text" />
               </span>
-              {"Outright Payment"}
+              {tierKind('riyadh-golf-city', 2, 'price')}
             </h2>
           </div>
           <div className="evc-14xqnh8" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-166">
               <span className="evc-text t-167">
-                N1.5 Million
+                {tierAmount('riyadh-golf-city', 2, 'deposit')}
               </span>
               <br className="evc-text" />
-              {"Initial Deposit"}
+              {tierKind('riyadh-golf-city', 2, 'deposit')}
             </h2>
           </div>
         </div>

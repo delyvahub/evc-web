@@ -1,3 +1,5 @@
+import { MARKETPLACE_URL } from '@/data/site';
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 
@@ -22,11 +24,11 @@ export function RiyadhGolfCityBorn() {
       <div className="ssr-variant hidden-1o9g8q">
         <div className="evc-xicmvy" data-evc-component-type="RichTextContainer">
           <h2 className="evc-text t-160">
-            {"Riyadh Golf City, born from the success of its Predecessor, Riyadh Tech City, this new masterpiece of crafts and expertise stands tall as an embodiment of modernity intertwined with the pleasure and soothing ease that comes with the serenity that the calm waves of Asadam ocean has to offer."}
+            {estate('riyadh-golf-city').descriptionParagraphs[0]!}
             <br className="evc-text" />
-            {"Riyadh Tech City sold Out and its success has inspired Us to dream bigger and better. A Community where relaxation and fun are seen as bringing contemporary status to life. A home must be an abode for relaxation and productivity."}
+            {estate('riyadh-golf-city').descriptionParagraphs[1]!}
             <br className="evc-text" />
-            {"Welcome to Riyadh Golf City, where elegance is infused in a never seen touch of ingenuity for the privileged few who understands luxury and urban landscape."}
+            {estate('riyadh-golf-city').descriptionParagraphs[2]!}
           </h2>
         </div>
       </div>
@@ -34,7 +36,7 @@ export function RiyadhGolfCityBorn() {
         <div className="evc-xicmvy" data-evc-component-type="RichTextContainer">
           <h2 className="evc-text t-340">
             <span className="evc-text t-341">
-              Riyadh Golf City, born from the success of its Predecessor, Riyadh Tech City, this new masterpiece of crafts and expertise stands tall as an embodiment of modernity intertwined with the pleasure and soothing ease that comes with the serenity that the calm waves of Asadam ocean has to offer.
+              {estate('riyadh-golf-city').descriptionParagraphs[0]!}
             </span>
             <span className="evc-text t-341">
               <br className="evc-text" />
@@ -42,13 +44,13 @@ export function RiyadhGolfCityBorn() {
             {"."}
             <br className="evc-text" />
             <span className="evc-text t-341">
-              {"Riyadh Tech City sold Out and its success has inspired Us to dream bigger and better. A Community where relaxation and fun are seen as bringing contemporary status to life. A home must be an abode for relaxation and productivity."}
+              {estate('riyadh-golf-city').descriptionParagraphs[1]!}
               <br className="evc-text" />
             </span>
             {"."}
             <br className="evc-text" />
             <span className="evc-text t-341">
-              Welcome to Riyadh Golf City, where elegance is infused in a never seen touch of ingenuity for the privileged few who understands luxury and urban landscape.
+              {estate('riyadh-golf-city').descriptionParagraphs[2]!}
             </span>
           </h2>
         </div>
@@ -75,14 +77,14 @@ export function RiyadhGolfCityBorn() {
           <div className="ssr-variant hidden-1o9g8q">
             <div className="evc-1ybvov5" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-163">
-                Perimeter Fencing
+                {estate('riyadh-golf-city').features[0]!}
               </h2>
             </div>
           </div>
           <div className="ssr-variant hidden-1s0qygb hidden-gforw8 hidden-1ng2u5w">
             <div className="evc-1ybvov5" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-164">
-                Perimeter Fencing
+                {estate('riyadh-golf-city').features[0]!}
               </h2>
             </div>
           </div>
@@ -94,14 +96,14 @@ export function RiyadhGolfCityBorn() {
           <div className="ssr-variant hidden-1o9g8q">
             <div className="evc-1dsufib" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-163">
-                Cornerpiece Allocation
+                {estate('riyadh-golf-city').features[1]!}
               </h2>
             </div>
           </div>
           <div className="ssr-variant hidden-1s0qygb hidden-gforw8 hidden-1ng2u5w">
             <div className="evc-1dsufib" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-164">
-                Cornerpiece Allocation
+                {estate('riyadh-golf-city').features[1]!}
               </h2>
             </div>
           </div>
@@ -113,14 +115,14 @@ export function RiyadhGolfCityBorn() {
           <div className="ssr-variant hidden-1o9g8q">
             <div className="evc-u0iwty" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-163">
-                Gated House
+                {estate('riyadh-golf-city').features[2]!}
               </h2>
             </div>
           </div>
           <div className="ssr-variant hidden-1s0qygb hidden-gforw8 hidden-1ng2u5w">
             <div className="evc-u0iwty" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-164">
-                Gated House
+                {estate('riyadh-golf-city').features[2]!}
               </h2>
             </div>
           </div>
@@ -155,15 +157,15 @@ export function RiyadhGolfCityBorn() {
         data-evc-component-type="RichTextContainer"
       >
         <h2 className="evc-text t-161">
-          With governmental plans to build the Ilorin Smart City, the Afonja Boulevard is strategically located in Oke-Oyi, axis of Ilorin, the emerging business hub. Afonja Boulevard offers effortless access to the city’s major hubs. You get to experience work, play, relaxation and all you need.
+          {estate('riyadh-golf-city').locationDescription.join(' ')}
         </h2>
       </div>
       <div className="ssr-variant hidden-1o9g8q">
         <div className="evc-11h1azq" data-evc-component-type="RichTextContainer">
           <h2 className="evc-text t-160">
-            {"With governmental plans to build the Ilorin Smart City, the Afonja Boulevard is strategically located in Oke-Oyi, axis of Ilorin, the emerging business hub. "}
+            {estate('riyadh-golf-city').locationDescription[0]!}
             <br className="evc-text" />
-            {"Afonja Boulevard offers effortless access to the city’s major hubs. You get to experience work, play, relaxation and all you need."}
+            {estate('riyadh-golf-city').locationDescription[1]!}
           </h2>
         </div>
       </div>
@@ -205,7 +207,7 @@ export function RiyadhGolfCityBorn() {
             </p>
           </div>
         </SiteLink>
-        <SiteLink className="evc-1iwilqa evc-uro1q5" href="https://marketplace.evcng.com/shop">
+        <SiteLink className="evc-1iwilqa evc-uro1q5" href={MARKETPLACE_URL}>
           <div className="evc-1nrrg55" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-151">
               Purchase

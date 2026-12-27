@@ -1,3 +1,5 @@
+import { MARKETPLACE_URL } from '@/data/site';
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 import { COfOIn } from './COfOIn';
@@ -36,7 +38,7 @@ export function COfOIn2() {
               </div>
             </div>
           </SiteLink>
-          <SiteLink className="evc-14q2r4w evc-13thvw9" href="https://marketplace.evcng.com/shop" target="_blank">
+          <SiteLink className="evc-14q2r4w evc-13thvw9" href={MARKETPLACE_URL} target="_blank">
             <div className="evc-18fpepr" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-260">
                 Purchase
@@ -67,7 +69,7 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-10glwj1">
             <div className="evc-jg752e" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-191">
-                Where every sunrise signals opportunity.
+                {estate('eden-crest').tagline}
               </p>
             </div>
           </div>
@@ -98,26 +100,26 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-10glwj1">
             <div className="evc-fukghu" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-263">
-                {"Eden Crest is a premium residential development strategically located at the Ikorodu–Ogun State corridor, one of the fastest-growing real estate belts bordering Lagos. Designed as a serene, future-forward community, Eden Crest offers investors the dual advantage of Lagos proximity and Ogun State affordability, backed by massive regional development currently reshaping the zone. "}
+                {estate('eden-crest').descriptionParagraphs[0]!}
               </p>
               <p className="evc-text t-263">
                 <br className="evc-text trailing-break" />
               </p>
               <p className="evc-text t-263">
-                Whether you are a Nigerian in the diaspora, an institutional investor, or a homeowner seeking future appreciation, Eden Crest provides a secure and high-yield pathway into one of the most promising corridors in South-West Nigeria.
+                {estate('eden-crest').descriptionParagraphs[1]!}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-87mgv3 hidden-1kouaeg hidden-1c8ej37">
             <div className="evc-fukghu" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-264">
-                {"Eden Crest is a premium residential development strategically located at the Ikorodu–Ogun State corridor, one of the fastest-growing real estate belts bordering Lagos. Designed as a serene, future-forward community, Eden Crest offers investors the dual advantage of Lagos proximity and Ogun State affordability, backed by massive regional development currently reshaping the zone. "}
+                {estate('eden-crest').descriptionParagraphs[0]!}
               </p>
               <p className="evc-text t-265">
                 <br className="evc-text trailing-break" />
               </p>
               <p className="evc-text t-264">
-                Whether you are a Nigerian in the diaspora, an institutional investor, or a homeowner seeking future appreciation, Eden Crest provides a secure and high-yield pathway into one of the most promising corridors in South-West Nigeria.
+                {estate('eden-crest').descriptionParagraphs[1]!}
               </p>
             </div>
           </div>
@@ -167,44 +169,44 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-10glwj1">
             <div className="evc-1u5ovhi" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-270">
-                {"Strategic Tri-State Advantage: Lagos – Ogun – Ikorodu Nexus "}
+                {estate('eden-crest').locationDescription[0]!}
               </p>
               <p className="evc-text t-129">
-                {"Eden Crest sits within a unique developmental ribbon where Lagos expansion meets Ogun’s growth policies, giving investors proximity to: "}
+                {estate('eden-crest').locationDescription[1]!}
               </p>
               <p className="evc-text t-129">
-                {"• Lagos Mainland (35–45 mins) "}
+                {estate('eden-crest').locationDescription[2]!}
               </p>
               <p className="evc-text t-129">
-                {"• Ikorodu CBD (15–20 mins) "}
+                {estate('eden-crest').locationDescription[3]!}
               </p>
               <p className="evc-text t-129">
-                {"• Ogun industrial corridors (10–15 mins) "}
+                {estate('eden-crest').locationDescription[4]!}
               </p>
               <p className="evc-text t-129">
-                This coupling of Lagos demand + Ogun opportunities has historically delivered some of the highest land appreciation rates in Nigeria
+                {estate('eden-crest').locationDescription[5]!}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-87mgv3 hidden-1kouaeg hidden-1c8ej37">
             <div className="evc-1u5ovhi" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-271">
-                {"Strategic Tri-State Advantage: Lagos – Ogun – Ikorodu Nexus "}
+                {estate('eden-crest').locationDescription[0]!}
               </p>
               <p className="evc-text t-272">
-                {"Eden Crest sits within a unique developmental ribbon where Lagos expansion meets Ogun’s growth policies, giving investors proximity to: "}
+                {estate('eden-crest').locationDescription[1]!}
               </p>
               <p className="evc-text t-272">
-                {"• Lagos Mainland (35–45 mins) "}
+                {estate('eden-crest').locationDescription[2]!}
               </p>
               <p className="evc-text t-272">
-                {"• Ikorodu CBD (15–20 mins) "}
+                {estate('eden-crest').locationDescription[3]!}
               </p>
               <p className="evc-text t-272">
-                {"• Ogun industrial corridors (10–15 mins) "}
+                {estate('eden-crest').locationDescription[4]!}
               </p>
               <p className="evc-text t-272">
-                This coupling of Lagos demand + Ogun opportunities has historically delivered some of the highest land appreciation rates in Nigeria
+                {estate('eden-crest').locationDescription[5]!}
               </p>
             </div>
           </div>
@@ -240,17 +242,17 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-10glwj1">
             <div className="evc-fcn51v" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-131">
-                {"• Free Provisional Survey (in client’s name)"}
+                {`• ${estate('eden-crest').documents![0]!}`}
                 <br className="evc-text" />
-                {"• Deed of Assignment"}
+                {`• ${estate('eden-crest').documents![1]!}`}
                 <br className="evc-text" />
-                {"• Contract of Sale of Land"}
+                {`• ${estate('eden-crest').documents![2]!}`}
                 <br className="evc-text" />
-                {"• Allocation Letter"}
+                {`• ${estate('eden-crest').documents![3]!}`}
                 <br className="evc-text" />
-                {"• Acknowledgment Letter"}
+                {`• ${estate('eden-crest').documents![4]!}`}
                 <br className="evc-text" />
-                {"• Payment Receipt"}
+                {`• ${estate('eden-crest').documents![5]!}`}
               </p>
             </div>
           </div>
@@ -258,37 +260,37 @@ export function COfOIn2() {
             <div className="evc-fcn51v" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-132">
                 <span className="evc-text t-210">
-                  • Free Provisional Survey (in client’s name)
+                  • {estate('eden-crest').documents![0]!}
                 </span>
                 <span className="evc-text t-210">
                   <br className="evc-text" />
                 </span>
                 <span className="evc-text t-210">
-                  • Deed of Assignment
+                  • {estate('eden-crest').documents![1]!}
                 </span>
                 <span className="evc-text t-210">
                   <br className="evc-text" />
                 </span>
                 <span className="evc-text t-210">
-                  • Contract of Sale of Land
+                  • {estate('eden-crest').documents![2]!}
                 </span>
                 <span className="evc-text t-210">
                   <br className="evc-text" />
                 </span>
                 <span className="evc-text t-210">
-                  • Allocation Letter
+                  • {estate('eden-crest').documents![3]!}
                 </span>
                 <span className="evc-text t-210">
                   <br className="evc-text" />
                 </span>
                 <span className="evc-text t-210">
-                  • Acknowledgment Letter
+                  • {estate('eden-crest').documents![4]!}
                 </span>
                 <span className="evc-text t-210">
                   <br className="evc-text" />
                 </span>
                 <span className="evc-text t-210">
-                  • Payment Receipt
+                  • {estate('eden-crest').documents![5]!}
                 </span>
               </p>
             </div>
@@ -334,7 +336,7 @@ export function COfOIn2() {
               </div>
             </div>
           </SiteLink>
-          <SiteLink className="evc-1qprc09 evc-13thvw9" href="https://marketplace.evcng.com/shop" target="_blank">
+          <SiteLink className="evc-1qprc09 evc-13thvw9" href={MARKETPLACE_URL} target="_blank">
             <div className="evc-1newhbv" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-260">
                 Purchase

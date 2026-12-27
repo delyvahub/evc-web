@@ -1,3 +1,5 @@
+import { MARKETPLACE_URL } from '@/data/site';
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 
@@ -22,14 +24,14 @@ export function WithEverRisingPopulation() {
       <div className="ssr-variant hidden-153uqbc">
         <div className="evc-dgw7yy" data-evc-component-type="RichTextContainer">
           <h2 className="evc-text t-160">
-            With ever rising population of the Malete Community and urgent need to close the housing deficit of the area, Almond Gardens have proven to be a wise move for investors.
+            {estate('almond-garden').descriptionParagraphs[0]!}
           </h2>
         </div>
       </div>
       <div className="ssr-variant hidden-1wn0w5g hidden-1eqehmd hidden-tsj167">
         <div className="evc-dgw7yy" data-evc-component-type="RichTextContainer">
           <h2 className="evc-text t-161">
-            With ever rising population of the Malete Community and urgent need to close the housing deficit of the area, Almond Gardens have proven to be a wise move for investors.
+            {estate('almond-garden').descriptionParagraphs[0]!}
           </h2>
         </div>
       </div>
@@ -55,14 +57,14 @@ export function WithEverRisingPopulation() {
           <div className="ssr-variant hidden-153uqbc">
             <div className="evc-lbqtou" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-163">
-                Perimeter Fencing
+                {estate('almond-garden').features[0]!}
               </h2>
             </div>
           </div>
           <div className="ssr-variant hidden-1wn0w5g hidden-1eqehmd hidden-tsj167">
             <div className="evc-lbqtou" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-164">
-                Perimeter Fencing
+                {estate('almond-garden').features[0]!}
               </h2>
             </div>
           </div>
@@ -74,14 +76,14 @@ export function WithEverRisingPopulation() {
           <div className="ssr-variant hidden-153uqbc">
             <div className="evc-1dq836c" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-163">
-                Cornerpiece Allocation
+                {estate('almond-garden').features[1]!}
               </h2>
             </div>
           </div>
           <div className="ssr-variant hidden-1wn0w5g hidden-1eqehmd hidden-tsj167">
             <div className="evc-1dq836c" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-164">
-                Cornerpiece Allocation
+                {estate('almond-garden').features[1]!}
               </h2>
             </div>
           </div>
@@ -93,14 +95,14 @@ export function WithEverRisingPopulation() {
           <div className="ssr-variant hidden-153uqbc">
             <div className="evc-1qpm7yb" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-163">
-                Gated House
+                {estate('almond-garden').features[2]!}
               </h2>
             </div>
           </div>
           <div className="ssr-variant hidden-1wn0w5g hidden-1eqehmd hidden-tsj167">
             <div className="evc-1qpm7yb" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-164">
-                Gated House
+                {estate('almond-garden').features[2]!}
               </h2>
             </div>
           </div>
@@ -127,14 +129,14 @@ export function WithEverRisingPopulation() {
       <div className="ssr-variant hidden-153uqbc">
         <div className="evc-uojqkn" data-evc-component-type="RichTextContainer">
           <h2 className="evc-text t-160">
-            Situated in a rapidly booming neighborhood of Host Community of Kwara State University Malete, ALMOND GARDENS is carefully crafted Estate to mix Affordability with Class. It is a project that aims to bring lifelong Fulfillment to its subscribers without breaking the Bank.
+            {estate('almond-garden').locationDescription[0]!}
           </h2>
         </div>
       </div>
       <div className="ssr-variant hidden-1wn0w5g hidden-1eqehmd hidden-tsj167">
         <div className="evc-uojqkn" data-evc-component-type="RichTextContainer">
           <h2 className="evc-text t-161">
-            Situated in a rapidly booming neighborhood of Host Community of Kwara State University Malete, ALMOND GARDENS is carefully crafted Estate to mix Affordability with Class. It is a project that aims to bring lifelong Fulfillment to its subscribers without breaking the Bank.
+            {estate('almond-garden').locationDescription[0]!}
           </h2>
         </div>
       </div>
@@ -146,14 +148,14 @@ export function WithEverRisingPopulation() {
       <div className="ssr-variant hidden-153uqbc">
         <div className="evc-13cmgb0" data-evc-component-type="RichTextContainer">
           <h2 className="evc-text t-160">
-            Registered Survey
+            {estate('almond-garden').titleDocument}
           </h2>
         </div>
       </div>
       <div className="ssr-variant hidden-1wn0w5g hidden-1eqehmd hidden-tsj167">
         <div className="evc-13cmgb0" data-evc-component-type="RichTextContainer">
           <h2 className="evc-text t-161">
-            Registered Survey
+            {estate('almond-garden').titleDocument}
           </h2>
         </div>
       </div>
@@ -169,7 +171,7 @@ export function WithEverRisingPopulation() {
             </p>
           </div>
         </SiteLink>
-        <SiteLink className="evc-l3wijb evc-1c1z7k1" href="https://marketplace.evcng.com/shop">
+        <SiteLink className="evc-l3wijb evc-1c1z7k1" href={MARKETPLACE_URL}>
           <div className="evc-1riifmc" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-151">
               Purchase

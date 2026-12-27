@@ -1,3 +1,5 @@
+import { MARKETPLACE_URL } from '@/data/site';
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 import { COfO } from './COfO';
@@ -37,7 +39,7 @@ export function COfO2() {
               </div>
             </div>
           </SiteLink>
-          <SiteLink className="evc-kivj7f evc-aj1qae" href="https://marketplace.evcng.com/shop" target="_blank">
+          <SiteLink className="evc-kivj7f evc-aj1qae" href={MARKETPLACE_URL} target="_blank">
             <div className="evc-1htrxh8" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-116">
                 Purchase
@@ -68,7 +70,7 @@ export function COfO2() {
           <div className="ssr-variant hidden-auq9s0">
             <div className="evc-1mfjlpb" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-191">
-                Granting access to a smarter communal living.
+                {estate('broadway-residentials').tagline}
               </p>
             </div>
           </div>
@@ -110,7 +112,7 @@ export function COfO2() {
           <div className="ssr-variant hidden-1nqb9nv hidden-ks9wof hidden-az4c1j">
             <div className="evc-1eui6do" data-evc-component-type="RichTextContainer">
               <h6 className="evc-text t-197">
-                {"Available "}
+                {estate('broadway-residentials').status}
                 <br className="evc-text" />
                 {"Payment Plan"}
               </h6>
@@ -141,14 +143,14 @@ export function COfO2() {
           <div className="ssr-variant hidden-auq9s0">
             <div className="evc-1ochghr" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-208">
-                Due to the limited number of housing units to be developed by EVC, we understand that more investors would look into Broadway Residentials. This would serve as an extension of what we have in the estate. The road is open and the way is clear for more investors to buy lands to be developed by themselves (in a situation where land owners wants EVC to build for them, that is also possible)
+                {estate('broadway-residentials').locationDescription[0]!}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-1nqb9nv hidden-ks9wof hidden-az4c1j">
             <div className="evc-1ochghr" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-209">
-                Due to the limited number of housing units to be developed by EVC, we understand that more investors would look into Broadway Residentials. This would serve as an extension of what we have in the estate. The road is open and the way is clear for more investors to buy lands to be developed by themselves (in a situation where land owners wants EVC to build for them, that is also possible)
+                {estate('broadway-residentials').locationDescription[0]!}
               </p>
             </div>
           </div>
@@ -184,17 +186,17 @@ export function COfO2() {
           <div className="ssr-variant hidden-auq9s0">
             <div className="evc-91tsbe" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-131">
-                {"• Free Provisional Survey (in client’s name)"}
+                {`• ${estate('broadway-residentials').documents![0]!}`}
                 <br className="evc-text" />
-                {"• Deed of Assignment"}
+                {`• ${estate('broadway-residentials').documents![1]!}`}
                 <br className="evc-text" />
-                {"• Contract of Sale of Land"}
+                {`• ${estate('broadway-residentials').documents![2]!}`}
                 <br className="evc-text" />
-                {"• Allocation Letter"}
+                {`• ${estate('broadway-residentials').documents![3]!}`}
                 <br className="evc-text" />
-                {"• Acknowledgment Letter"}
+                {`• ${estate('broadway-residentials').documents![4]!}`}
                 <br className="evc-text" />
-                {"• Payment Receipt"}
+                {`• ${estate('broadway-residentials').documents![5]!}`}
               </p>
             </div>
           </div>
@@ -202,37 +204,37 @@ export function COfO2() {
             <div className="evc-91tsbe" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-132">
                 <span className="evc-text t-210">
-                  • Free Provisional Survey (in client’s name)
+                  • {estate('broadway-residentials').documents![0]!}
                 </span>
                 <span className="evc-text t-210">
                   <br className="evc-text" />
                 </span>
                 <span className="evc-text t-210">
-                  • Deed of Assignment
+                  • {estate('broadway-residentials').documents![1]!}
                 </span>
                 <span className="evc-text t-210">
                   <br className="evc-text" />
                 </span>
                 <span className="evc-text t-210">
-                  • Contract of Sale of Land
+                  • {estate('broadway-residentials').documents![2]!}
                 </span>
                 <span className="evc-text t-210">
                   <br className="evc-text" />
                 </span>
                 <span className="evc-text t-210">
-                  • Allocation Letter
+                  • {estate('broadway-residentials').documents![3]!}
                 </span>
                 <span className="evc-text t-210">
                   <br className="evc-text" />
                 </span>
                 <span className="evc-text t-210">
-                  • Acknowledgment Letter
+                  • {estate('broadway-residentials').documents![4]!}
                 </span>
                 <span className="evc-text t-210">
                   <br className="evc-text" />
                 </span>
                 <span className="evc-text t-210">
-                  • Payment Receipt
+                  • {estate('broadway-residentials').documents![5]!}
                 </span>
               </p>
             </div>
@@ -278,7 +280,7 @@ export function COfO2() {
               </div>
             </div>
           </SiteLink>
-          <SiteLink className="evc-5m7qj0 evc-aj1qae" href="https://marketplace.evcng.com/shop" target="_blank">
+          <SiteLink className="evc-5m7qj0 evc-aj1qae" href={MARKETPLACE_URL} target="_blank">
             <div className="evc-t760h8" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-116">
                 Purchase

@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 /**
  * Designed banner slides for the project slider, in the layout of the Broadway banners.
  * Everything is sized in container units, so a slide scales like a picture.
@@ -17,13 +18,13 @@ interface Banner {
 const BANNERS: Record<string, Banner> = {
   'capital-gardens': {
     logo: '/images/estates/capital-gardens/logo.png',
-    location: 'Kuje, Abuja, FCT',
-    title: 'Area Council R of O',
-    headline: 'Own your ground. Grow your future.',
+    location: estate('capital-gardens').location,
+    title: estate('capital-gardens').titleDocument,
+    headline: estate('capital-gardens').tagline,
     cover: ['/images/estates/capital-gardens/gate-house.jpg', '/images/estates/capital-gardens/homes.jpg'],
     offer: {
-      heading: 'Capital Gardens is Available in',
-      pills: ['300 SQM Plots', '450 SQM Plots', '600 SQM Plots'],
+      heading: `${estate('capital-gardens').name} is Available in`,
+      pills: estate('capital-gardens').paymentPlanGroups![0]!.items.map((line) => `${line.split(' —')[0]} Plots`),
       chips: ['Homes', 'Investment'],
       features: ['Gate house', '24-hour security', 'Perimeter fencing', 'Green spaces']
     },
@@ -44,12 +45,12 @@ const BANNERS: Record<string, Banner> = {
   },
   grandville: {
     logo: '/images/estates/grandville/logo.png',
-    location: 'Idu, Abuja, FCT',
+    location: estate('grandville').location,
     title: 'FCDA approved',
     headline: 'Where art meets everyday living.',
     cover: ['/images/estates/grandville/gate.jpg', '/images/estates/grandville/detached.jpg'],
     offer: {
-      heading: 'Grandville Estate is Available in',
+      heading: `${estate('grandville').name} is Available in`,
       pills: ['Semi-Detached Homes', 'Fully Detached Homes'],
       chips: ['Idu', 'Abuja'],
       features: ['With the National Gallery of Art', 'FCDA approved']
@@ -64,7 +65,7 @@ const BANNERS: Record<string, Banner> = {
       {
         image: '/images/estates/grandville/station.jpg',
         heading: 'Connected at Idu',
-        pills: ['Idu, Abuja, FCT', 'Idu train station area'],
+        pills: [estate('grandville').location, 'Idu train station area'],
         note: 'Ask our team to arrange an inspection.'
       }
     ]

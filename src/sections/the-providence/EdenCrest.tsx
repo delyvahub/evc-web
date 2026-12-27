@@ -1,3 +1,4 @@
+import { estate, trimDot } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 
@@ -16,7 +17,7 @@ export function EdenCrest() {
                 <div className="evc-1ftv2e5">
                   <div className="evc-faamg0" data-evc-component-type="RichTextContainer">
                     <h3 className="evc-text t-137">
-                      Eden Crest
+                      {estate('eden-crest').name}
                     </h3>
                   </div>
                   <div className="evc-1ertpa1">
@@ -25,7 +26,7 @@ export function EdenCrest() {
                     </div>
                     <div className="evc-1oolnn9" data-evc-component-type="RichTextContainer">
                       <p className="evc-text t-138">
-                        Off Agbowa Ikosi, Ikorodu
+                        {estate('eden-crest').location}
                       </p>
                     </div>
                   </div>
@@ -39,7 +40,7 @@ export function EdenCrest() {
               <div className="evc-nngmek">
                 <div className="evc-lq2x06" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-136">
-                    Available
+                    {estate('eden-crest').status}
                   </p>
                 </div>
               </div>
@@ -59,7 +60,7 @@ export function EdenCrest() {
                 <div className="evc-1ftv2e5">
                   <div className="evc-faamg0" data-evc-component-type="RichTextContainer">
                     <h3 className="evc-text t-137">
-                      Eden Crest
+                      {estate('eden-crest').name}
                     </h3>
                   </div>
                   <div className="evc-1ertpa1">
@@ -68,7 +69,7 @@ export function EdenCrest() {
                     </div>
                     <div className="evc-1oolnn9" data-evc-component-type="RichTextContainer">
                       <p className="evc-text t-138">
-                        Off Agbowa Ikosi, Ikorodu
+                        {estate('eden-crest').location}
                       </p>
                     </div>
                   </div>
@@ -82,7 +83,7 @@ export function EdenCrest() {
               <div className="evc-nngmek">
                 <div className="evc-lq2x06" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-136">
-                    Available
+                    {estate('eden-crest').status}
                   </p>
                 </div>
               </div>
@@ -101,7 +102,7 @@ export function EdenCrest() {
               <div className="evc-31gfio">
                 <div className="evc-cwzgfz" data-evc-component-type="RichTextContainer">
                   <h3 className="evc-text t-137">
-                    Broadway Residentials
+                    {estate('broadway-residentials').name}
                   </h3>
                 </div>
                 <div className="evc-t1369c">
@@ -110,7 +111,7 @@ export function EdenCrest() {
                   </div>
                   <div className="evc-1mzyctj" data-evc-component-type="RichTextContainer">
                     <p className="evc-text t-138">
-                      Malete, Kwara State University
+                      {trimDot(estate('broadway-residentials').location)}
                     </p>
                   </div>
                 </div>
@@ -124,7 +125,7 @@ export function EdenCrest() {
             <div className="evc-9x9obp">
               <div className="evc-1wxt5qs" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-136">
-                  Available
+                  {estate('broadway-residentials').status}
                 </p>
               </div>
             </div>
@@ -142,7 +143,7 @@ export function EdenCrest() {
               <div className="evc-4j1kwg">
                 <div className="evc-1au7kho" data-evc-component-type="RichTextContainer">
                   <h3 className="evc-text t-137">
-                    Idera Farms City
+                    {estate('idera-farm-city').displayName}
                   </h3>
                 </div>
                 <div className="evc-ys8bth">
@@ -151,7 +152,7 @@ export function EdenCrest() {
                   </div>
                   <div className="evc-nm5v2n" data-evc-component-type="RichTextContainer">
                     <p className="evc-text t-138">
-                      Ado Awaye, Iseyin, Oyo.
+                      {estate('idera-farm-city').shortLocation}
                     </p>
                   </div>
                 </div>
@@ -165,7 +166,7 @@ export function EdenCrest() {
             <div className="evc-1fjeg08">
               <div className="evc-x669bp" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-136">
-                  Available
+                  {estate('idera-farm-city').status}
                 </p>
               </div>
             </div>

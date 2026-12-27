@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { NestedLink } from '@/components/site/NestedLink';
 import { SiteLink } from '@/components/site/SiteLink';
@@ -15,18 +16,18 @@ export function TheProvidenceIsHereDesktop() {
             <div className="evc-iv3sbq">
               <div className="evc-1c7j5cj t-232" data-evc-component-type="RichTextContainer">
                 <h5 className="evc-text t-45">
-                  The Providence
+                  {estate('the-providence').name}
                 </h5>
               </div>
             </div>
             <div className="evc-1pyq8fe t-46" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-47">
-                The providence is here to make that your envisioned future a reality. Welcome to comfort, welcome to THE PROVIDENCE
+                {estate('the-providence').cardSummary}
               </p>
             </div>
             <div className="evc-2oerxu t-48" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-49">
-                Lagos, Ibadan and Ogun State
+                {estate('the-providence').location}
               </p>
             </div>
           </div>
@@ -41,7 +42,7 @@ export function TheProvidenceIsHereDesktop() {
                 </div>
                 <div className="evc-1mtm7dv t-61" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-51">
-                    100% Dry Land
+                    {estate('the-providence').cardHighlights[1]!}
                   </p>
                 </div>
               </div>

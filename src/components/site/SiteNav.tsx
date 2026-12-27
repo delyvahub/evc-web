@@ -1,5 +1,7 @@
 'use client';
 
+import { MARKETPLACE_URL } from '@/data/site';
+
 import { AnimatePresence, motion } from 'framer-motion';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
@@ -8,7 +10,7 @@ import { SiteLink } from './SiteLink';
 
 type Layout = 'desktop' | 'tablet' | 'phone';
 
-const MARKETPLACE = 'https://marketplace.evcng.com/shop';
+const MARKETPLACE = MARKETPLACE_URL;
 const SPRING = { type: 'spring', stiffness: 500, damping: 60 } as const;
 
 const LINKS = [

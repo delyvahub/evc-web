@@ -1,3 +1,4 @@
+import { estate, trimDot } from '@/data/properties';
 export function COfOIn() {
   return (
     <div className="evc-19gg6e">
@@ -5,24 +6,24 @@ export function COfOIn() {
         <div className="evc-ic6ypw" data-border="true">
           <div className="evc-1ahmgyd" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-124">
-              IN SQUARE METERS
+              {estate('afonja-boulevard').paymentPlanGroups![0]!.label}
             </p>
           </div>
         </div>
         <div className="evc-8pp2dh" data-border="true">
           <div className="evc-1m54pq3" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-125">
-              {"150 SQM — ₦750,000"}
+              {estate('afonja-boulevard').paymentPlanGroups![0]!.items[0]!}
               <br className="evc-text" />
-              {"300 SQM — ₦1,500,000"}
+              {estate('afonja-boulevard').paymentPlanGroups![0]!.items[1]!}
               <br className="evc-text" />
-              {"500 SQM — ₦2,500,000"}
+              {estate('afonja-boulevard').paymentPlanGroups![0]!.items[2]!}
             </p>
             <p className="evc-text t-125">
               <br className="evc-text trailing-break" />
             </p>
             <p className="evc-text t-126">
-              Initial Deposit of ₦200K
+              {estate('afonja-boulevard').paymentPlanGroups![0]!.initialDeposit}
             </p>
           </div>
         </div>
@@ -31,24 +32,24 @@ export function COfOIn() {
         <div className="evc-htcu7" data-border="true">
           <div className="evc-1sb6zrh" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-124">
-              IN ACRES
+              {estate('afonja-boulevard').paymentPlanGroups![1]!.label}
             </p>
           </div>
         </div>
         <div className="evc-qowckp" data-border="true">
           <div className="evc-1dp1k1z" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-125">
-              {"150 SQM — ₦4,500,000"}
+              {estate('afonja-boulevard').paymentPlanGroups![1]!.items[0]!}
               <br className="evc-text" />
-              {"300 SQM — ₦9,000,000"}
+              {estate('afonja-boulevard').paymentPlanGroups![1]!.items[1]!}
               <br className="evc-text" />
-              {"500 SQM — ₦15,000,000"}
+              {estate('afonja-boulevard').paymentPlanGroups![1]!.items[2]!}
             </p>
             <p className="evc-text t-125">
               <br className="evc-text trailing-break" />
             </p>
             <p className="evc-text t-126">
-              Initial Deposit of ₦1M
+              {estate('afonja-boulevard').paymentPlanGroups![1]!.initialDeposit}
             </p>
           </div>
         </div>
@@ -63,14 +64,14 @@ export function COfOIn() {
           <div className="ssr-variant hidden-fd8f64">
             <div className="evc-34adow" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-127">
-                C of O in View
+                {estate('afonja-boulevard').titleDocument}
               </h2>
             </div>
           </div>
           <div className="ssr-variant hidden-1p16enn hidden-140t1n1 hidden-ltaj9u">
             <div className="evc-34adow" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-128">
-                C of O in View
+                {estate('afonja-boulevard').titleDocument}
               </h2>
             </div>
           </div>
@@ -84,14 +85,14 @@ export function COfOIn() {
           <div className="ssr-variant hidden-fd8f64">
             <div className="evc-wb24sa" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-127">
-                Oke Oyi, Ilorin
+                {trimDot(estate('afonja-boulevard').shortLocation)}
               </h2>
             </div>
           </div>
           <div className="ssr-variant hidden-1p16enn hidden-140t1n1 hidden-ltaj9u">
             <div className="evc-wb24sa" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-128">
-                Oke Oyi, Ilorin
+                {trimDot(estate('afonja-boulevard').shortLocation)}
               </h2>
             </div>
           </div>
@@ -106,7 +107,7 @@ export function COfOIn() {
           </div>
           <div className="evc-79d0lh" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-128">
-              C of O in View
+              {estate('afonja-boulevard').titleDocument}
             </h2>
           </div>
         </div>
@@ -118,7 +119,7 @@ export function COfOIn() {
           </div>
           <div className="evc-13yksby" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-128">
-              Oke Oyi, Ilorin
+              {trimDot(estate('afonja-boulevard').shortLocation)}
             </h2>
           </div>
         </div>

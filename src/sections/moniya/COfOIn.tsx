@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 export function COfOIn() {
   return (
     <div className="evc-1rk6uj6">
@@ -5,24 +6,24 @@ export function COfOIn() {
         <div className="evc-1ozfspx" data-border="true">
           <div className="evc-9nlewx" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-124">
-              IN SQUARE METERS
+              {estate('moniya').paymentPlanGroups![0]!.label}
             </p>
           </div>
         </div>
         <div className="evc-1o53o0v" data-border="true">
           <div className="evc-1eu7bkc" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-125">
-              {"300 SQM — ₦2,400,000"}
+              {estate('moniya').paymentPlanGroups![0]!.items[0]!}
               <br className="evc-text" />
-              {"450 SQM — ₦3,600,000"}
+              {estate('moniya').paymentPlanGroups![0]!.items[1]!}
               <br className="evc-text" />
-              {"600 SQM — ₦4,800,000"}
+              {estate('moniya').paymentPlanGroups![0]!.items[2]!}
             </p>
             <p className="evc-text t-125">
               <br className="evc-text trailing-break" />
             </p>
             <p className="evc-text t-203">
-              Initial Deposit: ₦500K (300 SQM), ₦700K (450 SQM), ₦1M (600 SQM)
+              {estate('moniya').paymentPlanGroups![0]!.initialDeposit}
             </p>
           </div>
         </div>
@@ -31,24 +32,24 @@ export function COfOIn() {
         <div className="evc-u7951w" data-border="true">
           <div className="evc-1xlgkin" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-124">
-              IN ACRES
+              {estate('moniya').paymentPlanGroups![1]!.label}
             </p>
           </div>
         </div>
         <div className="evc-1hjsyeo" data-border="true">
           <div className="evc-bae4ui" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-125">
-              {"300 SQM — ₦14,400,000"}
+              {estate('moniya').paymentPlanGroups![1]!.items[0]!}
               <br className="evc-text" />
-              {"450 SQM — ₦21,600,000"}
+              {estate('moniya').paymentPlanGroups![1]!.items[1]!}
               <br className="evc-text" />
-              {"600 SQM — ₦28,800,000"}
+              {estate('moniya').paymentPlanGroups![1]!.items[2]!}
             </p>
             <p className="evc-text t-125">
               <br className="evc-text trailing-break" />
             </p>
             <p className="evc-text t-203">
-              Initial Deposit of ₦1M
+              {estate('moniya').paymentPlanGroups![1]!.initialDeposit}
             </p>
           </div>
         </div>
@@ -63,14 +64,14 @@ export function COfOIn() {
           <div className="ssr-variant hidden-bdd1pn">
             <div className="evc-xvvbig" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-127">
-                C of O in View
+                {estate('moniya').titleDocument}
               </h2>
             </div>
           </div>
           <div className="ssr-variant hidden-azke1s hidden-1df5za8 hidden-1ibz9wx">
             <div className="evc-xvvbig" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-128">
-                C of O in View
+                {estate('moniya').titleDocument}
               </h2>
             </div>
           </div>

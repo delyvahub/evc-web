@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 export function ExcellentRoadNetworkProximity() {
   return (
     <div className="evc-171tkst">
@@ -21,21 +22,21 @@ export function ExcellentRoadNetworkProximity() {
         <div className="ssr-variant hidden-10glwj1">
           <div className="evc-1j493h5" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-131">
-              {"• Excellent Road Network"}
+              {`• ${estate('eden-crest').features[0]!}`}
               <br className="evc-text" />
-              {"• Proximity to the Expressway"}
+              {`• ${estate('eden-crest').features[1]!}`}
               <br className="evc-text" />
-              {"• Estate Electrical Plan"}
+              {`• ${estate('eden-crest').features[2]!}`}
               <br className="evc-text" />
-              {"• Gate House"}
+              {`• ${estate('eden-crest').features[3]!}`}
               <br className="evc-text" />
-              {"• 24-Hour Security"}
+              {`• ${estate('eden-crest').features[4]!}`}
               <br className="evc-text" />
-              {"• Perimeter Fencing"}
+              {`• ${estate('eden-crest').features[5]!}`}
               <br className="evc-text" />
-              {"• Land Scaping and Green Recreational Pockets"}
+              {`• ${estate('eden-crest').features[6]!}`}
               <br className="evc-text" />
-              {"• Efficient Drainage System"}
+              {`• ${estate('eden-crest').features[7]!}`}
             </p>
           </div>
         </div>
@@ -43,49 +44,49 @@ export function ExcellentRoadNetworkProximity() {
           <div className="evc-1j493h5" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-132">
               <span className="evc-text t-210">
-                • Excellent Road Network
+                • {estate('eden-crest').features[0]!}
               </span>
               <span className="evc-text t-210">
                 <br className="evc-text" />
               </span>
               <span className="evc-text t-210">
-                • Proximity to the Expressway
+                • {estate('eden-crest').features[1]!}
               </span>
               <span className="evc-text t-210">
                 <br className="evc-text" />
               </span>
               <span className="evc-text t-210">
-                • Estate Electrical Plan
+                • {estate('eden-crest').features[2]!}
               </span>
               <span className="evc-text t-210">
                 <br className="evc-text" />
               </span>
               <span className="evc-text t-210">
-                • Gate House
+                • {estate('eden-crest').features[3]!}
               </span>
               <span className="evc-text t-210">
                 <br className="evc-text" />
               </span>
               <span className="evc-text t-210">
-                • 24-Hour Security
+                • {estate('eden-crest').features[4]!}
               </span>
               <span className="evc-text t-210">
                 <br className="evc-text" />
               </span>
               <span className="evc-text t-210">
-                • Perimeter Fencing
+                • {estate('eden-crest').features[5]!}
               </span>
               <span className="evc-text t-210">
                 <br className="evc-text" />
               </span>
               <span className="evc-text t-210">
-                • Land Scaping and Green Recreational Pockets
+                • {estate('eden-crest').features[6]!}
               </span>
               <span className="evc-text t-210">
                 <br className="evc-text" />
               </span>
               <span className="evc-text t-210">
-                • Efficient Drainage System
+                • {estate('eden-crest').features[7]!}
               </span>
             </p>
           </div>

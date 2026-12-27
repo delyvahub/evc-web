@@ -1,3 +1,4 @@
+import { CONTACT_CHANNELS } from '@/data/site';
 import { ParticleField } from '@/components/motion/ParticleField';
 import { Reveal } from '@/components/motion/Reveal';
 import { CoverImage } from '@/components/site/Img';
@@ -121,7 +122,7 @@ export function MakingRealtyDreamsA() {
             <div className="evc-x0ddvm">
               <SiteLink
                 className="evc-1xcb38e evc-kq55gy"
-                href="https://wa.me/2348064924874"
+                href={CONTACT_CHANNELS.whatsappHref}
                 target="_blank"
               >
                 <div className="evc-1w9iela" data-evc-component-type="RichTextContainer">
@@ -152,7 +153,7 @@ export function MakingRealtyDreamsA() {
             <div className="evc-x0ddvm">
               <SiteLink
                 className="evc-1xcb38e evc-kq55gy"
-                href="https://wa.me/2348064924874"
+                href={CONTACT_CHANNELS.whatsappHref}
                 target="_blank"
               >
                 <div className="evc-1w9iela" data-evc-component-type="RichTextContainer">

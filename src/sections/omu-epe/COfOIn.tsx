@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 export function COfOIn() {
   return (
     <div className="evc-4jiep">
@@ -5,24 +6,24 @@ export function COfOIn() {
         <div className="evc-cq5kvq" data-border="true">
           <div className="evc-1eiyad4" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-124">
-              IN SQUARE METERS
+              {estate('omu-epe').paymentPlanGroups![0]!.label}
             </p>
           </div>
         </div>
         <div className="evc-1q94c4h" data-border="true">
           <div className="evc-1yxu6gs" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-125">
-              {"300 SQM — ₦2,250,000"}
+              {estate('omu-epe').paymentPlanGroups![0]!.items[0]!}
               <br className="evc-text" />
-              {"500 SQM — ₦3,750,000"}
+              {estate('omu-epe').paymentPlanGroups![0]!.items[1]!}
               <br className="evc-text" />
-              {"1000 SQM — ₦7,500,000"}
+              {estate('omu-epe').paymentPlanGroups![0]!.items[2]!}
             </p>
             <p className="evc-text t-125">
               <br className="evc-text trailing-break" />
             </p>
             <p className="evc-text t-126">
-              Initial Deposit of ₦500K
+              {estate('omu-epe').paymentPlanGroups![0]!.initialDeposit}
             </p>
           </div>
         </div>
@@ -31,24 +32,24 @@ export function COfOIn() {
         <div className="evc-jc0pmc" data-border="true">
           <div className="evc-6ofvpr" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-124">
-              IN ACRES
+              {estate('omu-epe').paymentPlanGroups![1]!.label}
             </p>
           </div>
         </div>
         <div className="evc-1z01psh" data-border="true">
           <div className="evc-1ajl2v6" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-125">
-              {"300 SQM — ₦13,500,000"}
+              {estate('omu-epe').paymentPlanGroups![1]!.items[0]!}
               <br className="evc-text" />
-              {"500 SQM — ₦22,500,000"}
+              {estate('omu-epe').paymentPlanGroups![1]!.items[1]!}
               <br className="evc-text" />
-              {"1000 SQM — ₦45,000,000"}
+              {estate('omu-epe').paymentPlanGroups![1]!.items[2]!}
             </p>
             <p className="evc-text t-125">
               <br className="evc-text trailing-break" />
             </p>
             <p className="evc-text t-126">
-              Initial Deposit of ₦3M
+              {estate('omu-epe').paymentPlanGroups![1]!.initialDeposit}
             </p>
           </div>
         </div>
@@ -63,14 +64,14 @@ export function COfOIn() {
           <div className="ssr-variant hidden-1hdl0g">
             <div className="evc-1nc0gxv" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-127">
-                C of O in View
+                {estate('omu-epe').titleDocument}
               </h2>
             </div>
           </div>
           <div className="ssr-variant hidden-o6qkrv hidden-366wx7 hidden-m3i0j8">
             <div className="evc-1nc0gxv" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-128">
-                C of O in View
+                {estate('omu-epe').titleDocument}
               </h2>
             </div>
           </div>
@@ -84,14 +85,14 @@ export function COfOIn() {
           <div className="ssr-variant hidden-1hdl0g">
             <div className="evc-1x75tta" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-127">
-                Omu Epe
+                {estate('omu-epe').location}
               </h2>
             </div>
           </div>
           <div className="ssr-variant hidden-o6qkrv hidden-366wx7 hidden-m3i0j8">
             <div className="evc-1x75tta" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-128">
-                Omu Epe
+                {estate('omu-epe').location}
               </h2>
             </div>
           </div>

@@ -1,3 +1,5 @@
+import { MARKETPLACE_URL } from '@/data/site';
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 import { COfOIn } from './COfOIn';
@@ -42,7 +44,7 @@ export function COfOIn2() {
               </div>
             </div>
           </SiteLink>
-          <SiteLink className="evc-156vqmm evc-1v2rawg" href="https://marketplace.evcng.com/shop" target="_blank">
+          <SiteLink className="evc-156vqmm evc-1v2rawg" href={MARKETPLACE_URL} target="_blank">
             <div className="evc-4yljog" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-116">
                 Purchase
@@ -95,14 +97,14 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-fd8f64">
             <div className="evc-13qffjv" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-121">
-                With a balance between history and the future, the Afonja Boulevard offers opportunity particularly for indigenes and residents of Ilorin to invest in an estate which they can connect with which would also yield good returns and provide maximum luxury and comfortable living. With closeness to the Ilorin Smart city visionary project which promises a reshaping of the city’s and provision of world class infrastructure and amenities, Afonja Boulevard boasts of seamless connectivity and cutting-edge infrastructure. You get to enjoy streamlined services, efficient transportation and superior quality of life.
+                {estate('afonja-boulevard').descriptionParagraphs[0]!}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-1p16enn hidden-140t1n1 hidden-ltaj9u">
             <div className="evc-13qffjv" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-122">
-                With a balance between history and the future, the Afonja Boulevard offers opportunity particularly for indigenes and residents of Ilorin to invest in an estate which they can connect with which would also yield good returns and provide maximum luxury and comfortable living. With closeness to the Ilorin Smart city visionary project which promises a reshaping of the city’s and provision of world class infrastructure and amenities, Afonja Boulevard boasts of seamless connectivity and cutting-edge infrastructure. You get to enjoy streamlined services, efficient transportation and superior quality of life.
+                {estate('afonja-boulevard').descriptionParagraphs[0]!}
               </p>
             </div>
           </div>
@@ -152,14 +154,14 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-fd8f64">
             <div className="evc-vf1f9v" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-129">
-                With governmental plans to build the Ilorin Smart City, the Afonja Boulevard is strategically located in Oke-Oyi, axis of Ilorin, the emerging business hub. Afonja Boulevard offers effortless access to the city’s major hubs. You get to experience work, play, relaxation and all you need.
+                {estate('afonja-boulevard').locationDescription[0]!}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-1p16enn hidden-140t1n1 hidden-ltaj9u">
             <div className="evc-vf1f9v" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-130">
-                With governmental plans to build the Ilorin Smart City, the Afonja Boulevard is strategically located in Oke-Oyi, axis of Ilorin, the emerging business hub. Afonja Boulevard offers effortless access to the city’s major hubs. You get to experience work, play, relaxation and all you need.
+                {estate('afonja-boulevard').locationDescription[0]!}
               </p>
             </div>
           </div>
@@ -187,42 +189,42 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-fd8f64">
             <div className="evc-13i8cj1" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-131">
-                {"• Excellent Road Network"}
+                {`• ${estate('afonja-boulevard').features[0]!}`}
                 <br className="evc-text" />
-                {"• Proximity to the Expressway"}
+                {`• ${estate('afonja-boulevard').features[1]!}`}
                 <br className="evc-text" />
-                {"• Green Space (Gardens)"}
+                {`• ${estate('afonja-boulevard').features[2]!}`}
                 <br className="evc-text" />
-                {"• Gate House"}
+                {`• ${estate('afonja-boulevard').features[3]!}`}
                 <br className="evc-text" />
-                {"• 24-Hour Security"}
+                {`• ${estate('afonja-boulevard').features[4]!}`}
                 <br className="evc-text" />
-                {"• Perimeter Fencing"}
+                {`• ${estate('afonja-boulevard').features[5]!}`}
                 <br className="evc-text" />
-                {"• Power – Street Lights"}
+                {`• ${estate('afonja-boulevard').features[6]!}`}
                 <br className="evc-text" />
-                {"• Efficient Drainage System"}
+                {`• ${estate('afonja-boulevard').features[7]!}`}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-1p16enn hidden-140t1n1 hidden-ltaj9u">
             <div className="evc-13i8cj1" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-132">
-                {"• Excellent Road Network"}
+                {`• ${estate('afonja-boulevard').features[0]!}`}
                 <br className="evc-text" />
-                {"• Proximity to the Expressway"}
+                {`• ${estate('afonja-boulevard').features[1]!}`}
                 <br className="evc-text" />
-                {"• Green Space (Gardens)"}
+                {`• ${estate('afonja-boulevard').features[2]!}`}
                 <br className="evc-text" />
-                {"• Gate House"}
+                {`• ${estate('afonja-boulevard').features[3]!}`}
                 <br className="evc-text" />
-                {"• 24-Hour Security"}
+                {`• ${estate('afonja-boulevard').features[4]!}`}
                 <br className="evc-text" />
-                {"• Perimeter Fencing"}
+                {`• ${estate('afonja-boulevard').features[5]!}`}
                 <br className="evc-text" />
-                {"• Power – Street Lights"}
+                {`• ${estate('afonja-boulevard').features[6]!}`}
                 <br className="evc-text" />
-                {"• Efficient Drainage System"}
+                {`• ${estate('afonja-boulevard').features[7]!}`}
               </p>
             </div>
           </div>
@@ -250,34 +252,34 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-fd8f64">
             <div className="evc-157s5jg" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-131">
-                {"• Free Provisional Survey (in client’s name)"}
+                {`• ${estate('afonja-boulevard').documents![0]!}`}
                 <br className="evc-text" />
-                {"• Deed of Assignment"}
+                {`• ${estate('afonja-boulevard').documents![1]!}`}
                 <br className="evc-text" />
-                {"• Contract of Sale of Land"}
+                {`• ${estate('afonja-boulevard').documents![2]!}`}
                 <br className="evc-text" />
-                {"• Allocation Letter"}
+                {`• ${estate('afonja-boulevard').documents![3]!}`}
                 <br className="evc-text" />
-                {"• Acknowledgment Letter"}
+                {`• ${estate('afonja-boulevard').documents![4]!}`}
                 <br className="evc-text" />
-                {"• Payment Receipt"}
+                {`• ${estate('afonja-boulevard').documents![5]!}`}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-1p16enn hidden-140t1n1 hidden-ltaj9u">
             <div className="evc-157s5jg" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-132">
-                {"• Free Provisional Survey (in client’s name)"}
+                {`• ${estate('afonja-boulevard').documents![0]!}`}
                 <br className="evc-text" />
-                {"• Deed of Assignment"}
+                {`• ${estate('afonja-boulevard').documents![1]!}`}
                 <br className="evc-text" />
-                {"• Contract of Sale of Land"}
+                {`• ${estate('afonja-boulevard').documents![2]!}`}
                 <br className="evc-text" />
-                {"• Allocation Letter"}
+                {`• ${estate('afonja-boulevard').documents![3]!}`}
                 <br className="evc-text" />
-                {"• Acknowledgment Letter"}
+                {`• ${estate('afonja-boulevard').documents![4]!}`}
                 <br className="evc-text" />
-                {"• Payment Receipt"}
+                {`• ${estate('afonja-boulevard').documents![5]!}`}
               </p>
             </div>
           </div>
@@ -322,7 +324,7 @@ export function COfOIn2() {
               </div>
             </div>
           </SiteLink>
-          <SiteLink className="evc-1yc3uiz evc-1v2rawg" href="https://marketplace.evcng.com/shop" target="_blank">
+          <SiteLink className="evc-1yc3uiz evc-1v2rawg" href={MARKETPLACE_URL} target="_blank">
             <div className="evc-59m6tg" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-116">
                 Purchase

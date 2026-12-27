@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 
@@ -22,27 +23,27 @@ export function IderaFarmCity() {
             <div className="ssr-variant hidden-lv3crn hidden-h0olpm">
               <div className="evc-owtzw6" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-296">
-                  Idera Farm City
+                  {estate('idera-farm-city').name}
                 </h4>
               </div>
             </div>
             <div className="ssr-variant hidden-1ldo03v hidden-h0olpm hidden-q5w1n">
               <div className="evc-owtzw6" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-297">
-                  Idera Farm City
+                  {estate('idera-farm-city').name}
                 </h4>
               </div>
             </div>
             <div className="ssr-variant hidden-1ldo03v hidden-lv3crn hidden-q5w1n">
               <div className="evc-owtzw6" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-298">
-                  Idera Farm City
+                  {estate('idera-farm-city').name}
                 </h4>
               </div>
             </div>
             <div className="evc-10hs7yu" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-107">
-                Ado Awaye, Iseyin, Oyo State.
+                {estate('idera-farm-city').location}
               </p>
             </div>
           </div>
@@ -57,7 +58,7 @@ export function IderaFarmCity() {
             <div className="evc-1draw3r">
               <div className="evc-1v0gf01" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-109">
-                  Available
+                  {estate('idera-farm-city').status}
                 </p>
               </div>
             </div>
@@ -67,27 +68,27 @@ export function IderaFarmCity() {
           <div className="ssr-variant hidden-lv3crn hidden-h0olpm">
             <div className="evc-1yd1jmh" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-185">
-                ₦1,500,000
+                {estate('idera-farm-city').priceHighlight}
               </h4>
             </div>
           </div>
           <div className="ssr-variant hidden-1ldo03v hidden-h0olpm hidden-q5w1n">
             <div className="evc-1yd1jmh" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-187">
-                ₦1,500,000
+                {estate('idera-farm-city').priceHighlight}
               </h4>
             </div>
           </div>
           <div className="ssr-variant hidden-1ldo03v hidden-lv3crn hidden-q5w1n">
             <div className="evc-1yd1jmh" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-186">
-                ₦1,500,000
+                {estate('idera-farm-city').priceHighlight}
               </h4>
             </div>
           </div>
           <div className="evc-1fjmurr" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-299">
-              Per 1,000 SQM
+              {estate('idera-farm-city').priceUnit}
             </p>
           </div>
         </div>

@@ -1,3 +1,4 @@
+import { MARKETPLACE_URL, officeAddress, OFFICES, CONTACT_CHANNELS } from '@/data/site';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 
@@ -70,7 +71,7 @@ export function WeAreACompany3() {
           </div>
           <div className="evc-8t5xj3 t-389" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-416">
-              <SiteLink className="evc-text evc-styles-preset-zyszi5" href="https://marketplace.evcng.com/shop">
+              <SiteLink className="evc-text evc-styles-preset-zyszi5" href={MARKETPLACE_URL}>
                 Marketplace
               </SiteLink>
             </p>
@@ -106,7 +107,7 @@ export function WeAreACompany3() {
               </span>
             </p>
             <p className="evc-text t-419">
-              Plot 7A, Adelodun Road, Bodunde Street Flower Garden G.R.A, Ilorin.
+              {officeAddress(OFFICES.ilorin)}
             </p>
           </div>
           <div className="evc-14ykjov t-392" data-evc-component-type="RichTextContainer">
@@ -117,10 +118,10 @@ export function WeAreACompany3() {
               </span>
             </p>
             <p className="evc-text t-419">
-              Plot 11, Oluyoro Avenue, Off Awolowo Road, Bodija,
+              {officeAddress(OFFICES.ibadan)}
             </p>
             <p className="evc-text t-420">
-              Ibadan, Oyo State.
+              {OFFICES.ibadan.lines[2]}
             </p>
           </div>
         </div>
@@ -144,7 +145,7 @@ export function WeAreACompany3() {
               </div>
               <div className="evc-1mtrjl2 t-404" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-422">
-                  contact@evcng.com
+                  {CONTACT_CHANNELS.email}
                 </p>
               </div>
             </SiteLink>
@@ -153,7 +154,7 @@ export function WeAreACompany3() {
             <SiteLink
               className="evc-0sABz evc-t64pks evc-v-1lzfqt2 evc-1fgdvqw"
               style={{ backgroundColor: 'var(--token-3d0d0197-a63b-438c-8804-4e2f1bd1c4b5, rgb(245, 127, 37))', width: '100%', borderRadius: '14px' }}
-              href="https://wa.me/2348064924874"
+              href={CONTACT_CHANNELS.whatsappHref}
               target="_blank"
             >
               <div className="evc-6sejs3" style={{ opacity: 0.5 }}>

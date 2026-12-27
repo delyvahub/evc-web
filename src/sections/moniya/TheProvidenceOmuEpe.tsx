@@ -1,3 +1,4 @@
+import { estate, trimDot } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 
@@ -16,7 +17,7 @@ export function TheProvidenceOmuEpe() {
                 <div className="evc-8t4tgu">
                   <div className="evc-1kijme" data-evc-component-type="RichTextContainer">
                     <h3 className="evc-text t-135">
-                    Capital Gardens
+                    {estate('capital-gardens').name}
                   </h3>
                   </div>
                   <div className="evc-68jo5y">
@@ -25,7 +26,7 @@ export function TheProvidenceOmuEpe() {
                     </div>
                     <div className="evc-v3840p" data-evc-component-type="RichTextContainer">
                       <p className="evc-text t-27">
-                        Kuje, Abuja.
+                        {estate('capital-gardens').shortLocation}.
                       </p>
                     </div>
                   </div>
@@ -46,7 +47,7 @@ export function TheProvidenceOmuEpe() {
               <div className="evc-10uyufx">
                 <div className="evc-11py2q2" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-136">
-                    Available
+                    {estate('capital-gardens').status}
                   </p>
                 </div>
               </div>
@@ -66,7 +67,7 @@ export function TheProvidenceOmuEpe() {
                 <div className="evc-8t4tgu">
                   <div className="evc-1kijme" data-evc-component-type="RichTextContainer">
                     <h3 className="evc-text t-135">
-                    Capital Gardens
+                    {estate('capital-gardens').name}
                   </h3>
                   </div>
                   <div className="evc-68jo5y">
@@ -75,7 +76,7 @@ export function TheProvidenceOmuEpe() {
                     </div>
                     <div className="evc-v3840p" data-evc-component-type="RichTextContainer">
                       <p className="evc-text t-27">
-                        Kuje, Abuja.
+                        {estate('capital-gardens').shortLocation}.
                       </p>
                     </div>
                   </div>
@@ -89,7 +90,7 @@ export function TheProvidenceOmuEpe() {
               <div className="evc-10uyufx">
                 <div className="evc-11py2q2" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-136">
-                    Available
+                    {estate('capital-gardens').status}
                   </p>
                 </div>
               </div>
@@ -109,7 +110,7 @@ export function TheProvidenceOmuEpe() {
                 <div className="evc-8t4tgu">
                   <div className="evc-1kijme" data-evc-component-type="RichTextContainer">
                     <h3 className="evc-text t-135">
-                    Grandville Estate
+                    {estate('grandville').name}
                   </h3>
                   </div>
                   <div className="evc-68jo5y">
@@ -118,7 +119,7 @@ export function TheProvidenceOmuEpe() {
                     </div>
                     <div className="evc-v3840p" data-evc-component-type="RichTextContainer">
                       <p className="evc-text t-27">
-                        Idu, Abuja.
+                        {estate('grandville').shortLocation}.
                       </p>
                     </div>
                   </div>
@@ -139,7 +140,7 @@ export function TheProvidenceOmuEpe() {
               <div className="evc-10uyufx">
                 <div className="evc-11py2q2" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-136">
-                    Available
+                    {estate('grandville').status}
                   </p>
                 </div>
               </div>
@@ -159,7 +160,7 @@ export function TheProvidenceOmuEpe() {
                 <div className="evc-8t4tgu">
                   <div className="evc-1kijme" data-evc-component-type="RichTextContainer">
                     <h3 className="evc-text t-135">
-                    Grandville Estate
+                    {estate('grandville').name}
                   </h3>
                   </div>
                   <div className="evc-68jo5y">
@@ -168,7 +169,7 @@ export function TheProvidenceOmuEpe() {
                     </div>
                     <div className="evc-v3840p" data-evc-component-type="RichTextContainer">
                       <p className="evc-text t-27">
-                        Idu, Abuja.
+                        {estate('grandville').shortLocation}.
                       </p>
                     </div>
                   </div>
@@ -182,7 +183,7 @@ export function TheProvidenceOmuEpe() {
               <div className="evc-10uyufx">
                 <div className="evc-11py2q2" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-136">
-                    Available
+                    {estate('grandville').status}
                   </p>
                 </div>
               </div>
@@ -204,7 +205,7 @@ export function TheProvidenceOmuEpe() {
                     <h3 className="evc-text t-135">
                       {"The Providence -"}
                       <br className="evc-text" />
-                      {" Omu Epe"}
+                      {estate('omu-epe').location}
                     </h3>
                   </div>
                   <div className="evc-68jo5y">
@@ -213,7 +214,7 @@ export function TheProvidenceOmuEpe() {
                     </div>
                     <div className="evc-v3840p" data-evc-component-type="RichTextContainer">
                       <p className="evc-text t-27">
-                        Epe, Lagos State.
+                        {estate('omu-epe').shortLocation}
                       </p>
                     </div>
                   </div>
@@ -234,7 +235,7 @@ export function TheProvidenceOmuEpe() {
               <div className="evc-10uyufx">
                 <div className="evc-11py2q2" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-136">
-                    Available
+                    {estate('omu-epe').status}
                   </p>
                 </div>
               </div>
@@ -256,7 +257,7 @@ export function TheProvidenceOmuEpe() {
                     <h3 className="evc-text t-135">
                       {"The Providence -"}
                       <br className="evc-text" />
-                      {" Omu Epe"}
+                      {estate('omu-epe').location}
                     </h3>
                   </div>
                   <div className="evc-68jo5y">
@@ -265,7 +266,7 @@ export function TheProvidenceOmuEpe() {
                     </div>
                     <div className="evc-v3840p" data-evc-component-type="RichTextContainer">
                       <p className="evc-text t-27">
-                        Epe, Lagos State.
+                        {estate('omu-epe').shortLocation}
                       </p>
                     </div>
                   </div>
@@ -279,7 +280,7 @@ export function TheProvidenceOmuEpe() {
               <div className="evc-10uyufx">
                 <div className="evc-11py2q2" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-136">
-                    Available
+                    {estate('omu-epe').status}
                   </p>
                 </div>
               </div>
@@ -309,7 +310,7 @@ export function TheProvidenceOmuEpe() {
                   </div>
                   <div className="evc-1p7609r" data-evc-component-type="RichTextContainer">
                     <p className="evc-text t-27">
-                      Abeokuta, Ogun State.
+                      {estate('alabata').shortLocation}
                     </p>
                   </div>
                 </div>
@@ -330,7 +331,7 @@ export function TheProvidenceOmuEpe() {
             <div className="evc-67h64q">
               <div className="evc-18kjo3q" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-136">
-                  Available
+                  {estate('alabata').status}
                 </p>
               </div>
             </div>
@@ -348,7 +349,7 @@ export function TheProvidenceOmuEpe() {
               <div className="evc-1chbfma">
                 <div className="evc-71ew10" data-evc-component-type="RichTextContainer">
                   <h3 className="evc-text t-137">
-                    Broadway Residentials
+                    {estate('broadway-residentials').name}
                   </h3>
                 </div>
                 <div className="evc-bjwo1n">
@@ -357,7 +358,7 @@ export function TheProvidenceOmuEpe() {
                   </div>
                   <div className="evc-jh4f2i" data-evc-component-type="RichTextContainer">
                     <p className="evc-text t-138">
-                      Malete, Kwara State University
+                      {trimDot(estate('broadway-residentials').location)}
                     </p>
                   </div>
                 </div>
@@ -378,7 +379,7 @@ export function TheProvidenceOmuEpe() {
             <div className="evc-11g19nk">
               <div className="evc-161mcwx" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-136">
-                  Available
+                  {estate('broadway-residentials').status}
                 </p>
               </div>
             </div>

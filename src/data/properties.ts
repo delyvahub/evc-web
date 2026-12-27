@@ -21,6 +21,9 @@ export interface EstateProperty {
   location: string;
   shortLocation: string;
   titleDocument: string;
+  /** Which plan line is the headline price: [group, item]. */
+  headlinePrice?: [group: number, item: number];
+  /** Filled from headlinePrice. */
   priceHighlight?: string;
   priceUnit?: string;
   cardSummary: string;
@@ -74,7 +77,7 @@ export const PROPERTIES: EstateProperty[] = [
     "location": "Kuje, Abuja, FCT",
     "shortLocation": "Kuje, Abuja",
     "titleDocument": "Area Council R of O",
-    "priceHighlight": "₦4,050,000",
+    headlinePrice: [0,0],
     "priceUnit": "Per 300 SQM",
     "cardSummary": "“Capital Gardens” is where the ambition of the city meets the calm of green living. Planned roads, drainage, power, security and green spaces give Nigerians at home and abroad land in the FCT that they can build on and grow with.",
     "cardHighlights": [
@@ -110,14 +113,6 @@ export const PROPERTIES: EstateProperty[] = [
           "600 SQM — ₦8,000,000"
         ],
         "initialDeposit": "30% initial deposit, balance over 3 months"
-      },
-      {
-        "label": "Outright, 5% off",
-        "items": [
-          "300 SQM — ₦3,847,500",
-          "450 SQM — ₦5,771,250",
-          "600 SQM — ₦7,600,000"
-        ]
       }
     ],
     "heroImage": "/images/estates/capital-gardens/gate-house.jpg",
@@ -140,7 +135,7 @@ export const PROPERTIES: EstateProperty[] = [
     "location": "Idu, Abuja, FCT",
     "shortLocation": "Idu, Abuja",
     "titleDocument": "FCDA Approved",
-    "priceHighlight": "₦18,500,000",
+    headlinePrice: [0,0],
     "priceUnit": "Semi-detached plot, pre-launch",
     "cardSummary": "“Grandville” brings art and everyday living to one address. Created with the National Gallery of Art in Idu, Abuja, its semi-detached and fully detached homes offer families an FCDA-approved place to belong and to invest with confidence.",
     "cardHighlights": [
@@ -213,7 +208,7 @@ export const PROPERTIES: EstateProperty[] = [
     location: 'Malete, Kwara State University.',
     shortLocation: 'Malete, Kwara State University',
     titleDocument: 'C of O',
-    priceHighlight: '₦25,000,000',
+    headlinePrice: [0,0],
     priceUnit: 'Room & Parlor Studio Apartment',
     cardSummary:
       '“Broadway” is designed for a fuller urban life in the Kwara State University community of Malete, bringing solar power, a serene setting and well-planned homes and plots together for comfort today and value that grows.',
@@ -276,7 +271,7 @@ export const PROPERTIES: EstateProperty[] = [
     location: 'Off Agbowa Ikosi, Ikorodu',
     shortLocation: 'Off Agbowa Ikosi, Ikorodu',
     titleDocument: 'C of O in View',
-    priceHighlight: '₦4,800,000',
+    headlinePrice: [0,1],
     priceUnit: 'Per 500 SQM',
     cardSummary:
       'A project that aims to re-awaken the heritage and excellence that Ikorodu is known for.',
@@ -336,7 +331,7 @@ export const PROPERTIES: EstateProperty[] = [
     location: 'Ado Awaye, Iseyin, Oyo State.',
     shortLocation: 'Ado Awaye, Iseyin, Oyo.',
     titleDocument: 'C of O in View',
-    priceHighlight: '₦1,500,000',
+    headlinePrice: [0,1],
     priceUnit: 'Per 1,000 SQM',
     cardSummary:
       '“Idera,” meaning Ease, Peace & Relief, reflects our commitment to building agricultural communities that offer ease of entry, peace of mind, and long term financial relief through land appreciation and optional agricultural earnings',
@@ -373,7 +368,7 @@ export const PROPERTIES: EstateProperty[] = [
         items: [
           '500 SQM — ₦750,000',
           '1,000 SQM — ₦1,500,000',
-          '3,000 SQM — ₦4,500,000',
+          '3,000 SQM — ₦4,200,000',
           '1 Hectre — ₦11,250,000'
         ],
         initialDeposit: 'Initial Deposit of ₦300K'
@@ -399,7 +394,7 @@ export const PROPERTIES: EstateProperty[] = [
     location: 'Oke Oyi, Ilorin',
     shortLocation: 'Oke Oyi, Ilorin.',
     titleDocument: 'C of O in View',
-    priceHighlight: '₦2,500,000',
+    headlinePrice: [0,2],
     priceUnit: 'Per 500 SQM',
     cardSummary:
       'Where innovation meets elegance, where visionary design and cutting-edge technology converge to create the ultimate urban lifestyle.',
@@ -439,7 +434,7 @@ export const PROPERTIES: EstateProperty[] = [
     location: 'Moniya, Ibadan',
     shortLocation: 'Ibadan, Oyo State.',
     titleDocument: 'C of O in View',
-    priceHighlight: '₦4,800,000',
+    headlinePrice: [0,2],
     priceUnit: 'Per 600 SQM',
     cardSummary:
       'The providence is here to make that your envisioned future a reality. Welcome to comfort, welcome to THE PROVIDENCE',
@@ -480,7 +475,7 @@ export const PROPERTIES: EstateProperty[] = [
     location: 'Omu Epe',
     shortLocation: 'Epe, Lagos State.',
     titleDocument: 'C of O in View',
-    priceHighlight: '₦3,750,000',
+    headlinePrice: [0,1],
     priceUnit: 'Per 500 SQM',
     cardSummary:
       'The providence is here to make that your envisioned future a reality. Welcome to comfort, welcome to THE PROVIDENCE',
@@ -523,7 +518,7 @@ export const PROPERTIES: EstateProperty[] = [
     location: 'Alabata, Abeokuta',
     shortLocation: 'Abeokuta, Ogun State.',
     titleDocument: 'C of O in View',
-    priceHighlight: '₦1,500,000',
+    headlinePrice: [0,1],
     priceUnit: 'Per 500 SQM',
     cardSummary:
       'The providence is here to make that your envisioned future a reality. Welcome to comfort, welcome to THE PROVIDENCE',
@@ -565,7 +560,7 @@ export const PROPERTIES: EstateProperty[] = [
     location: 'Ido, Ibadan',
     shortLocation: 'Ido, Ibadan.',
     titleDocument: 'C of O',
-    priceHighlight: '₦4,800,000',
+    headlinePrice: [0,2],
     priceUnit: 'Per 600 SQM',
     cardSummary:
       'A project that aims to re-awaken the heritage and excellence that Ibadan is known for.',
@@ -645,10 +640,13 @@ export const PROPERTIES: EstateProperty[] = [
       'This new masterpiece of crafts and expertise stands tall as an embodiment of modernity intertwined with the pleasure and soothing ease that comes with the serenity that the calm waves of Asadam ocean has to offer',
     cardHighlights: ['Asa Dam, Ilorin, Kwara State.', 'Available in Square Meters Only.', 'Mini Golf Course'],
     descriptionParagraphs: [
-      'Riyadh Golf City, born from the success of its Predecessor, Riyadh Tech City, this new masterpiece of crafts and expertise stands tall as an embodiment of modernity intertwined with the pleasure and soothing ease that comes with the serenity that the calm waves of Asadam ocean has to offer. Riyadh Tech City sold Out and its success has inspired Us to dream bigger and better. A Community where relaxation and fun are seen as bringing contemporary status to life. A home must be an abode for relaxation and productivity. Welcome to Riyadh Golf City, where elegance is infused in a never seen touch of ingenuity for the privileged few who understands luxury and urban landscape.'
+      'Riyadh Golf City, born from the success of its Predecessor, Riyadh Tech City, this new masterpiece of crafts and expertise stands tall as an embodiment of modernity intertwined with the pleasure and soothing ease that comes with the serenity that the calm waves of Asadam ocean has to offer.',
+      'Riyadh Tech City sold Out and its success has inspired Us to dream bigger and better. A Community where relaxation and fun are seen as bringing contemporary status to life. A home must be an abode for relaxation and productivity.',
+      'Welcome to Riyadh Golf City, where elegance is infused in a never seen touch of ingenuity for the privileged few who understands luxury and urban landscape.'
     ],
     locationDescription: [
-      'With governmental plans to build the Ilorin Smart City, the Afonja Boulevard is strategically located in Oke-Oyi, axis of Ilorin, the emerging business hub. Afonja Boulevard offers effortless access to the city’s major hubs. You get to experience work, play, relaxation and all you need.'
+      'With governmental plans to build the Ilorin Smart City, the Afonja Boulevard is strategically located in Oke-Oyi, axis of Ilorin, the emerging business hub.',
+      'Afonja Boulevard offers effortless access to the city’s major hubs. You get to experience work, play, relaxation and all you need.'
     ],
     features: ['Perimeter Fencing', 'Cornerpiece Allocation', 'Gated House'],
     pricingTiers: [
@@ -760,9 +758,40 @@ export const PROPERTIES: EstateProperty[] = [
   }
 ];
 
+const asNaira = (line: string) => {
+  const [, digits = '', million] = line.match(/₦([\d,.]+)( Million)?/) ?? [];
+  return `₦${(Number(digits.replace(/,/g, '')) * (million ? 1_000_000 : 1)).toLocaleString('en-NG')}`;
+};
+
+for (const property of PROPERTIES) {
+  const [group, item] = property.headlinePrice ?? [];
+  if (group !== undefined && item !== undefined) {
+    property.priceHighlight = asNaira(property.paymentPlanGroups![group]!.items[item]!);
+  }
+}
+
 export const PROPERTY_BY_SLUG: Record<string, EstateProperty> = Object.fromEntries(
   PROPERTIES.map((p) => [p.slug, p])
 );
+
+/** Lookup for pages that show one estate. Fails the build on a bad slug. */
+export function estate(slug: string): EstateProperty {
+  const found = PROPERTY_BY_SLUG[slug];
+  if (!found) throw new Error(`Unknown estate: ${slug}`);
+  return found;
+}
+
+export const trimDot = (text: string) => text.replace(/\.$/, '');
+export const afterLabel = (text: string) => text.slice(text.indexOf(':') + 1);
+
+/** The amount in a "size — amount" plan line. */
+export const planAmount = (slug: string, group: number, item: number) =>
+  estate(slug).paymentPlanGroups![group]!.items[item]!.split('— ')[1]!;
+
+const TIER_KIND = / (Initial Deposit|Outright Payment)$/;
+const tierText = (slug: string, tier: number, field: 'price' | 'deposit') => estate(slug).pricingTiers![tier]![field]!;
+export const tierAmount = (slug: string, tier: number, field: 'price' | 'deposit') => tierText(slug, tier, field).replace(TIER_KIND, '');
+export const tierKind = (slug: string, tier: number, field: 'price' | 'deposit') => tierText(slug, tier, field).match(TIER_KIND)![1]!;
 
 export function getPropertyBySlug(slug: string): EstateProperty | undefined {
   return PROPERTY_BY_SLUG[slug];

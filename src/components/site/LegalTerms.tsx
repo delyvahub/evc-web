@@ -1,3 +1,4 @@
+import { CONTACT_CHANNELS } from '@/data/site';
 import '@/styles/legal.css';
 
 // Legal wording is EVC's own and is kept word for word. Change the layout here, not the text.
@@ -42,7 +43,7 @@ export function LegalTerms() {
           ))}
           <aside className="legal-contact">
             <p>If you have any questions or comments about these Terms of Use, please contact us.</p>
-            <a href="mailto:contact@evcng.com">contact@evcng.com</a>
+            <a href={CONTACT_CHANNELS.emailHref}>{CONTACT_CHANNELS.email}</a>
           </aside>
         </article>
       </div>

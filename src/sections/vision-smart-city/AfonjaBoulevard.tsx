@@ -1,3 +1,4 @@
+import { estate, trimDot } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 
@@ -15,7 +16,7 @@ export function AfonjaBoulevard() {
               <div className="evc-1qlhvmy">
                 <div className="evc-1lh7tbd" data-evc-component-type="RichTextContainer">
                   <h3 className="evc-text t-135">
-                    Capital Gardens
+                    {estate('capital-gardens').name}
                   </h3>
                 </div>
                 <div className="evc-1f87tao">
@@ -24,7 +25,7 @@ export function AfonjaBoulevard() {
                   </div>
                   <div className="evc-rse11f" data-evc-component-type="RichTextContainer">
                     <p className="evc-text t-27">
-                        Kuje, Abuja.
+                        {estate('capital-gardens').shortLocation}.
                       </p>
                   </div>
                 </div>
@@ -45,7 +46,7 @@ export function AfonjaBoulevard() {
             <div className="evc-cg9k0m">
               <div className="evc-ntr7vm" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-136">
-                  Available
+                  {estate('capital-gardens').status}
                 </p>
               </div>
             </div>
@@ -63,7 +64,7 @@ export function AfonjaBoulevard() {
               <div className="evc-1qlhvmy">
                 <div className="evc-1lh7tbd" data-evc-component-type="RichTextContainer">
                   <h3 className="evc-text t-135">
-                    Grandville Estate
+                    {estate('grandville').name}
                   </h3>
                 </div>
                 <div className="evc-1f87tao">
@@ -72,7 +73,7 @@ export function AfonjaBoulevard() {
                   </div>
                   <div className="evc-rse11f" data-evc-component-type="RichTextContainer">
                     <p className="evc-text t-27">
-                        Idu, Abuja.
+                        {estate('grandville').shortLocation}.
                       </p>
                   </div>
                 </div>
@@ -93,7 +94,7 @@ export function AfonjaBoulevard() {
             <div className="evc-cg9k0m">
               <div className="evc-ntr7vm" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-136">
-                  Available
+                  {estate('grandville').status}
                 </p>
               </div>
             </div>
@@ -111,7 +112,7 @@ export function AfonjaBoulevard() {
               <div className="evc-1qlhvmy">
                 <div className="evc-1lh7tbd" data-evc-component-type="RichTextContainer">
                   <h3 className="evc-text t-135">
-                    Afonja Boulevard
+                    {estate('afonja-boulevard').name}
                   </h3>
                 </div>
                 <div className="evc-1f87tao">
@@ -120,7 +121,7 @@ export function AfonjaBoulevard() {
                   </div>
                   <div className="evc-rse11f" data-evc-component-type="RichTextContainer">
                     <p className="evc-text t-27">
-                      Oke Oyi, Ilorin.
+                      {estate('afonja-boulevard').location}.
                     </p>
                   </div>
                 </div>
@@ -141,7 +142,7 @@ export function AfonjaBoulevard() {
             <div className="evc-cg9k0m">
               <div className="evc-ntr7vm" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-136">
-                  Available
+                  {estate('afonja-boulevard').status}
                 </p>
               </div>
             </div>
@@ -160,7 +161,7 @@ export function AfonjaBoulevard() {
                 <div className="evc-1sy35r9">
                   <div className="evc-1nqnxhw" data-evc-component-type="RichTextContainer">
                     <h3 className="evc-text t-137">
-                      Eden Crest
+                      {estate('eden-crest').name}
                     </h3>
                   </div>
                   <div className="evc-tl6v0t">
@@ -169,7 +170,7 @@ export function AfonjaBoulevard() {
                     </div>
                     <div className="evc-1t94j5s" data-evc-component-type="RichTextContainer">
                       <p className="evc-text t-138">
-                        Off Agbowa Ikosi, Ikorodu
+                        {estate('eden-crest').location}
                       </p>
                     </div>
                   </div>
@@ -190,7 +191,7 @@ export function AfonjaBoulevard() {
               <div className="evc-1q9p3a2">
                 <div className="evc-1ibnb9q" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-136">
-                    Available
+                    {estate('eden-crest').status}
                   </p>
                 </div>
               </div>
@@ -210,7 +211,7 @@ export function AfonjaBoulevard() {
                 <div className="evc-1sy35r9">
                   <div className="evc-1nqnxhw" data-evc-component-type="RichTextContainer">
                     <h3 className="evc-text t-137">
-                      Eden Crest
+                      {estate('eden-crest').name}
                     </h3>
                   </div>
                   <div className="evc-tl6v0t">
@@ -219,7 +220,7 @@ export function AfonjaBoulevard() {
                     </div>
                     <div className="evc-1t94j5s" data-evc-component-type="RichTextContainer">
                       <p className="evc-text t-138">
-                        Off Agbowa Ikosi, Ikorodu
+                        {estate('eden-crest').location}
                       </p>
                     </div>
                   </div>
@@ -233,7 +234,7 @@ export function AfonjaBoulevard() {
               <div className="evc-1q9p3a2">
                 <div className="evc-1ibnb9q" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-136">
-                    Available
+                    {estate('eden-crest').status}
                   </p>
                 </div>
               </div>
@@ -252,7 +253,7 @@ export function AfonjaBoulevard() {
               <div className="evc-1yly2yg">
                 <div className="evc-1x5xtdg" data-evc-component-type="RichTextContainer">
                   <h3 className="evc-text t-137">
-                    Broadway Residentials
+                    {estate('broadway-residentials').name}
                   </h3>
                 </div>
                 <div className="evc-b998o2">
@@ -261,7 +262,7 @@ export function AfonjaBoulevard() {
                   </div>
                   <div className="evc-br39aq" data-evc-component-type="RichTextContainer">
                     <p className="evc-text t-138">
-                      Malete, Kwara State University
+                      {trimDot(estate('broadway-residentials').location)}
                     </p>
                   </div>
                 </div>
@@ -282,7 +283,7 @@ export function AfonjaBoulevard() {
             <div className="evc-3n8bye">
               <div className="evc-1oa3uol" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-136">
-                  Available
+                  {estate('broadway-residentials').status}
                 </p>
               </div>
             </div>

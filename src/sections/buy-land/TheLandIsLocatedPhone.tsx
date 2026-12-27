@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { NestedLink } from '@/components/site/NestedLink';
 import { SiteLink } from '@/components/site/SiteLink';
@@ -18,18 +19,18 @@ export function TheLandIsLocatedPhone() {
             <div className="evc-iv3sbq">
               <div className="evc-1c7j5cj t-238" data-evc-component-type="RichTextContainer">
                 <h5 className="evc-text t-45">
-                  Almond Garden
+                  {estate('almond-garden').name}
                 </h5>
               </div>
             </div>
             <div className="evc-1pyq8fe t-46" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-47">
-                The land is located in a serene neighborhood, and has everything you need to accommodate a large group.
+                {estate('almond-garden').cardSummary}
               </p>
             </div>
             <div className="evc-2oerxu t-48" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-49">
-                Malete, Kwara State.
+                {estate('almond-garden').location}
               </p>
             </div>
           </div>
@@ -44,7 +45,7 @@ export function TheLandIsLocatedPhone() {
                 </div>
                 <div className="evc-1mtm7dv t-239" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-54">
-                    Gate Housing
+                    {estate('almond-garden').cardHighlights[1]!}
                   </p>
                 </div>
               </div>

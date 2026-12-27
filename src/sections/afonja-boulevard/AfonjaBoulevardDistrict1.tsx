@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 
@@ -22,21 +23,21 @@ export function AfonjaBoulevardDistrict1() {
             <div className="ssr-variant hidden-140t1n1 hidden-fd8f64">
               <div className="evc-2qzj59" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-104">
-                  Afonja Boulevard District 1
+                  {estate('afonja-boulevard').displayName}
                 </h4>
               </div>
             </div>
             <div className="ssr-variant hidden-1p16enn hidden-fd8f64 hidden-ltaj9u">
               <div className="evc-2qzj59" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-105">
-                  Afonja Boulevard District 1
+                  {estate('afonja-boulevard').displayName}
                 </h4>
               </div>
             </div>
             <div className="ssr-variant hidden-1p16enn hidden-140t1n1 hidden-ltaj9u">
               <div className="evc-2qzj59" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-106">
-                  Afonja Boulevard District 1
+                  {estate('afonja-boulevard').displayName}
                 </h4>
               </div>
             </div>
@@ -57,7 +58,7 @@ export function AfonjaBoulevardDistrict1() {
             <div className="evc-1vh002g">
               <div className="evc-16keog2" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-109">
-                  Available
+                  {estate('afonja-boulevard').status}
                 </p>
               </div>
             </div>
@@ -67,27 +68,27 @@ export function AfonjaBoulevardDistrict1() {
           <div className="ssr-variant hidden-140t1n1 hidden-fd8f64">
             <div className="evc-a03i09" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-110">
-                ₦2,500,000
+                {estate('afonja-boulevard').priceHighlight}
               </h4>
             </div>
           </div>
           <div className="ssr-variant hidden-1p16enn hidden-fd8f64 hidden-ltaj9u">
             <div className="evc-a03i09" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-111">
-                ₦2,500,000
+                {estate('afonja-boulevard').priceHighlight}
               </h4>
             </div>
           </div>
           <div className="ssr-variant hidden-1p16enn hidden-140t1n1 hidden-ltaj9u">
             <div className="evc-a03i09" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-112">
-                ₦2,500,000
+                {estate('afonja-boulevard').priceHighlight}
               </h4>
             </div>
           </div>
           <div className="evc-1qcovzx" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-113">
-              Per 500 SQM
+              {estate('afonja-boulevard').priceUnit}
             </p>
           </div>
         </div>

@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { NestedLink } from '@/components/site/NestedLink';
 import { SiteLink } from '@/components/site/SiteLink';
@@ -14,18 +15,18 @@ export function AProjectThatAimsDesktop() {
             <div className="evc-2vqt3s">
               <div className="evc-1u5vs7 t-55" data-evc-component-type="RichTextContainer">
                 <h5 className="evc-text t-56">
-                  Vision Smart City
+                  {estate('vision-smart-city').name}
                 </h5>
               </div>
             </div>
             <div className="evc-kzj94d t-57" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-58">
-                A project that aims to re-awaken the heritage and excellence that Ibadan is known for.
+                {estate('vision-smart-city').cardSummary}
               </p>
             </div>
             <div className="evc-1dlp91k t-59" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-60">
-                Ido, Ibadan, Oyo State.
+                {estate('vision-smart-city').cardHighlights[0]!}
               </p>
             </div>
           </div>
@@ -40,7 +41,7 @@ export function AProjectThatAimsDesktop() {
                 </div>
                 <div className="evc-1mtm7dv t-61" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-51">
-                    {"Available in Acres & Square Meters"}
+                    {estate('vision-smart-city').cardHighlights[1]!}
                   </p>
                 </div>
               </div>
@@ -70,7 +71,7 @@ export function AProjectThatAimsDesktop() {
                 </div>
                 <div className="evc-1mtm7dv t-61" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-51">
-                    Perimeter Fencing
+                    {estate('vision-smart-city').features[5]!}
                   </p>
                 </div>
               </div>

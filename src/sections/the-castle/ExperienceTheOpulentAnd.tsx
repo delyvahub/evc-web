@@ -1,3 +1,5 @@
+import { MARKETPLACE_URL } from '@/data/site';
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 
@@ -22,14 +24,14 @@ export function ExperienceTheOpulentAnd() {
       <div className="ssr-variant hidden-khi3yt">
         <div className="evc-1rz3m2b" data-evc-component-type="RichTextContainer">
           <h2 className="evc-text t-160">
-            {"Experience the Opulent & Lifestyle of a Castle. The Castle is the proposed site that will house one of the foremost carefully planned Estate in Malete."}
+            {estate('the-castle').cardSummary}
           </h2>
         </div>
       </div>
       <div className="ssr-variant hidden-1c4jcr6 hidden-1r5nfad hidden-wikkxn">
         <div className="evc-1rz3m2b" data-evc-component-type="RichTextContainer">
           <h2 className="evc-text t-161">
-            {"Experience the Opulent & Lifestyle of a Castle. The Castle is the proposed site that will house one of the foremost carefully planned Estate in Malete."}
+            {estate('the-castle').cardSummary}
           </h2>
         </div>
       </div>
@@ -55,14 +57,14 @@ export function ExperienceTheOpulentAnd() {
           <div className="ssr-variant hidden-khi3yt">
             <div className="evc-5ajwgq" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-163">
-                Perimeter Fencing
+                {estate('the-castle').features[0]!}
               </h2>
             </div>
           </div>
           <div className="ssr-variant hidden-1c4jcr6 hidden-1r5nfad hidden-wikkxn">
             <div className="evc-5ajwgq" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-164">
-                Perimeter Fencing
+                {estate('the-castle').features[0]!}
               </h2>
             </div>
           </div>
@@ -74,14 +76,14 @@ export function ExperienceTheOpulentAnd() {
           <div className="ssr-variant hidden-khi3yt">
             <div className="evc-1uhlmrg" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-163">
-                Cornerpiece Allocation
+                {estate('the-castle').features[1]!}
               </h2>
             </div>
           </div>
           <div className="ssr-variant hidden-1c4jcr6 hidden-1r5nfad hidden-wikkxn">
             <div className="evc-1uhlmrg" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-164">
-                Cornerpiece Allocation
+                {estate('the-castle').features[1]!}
               </h2>
             </div>
           </div>
@@ -93,14 +95,14 @@ export function ExperienceTheOpulentAnd() {
           <div className="ssr-variant hidden-khi3yt">
             <div className="evc-1mh68py" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-163">
-                Gated House
+                {estate('the-castle').features[2]!}
               </h2>
             </div>
           </div>
           <div className="ssr-variant hidden-1c4jcr6 hidden-1r5nfad hidden-wikkxn">
             <div className="evc-1mh68py" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-164">
-                Gated House
+                {estate('the-castle').features[2]!}
               </h2>
             </div>
           </div>
@@ -127,14 +129,14 @@ export function ExperienceTheOpulentAnd() {
       <div className="ssr-variant hidden-khi3yt">
         <div className="evc-poms06" data-evc-component-type="RichTextContainer">
           <h2 className="evc-text t-160">
-            Host community of Kwara State University, Moro LG, Kwara State. A less than 30mins drive from the state Capital, Ilorin, Kwara State.
+            {estate('the-castle').locationDescription[0]!}
           </h2>
         </div>
       </div>
       <div className="ssr-variant hidden-1c4jcr6 hidden-1r5nfad hidden-wikkxn">
         <div className="evc-poms06" data-evc-component-type="RichTextContainer">
           <h2 className="evc-text t-161">
-            Host community of Kwara State University, Moro LG, Kwara State. A less than 30mins drive from the state Capital, Ilorin, Kwara State.
+            {estate('the-castle').locationDescription[0]!}
           </h2>
         </div>
       </div>
@@ -146,14 +148,14 @@ export function ExperienceTheOpulentAnd() {
       <div className="ssr-variant hidden-khi3yt">
         <div className="evc-1j4fpac" data-evc-component-type="RichTextContainer">
           <h2 className="evc-text t-160">
-            Registered Survey
+            {estate('the-castle').titleDocument}
           </h2>
         </div>
       </div>
       <div className="ssr-variant hidden-1c4jcr6 hidden-1r5nfad hidden-wikkxn">
         <div className="evc-1j4fpac" data-evc-component-type="RichTextContainer">
           <h2 className="evc-text t-161">
-            Registered Survey
+            {estate('the-castle').titleDocument}
           </h2>
         </div>
       </div>
@@ -169,7 +171,7 @@ export function ExperienceTheOpulentAnd() {
             </p>
           </div>
         </SiteLink>
-        <SiteLink className="evc-bhjk76 evc-17h35s7" href="https://marketplace.evcng.com/shop">
+        <SiteLink className="evc-bhjk76 evc-17h35s7" href={MARKETPLACE_URL}>
           <div className="evc-1ayquki" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-151">
               Purchase

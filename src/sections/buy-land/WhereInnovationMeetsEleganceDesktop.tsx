@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { NestedLink } from '@/components/site/NestedLink';
 import { SiteLink } from '@/components/site/SiteLink';
@@ -14,18 +15,18 @@ export function WhereInnovationMeetsEleganceDesktop() {
             <div className="evc-iv3sbq">
               <div className="evc-1c7j5cj t-228" data-evc-component-type="RichTextContainer">
                 <h5 className="evc-text t-45">
-                  Broadway Residentials
+                  {estate('broadway-residentials').name}
                 </h5>
               </div>
             </div>
             <div className="evc-1pyq8fe t-229" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-47">
-                {"“Broadway” is designed for a fuller urban life in the Kwara State University community of Malete, bringing solar power, a serene setting and well-planned homes and plots together for comfort today and value that grows."}
+                {estate('broadway-residentials').cardSummary}
               </p>
             </div>
             <div className="evc-2oerxu t-48" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-49">
-                Malete, Kwara State University.
+                {estate('broadway-residentials').location}
               </p>
             </div>
           </div>
@@ -40,7 +41,7 @@ export function WhereInnovationMeetsEleganceDesktop() {
                 </div>
                 <div className="evc-1mtm7dv t-50" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-51">
-                    Solar Powered Estate
+                    {estate('broadway-residentials').cardHighlights[1]!}
                   </p>
                 </div>
               </div>
@@ -55,7 +56,7 @@ export function WhereInnovationMeetsEleganceDesktop() {
                 </div>
                 <div className="evc-1mtm7dv t-50" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-51">
-                    Available in Studio Apartment, 2 and 3 Bedroom Flat
+                    {estate('broadway-residentials').cardHighlights[2]!}
                   </p>
                 </div>
               </div>
@@ -70,7 +71,7 @@ export function WhereInnovationMeetsEleganceDesktop() {
                 </div>
                 <div className="evc-1mtm7dv t-50" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-51">
-                    Serene Environment
+                    {estate('broadway-residentials').cardHighlights[3]!}
                   </p>
                 </div>
               </div>

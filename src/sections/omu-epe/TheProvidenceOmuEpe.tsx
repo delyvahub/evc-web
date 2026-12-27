@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 
@@ -22,27 +23,27 @@ export function TheProvidenceOmuEpe() {
             <div className="ssr-variant hidden-o6qkrv hidden-1hdl0g">
               <div className="evc-rd8lf5" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-139">
-                  The Providence - Omu, Epe
+                  {estate('omu-epe').name}
                 </h4>
               </div>
             </div>
             <div className="ssr-variant hidden-366wx7 hidden-m3i0j8 hidden-1hdl0g">
               <div className="evc-rd8lf5" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-140">
-                  The Providence - Omu, Epe
+                  {estate('omu-epe').name}
                 </h4>
               </div>
             </div>
             <div className="ssr-variant hidden-o6qkrv hidden-366wx7 hidden-m3i0j8">
               <div className="evc-rd8lf5" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-141">
-                  The Providence - Omu, Epe
+                  {estate('omu-epe').name}
                 </h4>
               </div>
             </div>
             <div className="evc-okmsrs" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-107">
-                Omu Epe
+                {estate('omu-epe').location}
               </p>
             </div>
           </div>
@@ -57,7 +58,7 @@ export function TheProvidenceOmuEpe() {
             <div className="evc-oznff6">
               <div className="evc-vl24tr" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-109">
-                  Available
+                  {estate('omu-epe').status}
                 </p>
               </div>
             </div>
@@ -67,27 +68,27 @@ export function TheProvidenceOmuEpe() {
           <div className="ssr-variant hidden-o6qkrv hidden-1hdl0g">
             <div className="evc-556i3w" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-110">
-                ₦3,750,000
+                {estate('omu-epe').priceHighlight}
               </h4>
             </div>
           </div>
           <div className="ssr-variant hidden-366wx7 hidden-m3i0j8 hidden-1hdl0g">
             <div className="evc-556i3w" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-111">
-                ₦3,750,000
+                {estate('omu-epe').priceHighlight}
               </h4>
             </div>
           </div>
           <div className="ssr-variant hidden-o6qkrv hidden-366wx7 hidden-m3i0j8">
             <div className="evc-556i3w" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-112">
-                ₦3,750,000
+                {estate('omu-epe').priceHighlight}
               </h4>
             </div>
           </div>
           <div className="evc-1fycmse" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-142">
-              Per 500 SQM
+              {estate('omu-epe').priceUnit}
             </p>
           </div>
         </div>

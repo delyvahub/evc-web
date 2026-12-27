@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 export function EnjoyTheLagosAccess() {
   return (
     <div className="evc-1rvetgy">
@@ -13,20 +14,20 @@ export function EnjoyTheLagosAccess() {
         <div className="evc-1skffm1">
           <div className="evc-199hdk2" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-119">
-              Enjoy the Lagos Access Without the Stress
+              {estate('the-providence').descriptionParagraphs[0]!}
             </p>
           </div>
         </div>
         <div className="evc-1pj32uf">
           <div className="evc-hc42ls" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-121">
-              The future belongs to those with vision and foresight. This project seeks to create an estate in line with SDG goals 7 and 11. Imagine an estate, serene yet secure where you don’t have to deal with the daily combustion, the peace it brings. You and your family do not bother about any form of pollution whether noise, water or air pollution. We bring to you peace of mind and comfort.
+              {estate('the-providence').descriptionParagraphs[1]!}
             </p>
             <p className="evc-text t-121">
               <br className="evc-text trailing-break" />
             </p>
             <p className="evc-text t-121">
-              The providence is here to make that your envisioned future a reality. Welcome to comfort, welcome to THE PROVIDENCE
+              {estate('the-providence').cardSummary}
             </p>
           </div>
         </div>
@@ -43,21 +44,21 @@ export function EnjoyTheLagosAccess() {
         <div className="evc-1pt5vo9">
           <div className="evc-1lwfi3e" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-131">
-              {"• Excellent Road Network"}
+              {`• ${estate('the-providence').features[0]!}`}
               <br className="evc-text" />
-              {"• Proximity to the Expressway"}
+              {`• ${estate('the-providence').features[1]!}`}
               <br className="evc-text" />
-              {"• Green Space (Gardens)"}
+              {`• ${estate('the-providence').features[2]!}`}
               <br className="evc-text" />
-              {"• Gate House"}
+              {`• ${estate('the-providence').features[3]!}`}
               <br className="evc-text" />
-              {"• 24-Hour Security"}
+              {`• ${estate('the-providence').features[4]!}`}
               <br className="evc-text" />
-              {"• Perimeter Fencing"}
+              {`• ${estate('the-providence').features[5]!}`}
               <br className="evc-text" />
-              {"• Power – Street Lights"}
+              {`• ${estate('the-providence').features[6]!}`}
               <br className="evc-text" />
-              {"• Efficient Drainage System"}
+              {`• ${estate('the-providence').features[7]!}`}
             </p>
           </div>
         </div>
@@ -74,17 +75,17 @@ export function EnjoyTheLagosAccess() {
         <div className="evc-w5hm9v">
           <div className="evc-nelw5a" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-131">
-              {"• Free Provisional Survey (in client’s name)"}
+              {`• ${estate('the-providence').documents![0]!}`}
               <br className="evc-text" />
-              {"• Deed of Assignment"}
+              {`• ${estate('the-providence').documents![1]!}`}
               <br className="evc-text" />
-              {"• Contract of Sale of Land"}
+              {`• ${estate('the-providence').documents![2]!}`}
               <br className="evc-text" />
-              {"• Allocation Letter"}
+              {`• ${estate('the-providence').documents![3]!}`}
               <br className="evc-text" />
-              {"• Acknowledgment Letter"}
+              {`• ${estate('the-providence').documents![4]!}`}
               <br className="evc-text" />
-              {"• Payment Receipt"}
+              {`• ${estate('the-providence').documents![5]!}`}
             </p>
           </div>
         </div>

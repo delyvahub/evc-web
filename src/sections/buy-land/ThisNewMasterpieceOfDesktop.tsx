@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { NestedLink } from '@/components/site/NestedLink';
 import { SiteLink } from '@/components/site/SiteLink';
@@ -15,18 +16,18 @@ export function ThisNewMasterpieceOfDesktop() {
             <div className="evc-h6wxcb">
               <div className="evc-1ag0tyw t-234" data-evc-component-type="RichTextContainer">
                 <h5 className="evc-text t-65">
-                  Riyadh Golf City
+                  {estate('riyadh-golf-city').name}
                 </h5>
               </div>
             </div>
             <div className="evc-4xbe7d t-235" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-67">
-                This new masterpiece of crafts and expertise stands tall as an embodiment of modernity intertwined with the pleasure and soothing ease that comes with the serenity that the calm waves of Asadam ocean has to offer
+                {estate('riyadh-golf-city').cardSummary}
               </p>
             </div>
             <div className="evc-nmk3sj t-48" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-49">
-                Asa Dam, Ilorin, Kwara State.
+                {estate('riyadh-golf-city').location}
               </p>
             </div>
           </div>
@@ -41,7 +42,7 @@ export function ThisNewMasterpieceOfDesktop() {
                 </div>
                 <div className="evc-1mtm7dv t-236" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-51">
-                    Available in Square Meters Only.
+                    {estate('riyadh-golf-city').cardHighlights[1]!}
                   </p>
                 </div>
               </div>
@@ -71,7 +72,7 @@ export function ThisNewMasterpieceOfDesktop() {
                 </div>
                 <div className="evc-1mtm7dv t-236" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-51">
-                    Mini Golf Course
+                    {estate('riyadh-golf-city').cardHighlights[2]!}
                   </p>
                 </div>
               </div>

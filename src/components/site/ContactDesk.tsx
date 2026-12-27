@@ -1,12 +1,14 @@
 'use client';
 
+import { CONTACT_CHANNELS, OFFICES as OFFICES_DATA, officeAddress } from '@/data/site';
+
 import { useState, type FormEvent } from 'react';
 import { submitForm } from '@/lib/submit';
 
 const CHANNELS = [
-  { label: 'WhatsApp', value: '+234 806 492 4874', note: 'Fastest reply', href: 'https://wa.me/2348064924874' },
-  { label: 'Call', value: '+234 708 293 8870', note: 'Monday to Friday', href: 'tel:+2347082938870' },
-  { label: 'Email', value: 'contact@evcng.com', note: 'For documents and details', href: 'mailto:contact@evcng.com' }
+  { label: 'WhatsApp', value: CONTACT_CHANNELS.whatsappNumber, note: 'Fastest reply', href: CONTACT_CHANNELS.whatsappHref },
+  { label: 'Call', value: CONTACT_CHANNELS.phoneNumber, note: 'Monday to Friday', href: CONTACT_CHANNELS.phoneHref },
+  { label: 'Email', value: CONTACT_CHANNELS.email, note: 'For documents and details', href: CONTACT_CHANNELS.emailHref }
 ];
 
 const TOPICS = ['Buy land', 'Book an inspection', 'Invest', 'Something else'];
@@ -14,8 +16,8 @@ const TOPICS = ['Buy land', 'Book an inspection', 'Invest', 'Something else'];
 const STEPS = ['Topic', 'Your details', 'Message'];
 
 const OFFICES = [
-  { city: 'Ilorin', address: 'Plot 7A, Adelodun Road, Bodunde Street Flower Garden G.R.A, Ilorin.', map: '8.499050578817483,4.584398437218385' },
-  { city: 'Ibadan', address: 'Plot 11, Oluyoro Avenue, Off Awolowo Rd, Bodija, Ibadan, Oyo State.', map: 'Oluyoro Avenue, Bodija, Ibadan' }
+  { city: 'Ilorin', address: officeAddress(OFFICES_DATA.ilorin), map: OFFICES_DATA.ilorin.map },
+  { city: 'Ibadan', address: officeAddress(OFFICES_DATA.ibadan), map: 'Oluyoro Avenue, Bodija, Ibadan' }
 ];
 
 export function ContactDesk() {

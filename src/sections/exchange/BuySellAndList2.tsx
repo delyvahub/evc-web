@@ -1,3 +1,4 @@
+import { CONTACT_CHANNELS } from '@/data/site';
 import { Icon } from '@/components/site/Icon';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
@@ -18,10 +19,10 @@ export function BuySellAndList2() {
             <h2 className="evc-text t-288">
               <SiteLink
                 className="evc-text evc-styles-preset-l0yxrx"
-                href="mailto:contact@evcng.com"
+                href={CONTACT_CHANNELS.emailHref}
                 target="_blank"
               >
-                contact@evcng.com
+                {CONTACT_CHANNELS.email}
               </SiteLink>
             </h2>
           </div>
@@ -29,8 +30,8 @@ export function BuySellAndList2() {
         <div className="ssr-variant hidden-9p63ex hidden-xst72p hidden-1pgdon1">
           <div className="evc-1a9nb8q" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-288">
-              <SiteLink className="evc-text evc-styles-preset-1sxla52" href="mailto:contact@evcng.com">
-                contact@evcng.com
+              <SiteLink className="evc-text evc-styles-preset-1sxla52" href={CONTACT_CHANNELS.emailHref}>
+                {CONTACT_CHANNELS.email}
               </SiteLink>
             </h2>
           </div>

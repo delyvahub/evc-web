@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 
@@ -13,7 +14,7 @@ export function ThisNewMasterpieceOfDesktop2() {
             <div className="evc-f5fua6">
               <div className="evc-tcu0p7 t-240" data-evc-component-type="RichTextContainer">
                 <h5 className="evc-text t-241">
-                  Riyadh Tech City
+                  {estate('riyadh-tech-city').name}
                 </h5>
               </div>
             </div>
@@ -69,7 +70,7 @@ export function ThisNewMasterpieceOfDesktop2() {
                 </div>
                 <div className="evc-1mtm7dv t-61" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-51">
-                    Perimeter Fencing
+                    {estate('riyadh-tech-city').features[0]!}
                   </p>
                 </div>
               </div>

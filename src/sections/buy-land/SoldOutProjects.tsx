@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 import { Reveal } from '@/components/motion/Reveal';
 import { ScrollLinked } from '@/components/motion/ScrollLinked';
 import { CoverImage } from '@/components/site/Img';
@@ -335,7 +336,7 @@ export function SoldOutProjects() {
                   <div className="evc-iv3sbq">
                     <div className="evc-1c7j5cj t-244" data-evc-component-type="RichTextContainer">
                       <h5 className="evc-text t-45">
-                        The Castle
+                        {estate('the-castle').name}
                       </h5>
                     </div>
                   </div>
@@ -346,7 +347,7 @@ export function SoldOutProjects() {
                   </div>
                   <div className="evc-2oerxu t-48" data-evc-component-type="RichTextContainer">
                     <p className="evc-text t-49">
-                      Malete, Kwara State.
+                      {estate('the-castle').shortLocation}
                     </p>
                   </div>
                 </div>
@@ -429,7 +430,7 @@ export function SoldOutProjects() {
                   <div className="evc-iv3sbq">
                     <div className="evc-1c7j5cj t-244" data-evc-component-type="RichTextContainer">
                       <h5 className="evc-text t-45">
-                        The Castle
+                        {estate('the-castle').name}
                       </h5>
                     </div>
                   </div>
@@ -440,7 +441,7 @@ export function SoldOutProjects() {
                   </div>
                   <div className="evc-2oerxu t-48" data-evc-component-type="RichTextContainer">
                     <p className="evc-text t-49">
-                      Malete, Kwara State.
+                      {estate('the-castle').shortLocation}
                     </p>
                   </div>
                 </div>
@@ -512,7 +513,7 @@ export function SoldOutProjects() {
                   <div className="evc-iv3sbq">
                     <div className="evc-1c7j5cj t-244" data-evc-component-type="RichTextContainer">
                       <h5 className="evc-text t-45">
-                        The Castle
+                        {estate('the-castle').name}
                       </h5>
                     </div>
                   </div>
@@ -523,7 +524,7 @@ export function SoldOutProjects() {
                   </div>
                   <div className="evc-2oerxu t-48" data-evc-component-type="RichTextContainer">
                     <p className="evc-text t-49">
-                      Malete, Kwara State.
+                      {estate('the-castle').shortLocation}
                     </p>
                   </div>
                 </div>

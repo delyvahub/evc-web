@@ -1,3 +1,5 @@
+import { MARKETPLACE_URL } from '@/data/site';
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 import { COfOIn } from './COfOIn';
@@ -42,7 +44,7 @@ export function COfOIn2() {
               </div>
             </div>
           </SiteLink>
-          <SiteLink className="evc-t55vkm evc-10eex0c" href="https://marketplace.evcng.com/shop" target="_blank">
+          <SiteLink className="evc-t55vkm evc-10eex0c" href={MARKETPLACE_URL} target="_blank">
             <div className="evc-1j48fps" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-116">
                 Purchase
@@ -72,7 +74,7 @@ export function COfOIn2() {
         <div className="evc-1fw2ctl">
           <div className="evc-gzxcbw" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-119">
-              Enjoy the Lagos Access Without the Stress
+              {estate('omu-epe').tagline}
             </p>
           </div>
         </div>
@@ -80,26 +82,26 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-1hdl0g">
             <div className="evc-kydasz" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-121">
-                The future belongs to those with vision and foresight. This project seeks to create an estate in line with SDG goals 7 and 11. Imagine an estate, serene yet secure where you don’t have to deal with the daily combustion, the peace it brings. You and your family do not bother about any form of pollution whether noise, water or air pollution. We bring to you peace of mind and comfort.
+                {estate('omu-epe').descriptionParagraphs[0]!}
               </p>
               <p className="evc-text t-121">
                 <br className="evc-text trailing-break" />
               </p>
               <p className="evc-text t-121">
-                The providence is here to make that your envisioned future a reality. Welcome to comfort, welcome to THE PROVIDENCE
+                {estate('omu-epe').cardSummary}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-o6qkrv hidden-366wx7 hidden-m3i0j8">
             <div className="evc-kydasz" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-122">
-                The future belongs to those with vision and foresight. This project seeks to create an estate in line with SDG goals 7 and 11. Imagine an estate, serene yet secure where you don’t have to deal with the daily combustion, the peace it brings. You and your family do not bother about any form of pollution whether noise, water or air pollution. We bring to you peace of mind and comfort.
+                {estate('omu-epe').descriptionParagraphs[0]!}
               </p>
               <p className="evc-text t-145">
                 <br className="evc-text trailing-break" />
               </p>
               <p className="evc-text t-122">
-                The providence is here to make that your envisioned future a reality. Welcome to comfort, welcome to THE PROVIDENCE
+                {estate('omu-epe').cardSummary}
               </p>
             </div>
           </div>
@@ -149,26 +151,26 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-1hdl0g">
             <div className="evc-45oy1r" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-129">
-                {"Epe has transformed into a bustling epicentre of progress. The rapid surge ofdevelopment initiatives has paved the way for an exceptionalally promising future. As investors seek new avenues for growth and ongoing advancements shaping it’s lansdcape, Epe shines brightly as an irresistible choice, promising not only growth but a substantial return on investments. "}
+                {estate('omu-epe').locationDescription[0]!}
               </p>
               <p className="evc-text t-129">
                 <br className="evc-text trailing-break" />
               </p>
               <p className="evc-text t-129">
-                Omu Epe is to Epe what Berger is to Mainland. It’s a stone throw from the Dangote constructed concrete paved road leading to Ijebu Ode of Ogun state.
+                {estate('omu-epe').locationDescription[1]!}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-o6qkrv hidden-366wx7 hidden-m3i0j8">
             <div className="evc-45oy1r" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-148">
-                {"Epe has transformed into a bustling epicentre of progress. The rapid surge ofdevelopment initiatives has paved the way for an exceptionalally promising future. As investors seek new avenues for growth and ongoing advancements shaping it’s lansdcape, Epe shines brightly as an irresistible choice, promising not only growth but a substantial return on investments. "}
+                {estate('omu-epe').locationDescription[0]!}
               </p>
               <p className="evc-text t-316">
                 <br className="evc-text trailing-break" />
               </p>
               <p className="evc-text t-148">
-                Omu Epe is to Epe what Berger is to Mainland. It’s a stone throw from the Dangote constructed concrete paved road leading to Ijebu Ode of Ogun state.
+                {estate('omu-epe').locationDescription[1]!}
               </p>
             </div>
           </div>
@@ -196,42 +198,42 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-1hdl0g">
             <div className="evc-pgn5np" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-131">
-                {"• Excellent Road Network"}
+                {`• ${estate('omu-epe').features[0]!}`}
                 <br className="evc-text" />
-                {"• Proximity to the Expressway"}
+                {`• ${estate('omu-epe').features[1]!}`}
                 <br className="evc-text" />
-                {"• Green Space (Gardens)"}
+                {`• ${estate('omu-epe').features[2]!}`}
                 <br className="evc-text" />
-                {"• Gate House"}
+                {`• ${estate('omu-epe').features[3]!}`}
                 <br className="evc-text" />
-                {"• 24-Hour Security"}
+                {`• ${estate('omu-epe').features[4]!}`}
                 <br className="evc-text" />
-                {"• Perimeter Fencing"}
+                {`• ${estate('omu-epe').features[5]!}`}
                 <br className="evc-text" />
-                {"• Power – Street Lights"}
+                {`• ${estate('omu-epe').features[6]!}`}
                 <br className="evc-text" />
-                {"• Efficient Drainage System"}
+                {`• ${estate('omu-epe').features[7]!}`}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-o6qkrv hidden-366wx7 hidden-m3i0j8">
             <div className="evc-pgn5np" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-149">
-                {"• Excellent Road Network"}
+                {`• ${estate('omu-epe').features[0]!}`}
                 <br className="evc-text" />
-                {"• Proximity to the Expressway"}
+                {`• ${estate('omu-epe').features[1]!}`}
                 <br className="evc-text" />
-                {"• Green Space (Gardens)"}
+                {`• ${estate('omu-epe').features[2]!}`}
                 <br className="evc-text" />
-                {"• Gate House"}
+                {`• ${estate('omu-epe').features[3]!}`}
                 <br className="evc-text" />
-                {"• 24-Hour Security"}
+                {`• ${estate('omu-epe').features[4]!}`}
                 <br className="evc-text" />
-                {"• Perimeter Fencing"}
+                {`• ${estate('omu-epe').features[5]!}`}
                 <br className="evc-text" />
-                {"• Power – Street Lights"}
+                {`• ${estate('omu-epe').features[6]!}`}
                 <br className="evc-text" />
-                {"• Efficient Drainage System"}
+                {`• ${estate('omu-epe').features[7]!}`}
               </p>
             </div>
           </div>
@@ -259,34 +261,34 @@ export function COfOIn2() {
           <div className="ssr-variant hidden-1hdl0g">
             <div className="evc-1oow3fb" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-131">
-                {"• Free Provisional Survey (in client’s name)"}
+                {`• ${estate('omu-epe').documents![0]!}`}
                 <br className="evc-text" />
-                {"• Deed of Assignment"}
+                {`• ${estate('omu-epe').documents![1]!}`}
                 <br className="evc-text" />
-                {"• Contract of Sale of Land"}
+                {`• ${estate('omu-epe').documents![2]!}`}
                 <br className="evc-text" />
-                {"• Allocation Letter"}
+                {`• ${estate('omu-epe').documents![3]!}`}
                 <br className="evc-text" />
-                {"• Acknowledgment Letter"}
+                {`• ${estate('omu-epe').documents![4]!}`}
                 <br className="evc-text" />
-                {"• Payment Receipt"}
+                {`• ${estate('omu-epe').documents![5]!}`}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-o6qkrv hidden-366wx7 hidden-m3i0j8">
             <div className="evc-1oow3fb" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-149">
-                {"• Free Provisional Survey (in client’s name)"}
+                {`• ${estate('omu-epe').documents![0]!}`}
                 <br className="evc-text" />
-                {"• Deed of Assignment"}
+                {`• ${estate('omu-epe').documents![1]!}`}
                 <br className="evc-text" />
-                {"• Contract of Sale of Land"}
+                {`• ${estate('omu-epe').documents![2]!}`}
                 <br className="evc-text" />
-                {"• Allocation Letter"}
+                {`• ${estate('omu-epe').documents![3]!}`}
                 <br className="evc-text" />
-                {"• Acknowledgment Letter"}
+                {`• ${estate('omu-epe').documents![4]!}`}
                 <br className="evc-text" />
-                {"• Payment Receipt"}
+                {`• ${estate('omu-epe').documents![5]!}`}
               </p>
             </div>
           </div>
@@ -331,7 +333,7 @@ export function COfOIn2() {
               </div>
             </div>
           </SiteLink>
-          <SiteLink className="evc-vxvb4o evc-10eex0c" href="https://marketplace.evcng.com/shop" target="_blank">
+          <SiteLink className="evc-vxvb4o evc-10eex0c" href={MARKETPLACE_URL} target="_blank">
             <div className="evc-r3ug4g" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-116">
                 Purchase

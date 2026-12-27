@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 
@@ -16,7 +17,7 @@ export function RiyadhGolfCity() {
             </div>
             <div className="evc-khwd7f" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-27">
-                Asa-Dam, Ilorin.
+                {estate('riyadh-golf-city').shortLocation}
               </p>
             </div>
           </div>
@@ -26,7 +27,7 @@ export function RiyadhGolfCity() {
             data-evc-component-type="RichTextContainer"
           >
             <h3 className="evc-text t-172">
-              Riyadh Golf City
+              {estate('riyadh-golf-city').name}
             </h3>
           </div>
           <SiteLink className="evc-17dn12i evc-1c1z7k1" href="/riyadh-golf-city">
@@ -50,7 +51,7 @@ export function RiyadhGolfCity() {
             </div>
             <div className="evc-rl1zs9" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-27">
-                Oke Oyi, Ilorin.
+                {estate('afonja-boulevard').location}.
               </p>
             </div>
           </div>
@@ -60,7 +61,7 @@ export function RiyadhGolfCity() {
             data-evc-component-type="RichTextContainer"
           >
             <h3 className="evc-text t-172">
-              Afonja Boulevard
+              {estate('afonja-boulevard').name}
             </h3>
           </div>
           <SiteLink className="evc-1qijml4 evc-1c1z7k1" href="/">
@@ -84,7 +85,7 @@ export function RiyadhGolfCity() {
             </div>
             <div className="evc-1hy14o6" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-27">
-                Ido, Ibadan.
+                {estate('vision-smart-city').location}.
               </p>
             </div>
           </div>
@@ -94,7 +95,7 @@ export function RiyadhGolfCity() {
             data-evc-component-type="RichTextContainer"
           >
             <h3 className="evc-text t-172">
-              Vision Smart City
+              {estate('vision-smart-city').name}
             </h3>
           </div>
           <SiteLink className="evc-43gvov evc-1c1z7k1" href="/">

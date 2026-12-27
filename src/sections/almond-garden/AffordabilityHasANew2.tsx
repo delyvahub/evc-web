@@ -1,3 +1,4 @@
+import { MARKETPLACE_URL } from '@/data/site';
 import { Reveal } from '@/components/motion/Reveal';
 import { GlowButton } from '@/components/site/GlowButton';
 import { CoverImage } from '@/components/site/Img';
@@ -38,7 +39,7 @@ export function AffordabilityHasANew2() {
                     </p>
                   </div>
                 </SiteLink>
-                <SiteLink className="evc-1uj8z7t evc-1c1z7k1" href="https://marketplace.evcng.com/shop">
+                <SiteLink className="evc-1uj8z7t evc-1c1z7k1" href={MARKETPLACE_URL}>
                   <div className="evc-1tvto8k" data-evc-component-type="RichTextContainer">
                     <p className="evc-text t-151">
                       Purchase

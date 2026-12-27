@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 
@@ -15,7 +16,7 @@ export function TheProvidenceMoniyaIbadan() {
               <div className="evc-11gjwmm">
                 <div className="evc-nm4i0" data-evc-component-type="RichTextContainer">
                   <h3 className="evc-text t-135">
-                    Capital Gardens
+                    {estate('capital-gardens').name}
                   </h3>
                 </div>
                 <div className="evc-1gnlci0">
@@ -24,7 +25,7 @@ export function TheProvidenceMoniyaIbadan() {
                   </div>
                   <div className="evc-qv5fjh" data-evc-component-type="RichTextContainer">
                     <p className="evc-text t-27">
-                        Kuje, Abuja.
+                        {estate('capital-gardens').shortLocation}.
                       </p>
                   </div>
                 </div>
@@ -45,7 +46,7 @@ export function TheProvidenceMoniyaIbadan() {
             <div className="evc-10osyvf">
               <div className="evc-ew4lyk" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-136">
-                  Available
+                  {estate('capital-gardens').status}
                 </p>
               </div>
             </div>
@@ -63,7 +64,7 @@ export function TheProvidenceMoniyaIbadan() {
               <div className="evc-11gjwmm">
                 <div className="evc-nm4i0" data-evc-component-type="RichTextContainer">
                   <h3 className="evc-text t-135">
-                    Grandville Estate
+                    {estate('grandville').name}
                   </h3>
                 </div>
                 <div className="evc-1gnlci0">
@@ -72,7 +73,7 @@ export function TheProvidenceMoniyaIbadan() {
                   </div>
                   <div className="evc-qv5fjh" data-evc-component-type="RichTextContainer">
                     <p className="evc-text t-27">
-                        Idu, Abuja.
+                        {estate('grandville').shortLocation}.
                       </p>
                   </div>
                 </div>
@@ -93,7 +94,7 @@ export function TheProvidenceMoniyaIbadan() {
             <div className="evc-10osyvf">
               <div className="evc-ew4lyk" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-136">
-                  Available
+                  {estate('grandville').status}
                 </p>
               </div>
             </div>
@@ -113,7 +114,7 @@ export function TheProvidenceMoniyaIbadan() {
                   <h3 className="evc-text t-135">
                     {"The Providence -"}
                     <br className="evc-text" />
-                    {" Moniya, Ibadan"}
+                    {estate('moniya').location}
                   </h3>
                 </div>
                 <div className="evc-1gnlci0">
@@ -122,7 +123,7 @@ export function TheProvidenceMoniyaIbadan() {
                   </div>
                   <div className="evc-qv5fjh" data-evc-component-type="RichTextContainer">
                     <p className="evc-text t-27">
-                      Ibadan, Oyo State.
+                      {estate('moniya').shortLocation}
                     </p>
                   </div>
                 </div>
@@ -143,7 +144,7 @@ export function TheProvidenceMoniyaIbadan() {
             <div className="evc-10osyvf">
               <div className="evc-ew4lyk" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-136">
-                  Available
+                  {estate('moniya').status}
                 </p>
               </div>
             </div>
@@ -172,7 +173,7 @@ export function TheProvidenceMoniyaIbadan() {
                   </div>
                   <div className="evc-13hbko3" data-evc-component-type="RichTextContainer">
                     <p className="evc-text t-27">
-                      Abeokuta, Ogun State.
+                      {estate('alabata').shortLocation}
                     </p>
                   </div>
                 </div>
@@ -193,7 +194,7 @@ export function TheProvidenceMoniyaIbadan() {
             <div className="evc-qwe5yb">
               <div className="evc-1wdf8ow" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-136">
-                  Available
+                  {estate('alabata').status}
                 </p>
               </div>
             </div>
@@ -218,7 +219,7 @@ export function TheProvidenceMoniyaIbadan() {
               <div className="evc-90op3n">
                 <div className="evc-bdw341" data-evc-component-type="RichTextContainer">
                   <h3 className="evc-text t-137">
-                    Idera Farms City
+                    {estate('idera-farm-city').displayName}
                   </h3>
                 </div>
                 <div className="evc-1deommi">
@@ -227,7 +228,7 @@ export function TheProvidenceMoniyaIbadan() {
                   </div>
                   <div className="evc-1fmnckq" data-evc-component-type="RichTextContainer">
                     <p className="evc-text t-138">
-                      Ado Awaye, Iseyin, Oyo.
+                      {estate('idera-farm-city').shortLocation}
                     </p>
                   </div>
                 </div>
@@ -248,7 +249,7 @@ export function TheProvidenceMoniyaIbadan() {
             <div className="evc-163vqew">
               <div className="evc-2wg9fy" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-136">
-                  Available
+                  {estate('idera-farm-city').status}
                 </p>
               </div>
             </div>

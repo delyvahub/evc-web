@@ -1,3 +1,4 @@
+import { estate, tierAmount, tierKind } from '@/data/properties';
 export function N15MillionOutright() {
   return (
     <div className="evc-1r56g5">
@@ -25,26 +26,26 @@ export function N15MillionOutright() {
           <div className="evc-aealfl">
             <div className="evc-1m9ld6a" data-evc-component-type="RichTextContainer">
               <h5 className="evc-text t-153">
-                300SQM
+                {estate('riyadh-tech-city').pricingTiers![0]!.size}
               </h5>
             </div>
           </div>
           <div className="evc-1ay5aqc" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-166">
               <span className="evc-text t-167">
-                N1.5 Million
+                {tierAmount('riyadh-tech-city', 0, 'price')}
               </span>
               <br className="evc-text" />
-              {"Outright Payment"}
+              {tierKind('riyadh-tech-city', 0, 'price')}
             </h2>
           </div>
           <div className="evc-zbqj39" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-166">
               <span className="evc-text t-167">
-                N300K
+                {tierAmount('riyadh-tech-city', 0, 'deposit')}
               </span>
               <br className="evc-text" />
-              {"Initial Deposit"}
+              {tierKind('riyadh-tech-city', 0, 'deposit')}
             </h2>
           </div>
         </div>
@@ -54,27 +55,27 @@ export function N15MillionOutright() {
           <div className="evc-neh1ax" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-166">
               <span className="evc-text t-167">
-                N2.250 Million
+                {tierAmount('riyadh-tech-city', 1, 'price')}
               </span>
               <br className="evc-text" />
-              {"Outright Payment"}
+              {tierKind('riyadh-tech-city', 1, 'price')}
             </h2>
           </div>
           <div className="evc-irzpr7" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-166">
               <span className="evc-text t-167">
-                N500K
+                {tierAmount('riyadh-tech-city', 1, 'deposit')}
               </span>
               <span className="evc-text t-167">
                 <br className="evc-text" />
               </span>
-              {"Initial Deposit"}
+              {tierKind('riyadh-tech-city', 1, 'deposit')}
             </h2>
           </div>
           <div className="evc-gk3fvt">
             <div className="evc-vu9l90" data-evc-component-type="RichTextContainer">
               <h5 className="evc-text t-153">
-                450SQM
+                {estate('riyadh-tech-city').pricingTiers![1]!.size}
               </h5>
             </div>
           </div>
@@ -85,28 +86,28 @@ export function N15MillionOutright() {
           <div className="evc-120ttj6">
             <div className="evc-1wd7azs" data-evc-component-type="RichTextContainer">
               <h5 className="evc-text t-153">
-                600SQM
+                {estate('riyadh-tech-city').pricingTiers![2]!.size}
               </h5>
             </div>
           </div>
           <div className="evc-16ft0kw" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-166">
               <span className="evc-text t-167">
-                N3 Million
+                {tierAmount('riyadh-tech-city', 2, 'price')}
               </span>
               <span className="evc-text t-167">
                 <br className="evc-text" />
               </span>
-              {"Outright Payment"}
+              {tierKind('riyadh-tech-city', 2, 'price')}
             </h2>
           </div>
           <div className="evc-1nkovs3" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-166">
               <span className="evc-text t-167">
-                N1 Million
+                {tierAmount('riyadh-tech-city', 2, 'deposit')}
               </span>
               <br className="evc-text" />
-              {"Initial Deposit"}
+              {tierKind('riyadh-tech-city', 2, 'deposit')}
             </h2>
           </div>
         </div>

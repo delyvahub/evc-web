@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 export function COfOIn() {
   return (
     <div className="evc-5l7sbo">
@@ -5,21 +6,21 @@ export function COfOIn() {
         <div className="evc-mrbty0" data-border="true">
           <div className="evc-1vk60vl" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-198">
-              IN SQUARE METERS
+              {estate('idera-farm-city').paymentPlanGroups![0]!.label}
             </p>
           </div>
         </div>
         <div className="evc-xrpeg7" data-border="true">
           <div className="evc-801w6f" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-125">
-              {"500 SQM — ₦750,000"}
+              {estate('idera-farm-city').paymentPlanGroups![0]!.items[0]!}
               <br className="evc-text" />
-              {"1,000 SQM — ₦1,500,000"}
+              {estate('idera-farm-city').paymentPlanGroups![0]!.items[1]!}
               <br className="evc-text" />
-              {"3,000 SQM — ₦4,500,000"}
+              {estate('idera-farm-city').paymentPlanGroups![0]!.items[2]!}
             </p>
             <p className="evc-text t-125">
-              {"     1 Hectre — ₦11,250,000"}
+              {estate('idera-farm-city').paymentPlanGroups![0]!.items[3]!}
             </p>
             <p className="evc-text t-125">
               <br className="evc-text trailing-break" />
@@ -28,7 +29,7 @@ export function COfOIn() {
               <br className="evc-text trailing-break" />
             </p>
             <p className="evc-text t-305">
-              Initial Deposit of ₦300K
+              {estate('idera-farm-city').paymentPlanGroups![0]!.initialDeposit}
             </p>
           </div>
         </div>
@@ -37,21 +38,21 @@ export function COfOIn() {
         <div className="evc-7eg4tb" data-border="true">
           <div className="evc-pkv5qq" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-198">
-              IN ACRES
+              {estate('idera-farm-city').paymentPlanGroups![1]!.label}
             </p>
           </div>
         </div>
         <div className="evc-1xwbxti" data-border="true">
           <div className="evc-w6ehpj" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-125">
-              {"500 SQM — ₦4,500,000"}
+              {estate('idera-farm-city').paymentPlanGroups![1]!.items[0]!}
               <br className="evc-text" />
-              {"1,000 SQM — ₦9,000,000"}
+              {estate('idera-farm-city').paymentPlanGroups![1]!.items[1]!}
               <br className="evc-text" />
-              {"3,000 SQM — ₦27,000,000"}
+              {estate('idera-farm-city').paymentPlanGroups![1]!.items[2]!}
             </p>
             <p className="evc-text t-125">
-              {"     1 Hectre — ₦11,250,000"}
+              {estate('idera-farm-city').paymentPlanGroups![0]!.items[3]!}
             </p>
             <p className="evc-text t-125">
               <br className="evc-text trailing-break" />
@@ -60,7 +61,7 @@ export function COfOIn() {
               <br className="evc-text trailing-break" />
             </p>
             <p className="evc-text t-305">
-              Initial Deposit of ₦300K
+              {estate('idera-farm-city').paymentPlanGroups![0]!.initialDeposit}
             </p>
           </div>
         </div>
@@ -75,14 +76,14 @@ export function COfOIn() {
           <div className="ssr-variant hidden-lv3crn">
             <div className="evc-kz61mb" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-204">
-                C of O in View
+                {estate('idera-farm-city').titleDocument}
               </h2>
             </div>
           </div>
           <div className="ssr-variant hidden-1ldo03v hidden-h0olpm hidden-q5w1n">
             <div className="evc-kz61mb" data-evc-component-type="RichTextContainer">
               <h2 className="evc-text t-205">
-                C of O in View
+                {estate('idera-farm-city').titleDocument}
               </h2>
             </div>
           </div>

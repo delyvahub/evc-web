@@ -1,3 +1,4 @@
+import { MARKETPLACE_URL } from '@/data/site';
 import { getPropertiesBySlugs, type EstateProperty } from '@/data/properties';
 import { Slideshow } from '@/components/motion/Slideshow';
 import { estateBanners } from './EstateBanners';
@@ -55,7 +56,7 @@ export function EstatePage({ property }: { property: EstateProperty }) {
         <SiteLink className="estate-ghost" href="/book-inspection">
           Book Inspection
         </SiteLink>
-        <a className="estate-button" href="https://marketplace.evcng.com/shop" target="_blank" rel="noopener">
+        <a className="estate-button" href={MARKETPLACE_URL} target="_blank" rel="noopener">
           Purchase
         </a>
       </div>

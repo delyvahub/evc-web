@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 import { Reveal } from '@/components/motion/Reveal';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
@@ -17,7 +18,7 @@ export function RiyadhGolfCity() {
             </div>
             <div className="evc-1pnlz48" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-27">
-                Asa-Dam, Ilorin.
+                {estate('riyadh-golf-city').shortLocation}
               </p>
             </div>
           </div>
@@ -27,7 +28,7 @@ export function RiyadhGolfCity() {
             data-evc-component-type="RichTextContainer"
           >
             <h3 className="evc-text t-172">
-              Riyadh Golf City
+              {estate('riyadh-golf-city').name}
             </h3>
           </div>
           <SiteLink className="evc-1922iai evc-1e47nls" href="/riyadh-golf-city">
@@ -51,7 +52,7 @@ export function RiyadhGolfCity() {
             </div>
             <div className="evc-1hr7vn1" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-27">
-                Oke Oyi, Ilorin.
+                {estate('afonja-boulevard').location}.
               </p>
             </div>
           </div>
@@ -61,7 +62,7 @@ export function RiyadhGolfCity() {
             data-evc-component-type="RichTextContainer"
           >
             <h3 className="evc-text t-172">
-              Afonja Boulevard
+              {estate('afonja-boulevard').name}
             </h3>
           </div>
           <SiteLink className="evc-1pxsl34 evc-1e47nls" href="/">
@@ -85,7 +86,7 @@ export function RiyadhGolfCity() {
             </div>
             <div className="evc-6g7slj" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-27">
-                Ido, Ibadan.
+                {estate('vision-smart-city').location}.
               </p>
             </div>
           </div>
@@ -95,7 +96,7 @@ export function RiyadhGolfCity() {
             data-evc-component-type="RichTextContainer"
           >
             <h3 className="evc-text t-172">
-              Vision Smart City
+              {estate('vision-smart-city').name}
             </h3>
           </div>
           <SiteLink className="evc-yvscel evc-1e47nls" href="/">

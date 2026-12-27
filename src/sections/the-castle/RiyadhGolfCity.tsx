@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 
@@ -16,7 +17,7 @@ export function RiyadhGolfCity() {
             </div>
             <div className="evc-1p5capm" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-27">
-                Asa-Dam, Ilorin.
+                {estate('riyadh-golf-city').shortLocation}
               </p>
             </div>
           </div>
@@ -26,7 +27,7 @@ export function RiyadhGolfCity() {
             data-evc-component-type="RichTextContainer"
           >
             <h3 className="evc-text t-172">
-              Riyadh Golf City
+              {estate('riyadh-golf-city').name}
             </h3>
           </div>
           <SiteLink className="evc-14xiwxa evc-17h35s7" href="/riyadh-golf-city">
@@ -50,7 +51,7 @@ export function RiyadhGolfCity() {
             </div>
             <div className="evc-1i6cmyc" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-27">
-                Ido, Ibadan.
+                {estate('vision-smart-city').location}.
               </p>
             </div>
           </div>
@@ -60,7 +61,7 @@ export function RiyadhGolfCity() {
             data-evc-component-type="RichTextContainer"
           >
             <h3 className="evc-text t-172">
-              Vision Smart City
+              {estate('vision-smart-city').name}
             </h3>
           </div>
           <SiteLink className="evc-18gv21d evc-17h35s7" href="/">
@@ -84,7 +85,7 @@ export function RiyadhGolfCity() {
             </div>
             <div className="evc-fr1ank" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-27">
-                Oke Oyi, Ilorin.
+                {estate('afonja-boulevard').location}.
               </p>
             </div>
           </div>
@@ -94,7 +95,7 @@ export function RiyadhGolfCity() {
             data-evc-component-type="RichTextContainer"
           >
             <h3 className="evc-text t-172">
-              Afonja Boulevard
+              {estate('afonja-boulevard').name}
             </h3>
           </div>
           <SiteLink className="evc-14ws5s9 evc-17h35s7" href="/">

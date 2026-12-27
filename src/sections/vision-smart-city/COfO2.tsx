@@ -1,3 +1,5 @@
+import { MARKETPLACE_URL } from '@/data/site';
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 import { COfO } from './COfO';
@@ -42,7 +44,7 @@ export function COfO2() {
               </div>
             </div>
           </SiteLink>
-          <SiteLink className="evc-3ukc5s evc-9jk1nm" href="https://marketplace.evcng.com/shop" target="_blank">
+          <SiteLink className="evc-3ukc5s evc-9jk1nm" href={MARKETPLACE_URL} target="_blank">
             <div className="evc-mt94gp" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-116">
                 Purchase
@@ -116,14 +118,14 @@ export function COfO2() {
           <div className="ssr-variant hidden-1rjm8xe">
             <div className="evc-kf18hw" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-121">
-                The Vision Smart City is a project that aims to re-awaken the heritage and excellence that Ibadan is known for. Forged in the quieter neighborhood of Ido away from the bustling corridors of Ojo, Challenge and Iwo road; Vision smart City is a pure bliss to behold. With less than 30mins travel time to Ibadan Train station, commuters and Business Owners journeying to Lagos have just signed pact with ease and comfortability with Vision Smart City.VSC is a succor to anchor all fears and uncertainties that the Lagos Real Estate market portrays and thus a viable investment opportunity. The Developer, EVC whom have sold out successful serviced plots in the past across states is set to set a new record with this lovely Project of Heritage and Technology.
+                {estate('vision-smart-city').descriptionParagraphs[0]!}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-1vb9x0f hidden-17326pw hidden-1rs4xjl">
             <div className="evc-kf18hw" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-122">
-                The Vision Smart City is a project that aims to re-awaken the heritage and excellence that Ibadan is known for. Forged in the quieter neighborhood of Ido away from the bustling corridors of Ojo, Challenge and Iwo road; Vision smart City is a pure bliss to behold. With less than 30mins travel time to Ibadan Train station, commuters and Business Owners journeying to Lagos have just signed pact with ease and comfortability with Vision Smart City.VSC is a succor to anchor all fears and uncertainties that the Lagos Real Estate market portrays and thus a viable investment opportunity. The Developer, EVC whom have sold out successful serviced plots in the past across states is set to set a new record with this lovely Project of Heritage and Technology.
+                {estate('vision-smart-city').descriptionParagraphs[0]!}
               </p>
             </div>
           </div>
@@ -173,14 +175,14 @@ export function COfO2() {
           <div className="ssr-variant hidden-1rjm8xe">
             <div className="evc-1ju8ey1" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-129">
-                {"Aside being one of the largest Cities in West Africa today, Ibadan boast of close proximity to Lagos. Its also a strategic masterpiece in the South Western region of the Country and also an easy gateway to the North through it's Ogbomosho border to Ilorin."}
+                {estate('vision-smart-city').locationDescription[0]!}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-1vb9x0f hidden-17326pw hidden-1rs4xjl">
             <div className="evc-1ju8ey1" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-130">
-                {"Aside being one of the largest Cities in West Africa today, Ibadan boast of close proximity to Lagos. Its also a strategic masterpiece in the South Western region of the Country and also an easy gateway to the North through it's Ogbomosho border to Ilorin."}
+                {estate('vision-smart-city').locationDescription[0]!}
               </p>
             </div>
           </div>
@@ -208,42 +210,42 @@ export function COfO2() {
           <div className="ssr-variant hidden-1rjm8xe">
             <div className="evc-behvvg" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-131">
-                {"• Excellent Road Network"}
+                {`• ${estate('vision-smart-city').features[0]!}`}
                 <br className="evc-text" />
-                {"• Proximity to the Expressway"}
+                {`• ${estate('vision-smart-city').features[1]!}`}
                 <br className="evc-text" />
-                {"• Green Space (Gardens)"}
+                {`• ${estate('vision-smart-city').features[2]!}`}
                 <br className="evc-text" />
-                {"• Gate House"}
+                {`• ${estate('vision-smart-city').features[3]!}`}
                 <br className="evc-text" />
-                {"• 24-Hour Security"}
+                {`• ${estate('vision-smart-city').features[4]!}`}
                 <br className="evc-text" />
-                {"• Perimeter Fencing"}
+                {`• ${estate('vision-smart-city').features[5]!}`}
                 <br className="evc-text" />
-                {"• Power – Street Lights"}
+                {`• ${estate('vision-smart-city').features[6]!}`}
                 <br className="evc-text" />
-                {"• Efficient Drainage System"}
+                {`• ${estate('vision-smart-city').features[7]!}`}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-1vb9x0f hidden-17326pw hidden-1rs4xjl">
             <div className="evc-behvvg" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-132">
-                {"• Excellent Road Network"}
+                {`• ${estate('vision-smart-city').features[0]!}`}
                 <br className="evc-text" />
-                {"• Proximity to the Expressway"}
+                {`• ${estate('vision-smart-city').features[1]!}`}
                 <br className="evc-text" />
-                {"• Green Space (Gardens)"}
+                {`• ${estate('vision-smart-city').features[2]!}`}
                 <br className="evc-text" />
-                {"• Gate House"}
+                {`• ${estate('vision-smart-city').features[3]!}`}
                 <br className="evc-text" />
-                {"• 24-Hour Security"}
+                {`• ${estate('vision-smart-city').features[4]!}`}
                 <br className="evc-text" />
-                {"• Perimeter Fencing"}
+                {`• ${estate('vision-smart-city').features[5]!}`}
                 <br className="evc-text" />
-                {"• Power – Street Lights"}
+                {`• ${estate('vision-smart-city').features[6]!}`}
                 <br className="evc-text" />
-                {"• Efficient Drainage System"}
+                {`• ${estate('vision-smart-city').features[7]!}`}
               </p>
             </div>
           </div>
@@ -277,34 +279,34 @@ export function COfO2() {
           <div className="ssr-variant hidden-1rjm8xe">
             <div className="evc-1hgyq1" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-131">
-                {"• Free Provisional Survey (in client’s name)"}
+                {`• ${estate('vision-smart-city').documents![0]!}`}
                 <br className="evc-text" />
-                {"• Deed of Assignment"}
+                {`• ${estate('vision-smart-city').documents![1]!}`}
                 <br className="evc-text" />
-                {"• Contract of Sale of Land"}
+                {`• ${estate('vision-smart-city').documents![2]!}`}
                 <br className="evc-text" />
-                {"• Allocation Letter"}
+                {`• ${estate('vision-smart-city').documents![3]!}`}
                 <br className="evc-text" />
-                {"• Acknowledgment Letter"}
+                {`• ${estate('vision-smart-city').documents![4]!}`}
                 <br className="evc-text" />
-                {"• Payment Receipt"}
+                {`• ${estate('vision-smart-city').documents![5]!}`}
               </p>
             </div>
           </div>
           <div className="ssr-variant hidden-1vb9x0f hidden-17326pw hidden-1rs4xjl">
             <div className="evc-1hgyq1" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-132">
-                {"• Free Provisional Survey (in client’s name)"}
+                {`• ${estate('vision-smart-city').documents![0]!}`}
                 <br className="evc-text" />
-                {"• Deed of Assignment"}
+                {`• ${estate('vision-smart-city').documents![1]!}`}
                 <br className="evc-text" />
-                {"• Contract of Sale of Land"}
+                {`• ${estate('vision-smart-city').documents![2]!}`}
                 <br className="evc-text" />
-                {"• Allocation Letter"}
+                {`• ${estate('vision-smart-city').documents![3]!}`}
                 <br className="evc-text" />
-                {"• Acknowledgment Letter"}
+                {`• ${estate('vision-smart-city').documents![4]!}`}
                 <br className="evc-text" />
-                {"• Payment Receipt"}
+                {`• ${estate('vision-smart-city').documents![5]!}`}
               </p>
             </div>
           </div>
@@ -349,7 +351,7 @@ export function COfO2() {
               </div>
             </div>
           </SiteLink>
-          <SiteLink className="evc-n3ozr2 evc-9jk1nm" href="https://marketplace.evcng.com/shop" target="_blank">
+          <SiteLink className="evc-n3ozr2 evc-9jk1nm" href={MARKETPLACE_URL} target="_blank">
             <div className="evc-jmjr3t" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-116">
                 Purchase

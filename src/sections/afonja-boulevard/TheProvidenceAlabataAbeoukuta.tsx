@@ -1,3 +1,4 @@
+import { estate, trimDot } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 
@@ -15,7 +16,7 @@ export function TheProvidenceAlabataAbeoukuta() {
               <div className="evc-1pt8i7t">
                 <div className="evc-ew8wln" data-evc-component-type="RichTextContainer">
                   <h3 className="evc-text t-135">
-                    Capital Gardens
+                    {estate('capital-gardens').name}
                   </h3>
                 </div>
                 <div className="evc-1ke2fhn">
@@ -24,7 +25,7 @@ export function TheProvidenceAlabataAbeoukuta() {
                   </div>
                   <div className="evc-u7poac" data-evc-component-type="RichTextContainer">
                     <p className="evc-text t-27">
-                        Kuje, Abuja.
+                        {estate('capital-gardens').shortLocation}.
                       </p>
                   </div>
                 </div>
@@ -45,7 +46,7 @@ export function TheProvidenceAlabataAbeoukuta() {
             <div className="evc-12q6wew">
               <div className="evc-1azg1qo" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-136">
-                  Available
+                  {estate('capital-gardens').status}
                 </p>
               </div>
             </div>
@@ -63,7 +64,7 @@ export function TheProvidenceAlabataAbeoukuta() {
               <div className="evc-1pt8i7t">
                 <div className="evc-ew8wln" data-evc-component-type="RichTextContainer">
                   <h3 className="evc-text t-135">
-                    Grandville Estate
+                    {estate('grandville').name}
                   </h3>
                 </div>
                 <div className="evc-1ke2fhn">
@@ -72,7 +73,7 @@ export function TheProvidenceAlabataAbeoukuta() {
                   </div>
                   <div className="evc-u7poac" data-evc-component-type="RichTextContainer">
                     <p className="evc-text t-27">
-                        Idu, Abuja.
+                        {estate('grandville').shortLocation}.
                       </p>
                   </div>
                 </div>
@@ -93,7 +94,7 @@ export function TheProvidenceAlabataAbeoukuta() {
             <div className="evc-12q6wew">
               <div className="evc-1azg1qo" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-136">
-                  Available
+                  {estate('grandville').status}
                 </p>
               </div>
             </div>
@@ -122,7 +123,7 @@ export function TheProvidenceAlabataAbeoukuta() {
                   </div>
                   <div className="evc-u7poac" data-evc-component-type="RichTextContainer">
                     <p className="evc-text t-27">
-                      Abeokuta, Ogun State.
+                      {estate('alabata').shortLocation}
                     </p>
                   </div>
                 </div>
@@ -143,7 +144,7 @@ export function TheProvidenceAlabataAbeoukuta() {
             <div className="evc-12q6wew">
               <div className="evc-1azg1qo" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-136">
-                  Available
+                  {estate('alabata').status}
                 </p>
               </div>
             </div>
@@ -161,7 +162,7 @@ export function TheProvidenceAlabataAbeoukuta() {
               <div className="evc-rc363g">
                 <div className="evc-1f1bp1q" data-evc-component-type="RichTextContainer">
                   <h3 className="evc-text t-137">
-                    Broadway Residentials
+                    {estate('broadway-residentials').name}
                   </h3>
                 </div>
                 <div className="evc-1pbt3b5">
@@ -170,7 +171,7 @@ export function TheProvidenceAlabataAbeoukuta() {
                   </div>
                   <div className="evc-17ljdq8" data-evc-component-type="RichTextContainer">
                     <p className="evc-text t-138">
-                      Malete, Kwara State University
+                      {trimDot(estate('broadway-residentials').location)}
                     </p>
                   </div>
                 </div>
@@ -191,7 +192,7 @@ export function TheProvidenceAlabataAbeoukuta() {
             <div className="evc-1pc29l7">
               <div className="evc-1ottf30" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-136">
-                  Available
+                  {estate('broadway-residentials').status}
                 </p>
               </div>
             </div>
@@ -216,7 +217,7 @@ export function TheProvidenceAlabataAbeoukuta() {
               <div className="evc-1f28b2b">
                 <div className="evc-9xxcsg" data-evc-component-type="RichTextContainer">
                   <h3 className="evc-text t-137">
-                    Idera Farms City
+                    {estate('idera-farm-city').displayName}
                   </h3>
                 </div>
                 <div className="evc-bpqrzk">
@@ -225,7 +226,7 @@ export function TheProvidenceAlabataAbeoukuta() {
                   </div>
                   <div className="evc-1f1kfph" data-evc-component-type="RichTextContainer">
                     <p className="evc-text t-138">
-                      Ado Awaye, Iseyin, Oyo.
+                      {estate('idera-farm-city').shortLocation}
                     </p>
                   </div>
                 </div>
@@ -246,7 +247,7 @@ export function TheProvidenceAlabataAbeoukuta() {
             <div className="evc-s1c8nq">
               <div className="evc-po5hb2" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-136">
-                  Available
+                  {estate('idera-farm-city').status}
                 </p>
               </div>
             </div>

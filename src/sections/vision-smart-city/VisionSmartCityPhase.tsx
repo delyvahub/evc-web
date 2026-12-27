@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 
@@ -22,27 +23,27 @@ export function VisionSmartCityPhase() {
             <div className="ssr-variant hidden-1rjm8xe hidden-1rs4xjl">
               <div className="evc-138ym9b" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-348">
-                  Vision Smart City Phase 2
+                  {estate('vision-smart-city').displayName}
                 </h4>
               </div>
             </div>
             <div className="ssr-variant hidden-1vb9x0f hidden-17326pw hidden-1rs4xjl">
               <div className="evc-138ym9b" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-349">
-                  Vision Smart City Phase 2
+                  {estate('vision-smart-city').displayName}
                 </h4>
               </div>
             </div>
             <div className="ssr-variant hidden-1rjm8xe hidden-1vb9x0f hidden-17326pw">
               <div className="evc-138ym9b" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-350">
-                  Vision Smart City Phase 2
+                  {estate('vision-smart-city').displayName}
                 </h4>
               </div>
             </div>
             <div className="evc-rokr1z" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-107">
-                Ido, Ibadan.
+                {estate('vision-smart-city').location}.
               </p>
             </div>
           </div>
@@ -67,27 +68,27 @@ export function VisionSmartCityPhase() {
           <div className="ssr-variant hidden-1rjm8xe hidden-1rs4xjl">
             <div className="evc-ut4sm9" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-110">
-                ₦4,800,000
+                {estate('vision-smart-city').priceHighlight}
               </h4>
             </div>
           </div>
           <div className="ssr-variant hidden-1vb9x0f hidden-17326pw hidden-1rs4xjl">
             <div className="evc-ut4sm9" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-112">
-                ₦4,800,000
+                {estate('vision-smart-city').priceHighlight}
               </h4>
             </div>
           </div>
           <div className="ssr-variant hidden-1rjm8xe hidden-1vb9x0f hidden-17326pw">
             <div className="evc-ut4sm9" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-111">
-                ₦4,800,000
+                {estate('vision-smart-city').priceHighlight}
               </h4>
             </div>
           </div>
           <div className="evc-vheetm" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-351">
-              Per 600 SQM
+              {estate('vision-smart-city').priceUnit}
             </p>
           </div>
         </div>

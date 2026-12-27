@@ -1,3 +1,4 @@
+import { estate, trimDot } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { NestedLink } from '@/components/site/NestedLink';
 
@@ -12,18 +13,18 @@ export function IderaMeaningEasePeacePhone2() {
           <div className="evc-h6wxcb">
             <div className="evc-1ag0tyw t-64" data-evc-component-type="RichTextContainer">
               <h5 className="evc-text t-65">
-                Idera Farm City
+                {estate('idera-farm-city').name}
               </h5>
             </div>
           </div>
           <div className="evc-4xbe7d t-66" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-67">
-              {"“Idera,” meaning Ease, Peace & Relief, reflects our commitment to  building agricultural communities that offer ease of entry, peace of mind,  and long term financial relief through land appreciation and optional  agricultural earnings"}
+              {estate('idera-farm-city').cardSummary}
             </p>
           </div>
           <div className="evc-nmk3sj t-48" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-49">
-              Ado Awaye, Iseyin, Oyo State
+              {trimDot(estate('idera-farm-city').location)}
             </p>
           </div>
         </div>
@@ -38,7 +39,7 @@ export function IderaMeaningEasePeacePhone2() {
               </div>
               <div className="evc-1mtm7dv t-61" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-54">
-                  {"Available in Square Meters & Acres"}
+                  {estate('idera-farm-city').cardHighlights[1]!}
                 </p>
               </div>
             </div>
@@ -53,7 +54,7 @@ export function IderaMeaningEasePeacePhone2() {
               </div>
               <div className="evc-1mtm7dv t-61" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-54">
-                  Functional water source
+                  {estate('idera-farm-city').cardHighlights[2]!}
                 </p>
               </div>
             </div>
@@ -68,7 +69,7 @@ export function IderaMeaningEasePeacePhone2() {
               </div>
               <div className="evc-1mtm7dv t-61" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-54">
-                  Solar-powered street lights
+                  {estate('idera-farm-city').cardHighlights[3]!}
                 </p>
               </div>
             </div>

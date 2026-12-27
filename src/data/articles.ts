@@ -1,3 +1,4 @@
+import { estate } from './properties';
 export interface Article {
   slug: string;
   title: string;
@@ -9,6 +10,14 @@ export interface Article {
 }
 
 /** Guides written for buyers. General information only, not legal or financial advice. */
+/** Read from the Capital Gardens price list, so the example follows any price change. */
+function workedExample() {
+  const listed = Number(estate('capital-gardens').paymentPlanGroups![0]!.items[0]!.split('₦')[1]!.replace(/,/g, ''));
+  const naira = (value: number) => `₦${Math.round(value).toLocaleString('en-NG')}`;
+  const deposit = listed * 0.3;
+  return `A 300 square metre plot at Capital Gardens is listed at ${naira(listed)}. On the plan, the 30% deposit is ${naira(deposit)} and the balance of ${naira(listed - deposit)} is paid over three months. Prices are as at December 2026 and subject to confirmation.`;
+}
+
 export const ARTICLES: Article[] = [
   {
     slug: 'land-title-documents',
@@ -110,12 +119,12 @@ export const ARTICLES: Article[] = [
   {
     slug: 'outright-or-instalment',
     title: 'Outright or instalment? Work out the real cost first',
-    summary: 'A discount is worth having only if paying early does not leave you stretched.',
+    summary: 'Paying all at once is only a good idea if it does not leave you stretched.',
     topic: 'Money',
     image: '/images/estates/grandville/semi.jpg',
     minutes: 2,
     sections: [
-      { heading: 'A worked example', paragraphs: ['A 300 square metre plot at Capital Gardens is listed at ₦4,050,000. Paid outright with 5% off, it is ₦3,847,500, a difference of ₦202,500. On the plan, the 30% deposit is ₦1,215,000 and the balance of ₦2,835,000 is paid over three months. Prices are as at December 2026 and subject to confirmation.'] },
+      { heading: 'A worked example', paragraphs: [workedExample()] },
       {
         heading: 'Before you choose',
         paragraphs: ['Answer these honestly.'],

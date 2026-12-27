@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 import { galleryOf } from '@/data/properties';
 import { Slideshow } from '@/components/motion/Slideshow';
 import { CoverImage } from '@/components/site/Img';
@@ -26,20 +27,20 @@ export function COfO3() {
               <div className="ssr-variant hidden-auq9s0">
                 <div className="evc-zanzrw" data-evc-component-type="RichTextContainer">
                   <h4 className="evc-text t-183">
-                    Broadway Residentials
+                    {estate('broadway-residentials').name}
                   </h4>
                 </div>
               </div>
               <div className="ssr-variant hidden-1nqb9nv hidden-ks9wof hidden-az4c1j">
                 <div className="evc-zanzrw" data-evc-component-type="RichTextContainer">
                   <h4 className="evc-text t-184">
-                    Broadway Residentials
+                    {estate('broadway-residentials').name}
                   </h4>
                 </div>
               </div>
               <div className="evc-ncj6cf" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-107">
-                  Malete, Kwara State University.
+                  {estate('broadway-residentials').location}
                 </p>
               </div>
             </div>
@@ -54,7 +55,7 @@ export function COfO3() {
               <div className="evc-xt0v9g">
                 <div className="evc-6azciu" data-evc-component-type="RichTextContainer">
                   <p className="evc-text t-109">
-                    Available
+                    {estate('broadway-residentials').status}
                   </p>
                 </div>
               </div>
@@ -64,27 +65,27 @@ export function COfO3() {
             <div className="ssr-variant hidden-1nqb9nv hidden-auq9s0">
               <div className="evc-10e5gpm" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-185">
-                  ₦25,000,000
+                  {estate('broadway-residentials').priceHighlight}
                 </h4>
               </div>
             </div>
             <div className="ssr-variant hidden-ks9wof hidden-az4c1j hidden-auq9s0">
               <div className="evc-10e5gpm" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-186">
-                  ₦25,000,000
+                  {estate('broadway-residentials').priceHighlight}
                 </h4>
               </div>
             </div>
             <div className="ssr-variant hidden-1nqb9nv hidden-ks9wof hidden-az4c1j">
               <div className="evc-10e5gpm" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-187">
-                  ₦25,000,000
+                  {estate('broadway-residentials').priceHighlight}
                 </h4>
               </div>
             </div>
             <div className="evc-1m109rf" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-188">
-                {"Room & Parlor Studio Apartment"}
+                {estate('broadway-residentials').priceUnit}
               </p>
             </div>
           </div>

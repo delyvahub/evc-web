@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 import { BuildStages } from '@/components/editorial/BuildStages';
 import { EditorialFrame } from '@/components/editorial/EditorialFrame';
 import { Img } from '@/components/site/Img';
@@ -13,9 +14,9 @@ export const metadata = pageMetadata({
 });
 
 const HOMES = [
-  { name: 'Semi-detached home', place: 'Grandville Estate, Idu', image: '/images/estates/grandville/semi.jpg', href: '/grandville' },
-  { name: 'Estate homes', place: 'Capital Gardens, Kuje', image: '/images/estates/capital-gardens/homes.jpg', href: '/capital-gardens' },
-  { name: 'Detached home', place: 'Grandville Estate, Idu', image: '/images/estates/grandville/detached.jpg', href: '/grandville' }
+  { name: 'Semi-detached home', place: `${estate('grandville').name}, Idu`, image: '/images/estates/grandville/semi.jpg', href: '/grandville' },
+  { name: 'Estate homes', place: `${estate('capital-gardens').name}, Kuje`, image: '/images/estates/capital-gardens/homes.jpg', href: '/capital-gardens' },
+  { name: 'Detached home', place: `${estate('grandville').name}, Idu`, image: '/images/estates/grandville/detached.jpg', href: '/grandville' }
 ];
 
 export default function BuildProjectsPage() {

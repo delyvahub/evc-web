@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 
@@ -22,27 +23,27 @@ export function TheProvidenceAlabataAbeokuta() {
             <div className="ssr-variant hidden-ni5x61 hidden-k8mgvt">
               <div className="evc-1uthoe5" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-139">
-                  The Providence - Alabata, Abeokuta
+                  {estate('alabata').displayName}
                 </h4>
               </div>
             </div>
             <div className="ssr-variant hidden-28hnnd hidden-1ki8ahe hidden-k8mgvt">
               <div className="evc-1uthoe5" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-140">
-                  The Providence - Alabata, Abeokuta
+                  {estate('alabata').displayName}
                 </h4>
               </div>
             </div>
             <div className="ssr-variant hidden-ni5x61 hidden-28hnnd hidden-1ki8ahe">
               <div className="evc-1uthoe5" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-141">
-                  The Providence - Alabata, Abeokuta
+                  {estate('alabata').displayName}
                 </h4>
               </div>
             </div>
             <div className="evc-6ddpa9" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-107">
-                Alabata, Abeokuta
+                {estate('alabata').location}
               </p>
             </div>
           </div>
@@ -57,7 +58,7 @@ export function TheProvidenceAlabataAbeokuta() {
             <div className="evc-10xgn">
               <div className="evc-10rq3al" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-109">
-                  Available
+                  {estate('alabata').status}
                 </p>
               </div>
             </div>
@@ -67,27 +68,27 @@ export function TheProvidenceAlabataAbeokuta() {
           <div className="ssr-variant hidden-ni5x61 hidden-k8mgvt">
             <div className="evc-h2ond5" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-110">
-                ₦1,500,000
+                {estate('alabata').priceHighlight}
               </h4>
             </div>
           </div>
           <div className="ssr-variant hidden-28hnnd hidden-1ki8ahe hidden-k8mgvt">
             <div className="evc-h2ond5" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-111">
-                ₦1,500,000
+                {estate('alabata').priceHighlight}
               </h4>
             </div>
           </div>
           <div className="ssr-variant hidden-ni5x61 hidden-28hnnd hidden-1ki8ahe">
             <div className="evc-h2ond5" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-112">
-                ₦1,500,000
+                {estate('alabata').priceHighlight}
               </h4>
             </div>
           </div>
           <div className="evc-1mlqzgk" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-142">
-              Per 500 SQM
+              {estate('alabata').priceUnit}
             </p>
           </div>
         </div>

@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 
@@ -22,27 +23,27 @@ export function EdenCrest() {
             <div className="ssr-variant hidden-1kouaeg hidden-10glwj1">
               <div className="evc-1k1848w" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-255">
-                  Eden Crest
+                  {estate('eden-crest').name}
                 </h4>
               </div>
             </div>
             <div className="ssr-variant hidden-87mgv3 hidden-1c8ej37 hidden-10glwj1">
               <div className="evc-1k1848w" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-256">
-                  Eden Crest
+                  {estate('eden-crest').name}
                 </h4>
               </div>
             </div>
             <div className="ssr-variant hidden-87mgv3 hidden-1kouaeg hidden-1c8ej37">
               <div className="evc-1k1848w" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-257">
-                  Eden Crest
+                  {estate('eden-crest').name}
                 </h4>
               </div>
             </div>
             <div className="evc-1tjdxcl" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-107">
-                Off Agbowa Ikosi, Ikorodu
+                {estate('eden-crest').location}
               </p>
             </div>
           </div>
@@ -57,7 +58,7 @@ export function EdenCrest() {
             <div className="evc-1ynmd9n">
               <div className="evc-uilqzy" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-109">
-                  Available
+                  {estate('eden-crest').status}
                 </p>
               </div>
             </div>
@@ -67,27 +68,27 @@ export function EdenCrest() {
           <div className="ssr-variant hidden-1kouaeg hidden-10glwj1">
             <div className="evc-1kwcers" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-185">
-                ₦4,800,000
+                {estate('eden-crest').priceHighlight}
               </h4>
             </div>
           </div>
           <div className="ssr-variant hidden-87mgv3 hidden-1c8ej37 hidden-10glwj1">
             <div className="evc-1kwcers" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-186">
-                ₦4,800,000
+                {estate('eden-crest').priceHighlight}
               </h4>
             </div>
           </div>
           <div className="ssr-variant hidden-87mgv3 hidden-1kouaeg hidden-1c8ej37">
             <div className="evc-1kwcers" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-187">
-                ₦4,800,000
+                {estate('eden-crest').priceHighlight}
               </h4>
             </div>
           </div>
           <div className="evc-1g2wbqj" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-258">
-              Per 500 SQM
+              {estate('eden-crest').priceUnit}
             </p>
           </div>
         </div>

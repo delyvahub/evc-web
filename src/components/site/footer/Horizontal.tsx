@@ -1,3 +1,4 @@
+import { MARKETPLACE_URL, OFFICES, CONTACT_CHANNELS } from '@/data/site';
 import { HoverGroup, HoverPart } from '@/components/motion/Hover';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
@@ -70,7 +71,7 @@ export function Horizontal() {
           </div>
           <div className="evc-8t5xj3 t-389" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-390">
-              <SiteLink className="evc-text evc-styles-preset-zyszi5" href="https://marketplace.evcng.com/shop">
+              <SiteLink className="evc-text evc-styles-preset-zyszi5" href={MARKETPLACE_URL}>
                 Marketplace
               </SiteLink>
             </p>
@@ -106,13 +107,13 @@ export function Horizontal() {
               </span>
             </p>
             <p className="evc-text t-395">
-              {"Plot 7A, Adelodun Road, "}
+              {OFFICES.ilorin.lines[0]}
             </p>
             <p className="evc-text t-396">
-              {"Bodunde Street Flower "}
+              {OFFICES.ilorin.lines[1]}
             </p>
             <p className="evc-text t-397">
-              Garden G.R.A, Ilorin.
+              {OFFICES.ilorin.lines[2]}
             </p>
           </div>
           <div className="evc-14ykjov t-392" data-evc-component-type="RichTextContainer">
@@ -123,13 +124,13 @@ export function Horizontal() {
               </span>
             </p>
             <p className="evc-text t-399">
-              Plot 11, Oluyoro Avenue,
+              {OFFICES.ibadan.lines[0]}
             </p>
             <p className="evc-text t-400">
-              {"Off Awolowo Rd, Bodija, "}
+              {OFFICES.ibadan.lines[1]}
             </p>
             <p className="evc-text t-401">
-              Ibadan, Oyo State.
+              {OFFICES.ibadan.lines[2]}
             </p>
           </div>
         </div>
@@ -142,7 +143,7 @@ export function Horizontal() {
               hover={{ backgroundColor: 'var(--token-6e40a443-9743-4a25-8e74-fd3e37f6c050, rgb(23, 23, 27))' }}
               as="a"
               style={{ backgroundColor: 'var(--token-3d0d0197-a63b-438c-8804-4e2f1bd1c4b5, rgb(245, 127, 37))', width: '100%', borderRadius: '14px' }}
-              href="mailto:contact@evcng.com"
+              href={CONTACT_CHANNELS.emailHref}
               target="_blank"
             >
               <HoverPart className="evc-6sejs3" hover={{ opacity: 1 }} style={{ opacity: 0.5 }}>
@@ -155,7 +156,7 @@ export function Horizontal() {
               </div>
               <div className="evc-1mtrjl2 t-404" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-405">
-                  contact@evcng.com
+                  {CONTACT_CHANNELS.email}
                 </p>
               </div>
             </HoverGroup>
@@ -166,7 +167,7 @@ export function Horizontal() {
               hover={{ backgroundColor: 'var(--token-6e40a443-9743-4a25-8e74-fd3e37f6c050, rgb(23, 23, 27))' }}
               as="a"
               style={{ backgroundColor: 'var(--token-3d0d0197-a63b-438c-8804-4e2f1bd1c4b5, rgb(245, 127, 37))', width: '100%', borderRadius: '14px' }}
-              href="tel:+2347082938870"
+              href={CONTACT_CHANNELS.phoneHref}
               target="_blank"
             >
               <HoverPart className="evc-6sejs3" hover={{ opacity: 1 }} style={{ opacity: 0.5 }}>

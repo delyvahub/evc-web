@@ -1,3 +1,4 @@
+import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 
@@ -22,27 +23,27 @@ export function TheProvidenceMoniyaIbadan() {
             <div className="ssr-variant hidden-azke1s hidden-bdd1pn">
               <div className="evc-fgej8z" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-139">
-                  The Providence - Moniya, Ibadan
+                  {estate('moniya').name}
                 </h4>
               </div>
             </div>
             <div className="ssr-variant hidden-1df5za8 hidden-1ibz9wx hidden-bdd1pn">
               <div className="evc-fgej8z" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-140">
-                  The Providence - Moniya, Ibadan
+                  {estate('moniya').name}
                 </h4>
               </div>
             </div>
             <div className="ssr-variant hidden-azke1s hidden-1df5za8 hidden-1ibz9wx">
               <div className="evc-fgej8z" data-evc-component-type="RichTextContainer">
                 <h4 className="evc-text t-141">
-                  The Providence - Moniya, Ibadan
+                  {estate('moniya').name}
                 </h4>
               </div>
             </div>
             <div className="evc-1uw0yca" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-107">
-                Moniya, Ibadan
+                {estate('moniya').location}
               </p>
             </div>
           </div>
@@ -57,7 +58,7 @@ export function TheProvidenceMoniyaIbadan() {
             <div className="evc-15j5ofx">
               <div className="evc-1tpzmyo" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-109">
-                  Available
+                  {estate('moniya').status}
                 </p>
               </div>
             </div>
@@ -67,27 +68,27 @@ export function TheProvidenceMoniyaIbadan() {
           <div className="ssr-variant hidden-azke1s hidden-bdd1pn">
             <div className="evc-r4u7ko" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-185">
-                ₦4,800,000
+                {estate('moniya').priceHighlight}
               </h4>
             </div>
           </div>
           <div className="ssr-variant hidden-1df5za8 hidden-1ibz9wx hidden-bdd1pn">
             <div className="evc-r4u7ko" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-186">
-                ₦4,800,000
+                {estate('moniya').priceHighlight}
               </h4>
             </div>
           </div>
           <div className="ssr-variant hidden-azke1s hidden-1df5za8 hidden-1ibz9wx">
             <div className="evc-r4u7ko" data-evc-component-type="RichTextContainer">
               <h4 className="evc-text t-187">
-                ₦4,800,000
+                {estate('moniya').priceHighlight}
               </h4>
             </div>
           </div>
           <div className="evc-1i2cy26" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-142">
-              Per 600 SQM
+              {estate('moniya').priceUnit}
             </p>
           </div>
         </div>

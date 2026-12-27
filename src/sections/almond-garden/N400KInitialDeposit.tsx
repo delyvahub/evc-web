@@ -1,3 +1,4 @@
+import { estate, tierAmount, tierKind } from '@/data/properties';
 export function N400KInitialDeposit() {
   return (
     <div className="evc-1fpjiu9">
@@ -14,26 +15,26 @@ export function N400KInitialDeposit() {
           <div className="evc-xe59o">
             <div className="evc-2dsfgw" data-evc-component-type="RichTextContainer">
               <h5 className="evc-text t-153">
-                150SQM
+                {estate('almond-garden').pricingTiers![0]!.size}
               </h5>
             </div>
           </div>
           <div className="evc-1suradc" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-154">
               <span className="evc-text t-155">
-                N400K
+                {tierAmount('almond-garden', 0, 'price')}
               </span>
               <br className="evc-text" />
-              {"Initial Deposit"}
+              {tierKind('almond-garden', 0, 'price')}
             </h2>
           </div>
           <div className="evc-hl7pkz" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-154">
               <span className="evc-text t-155">
-                N100K
+                {tierAmount('almond-garden', 0, 'deposit')}
               </span>
               <br className="evc-text" />
-              {"Initial Deposit"}
+              {tierKind('almond-garden', 0, 'deposit')}
             </h2>
           </div>
         </div>
@@ -43,25 +44,25 @@ export function N400KInitialDeposit() {
           <div className="evc-69boz9" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-154">
               <span className="evc-text t-155">
-                N800K
+                {tierAmount('almond-garden', 1, 'price')}
               </span>
               <br className="evc-text" />
-              {"Outright Payment"}
+              {tierKind('almond-garden', 1, 'price')}
             </h2>
           </div>
           <div className="evc-nzjphq" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-154">
               <span className="evc-text t-155">
-                N150K
+                {tierAmount('almond-garden', 1, 'deposit')}
               </span>
               <br className="evc-text" />
-              {"Initial Deposit"}
+              {tierKind('almond-garden', 1, 'deposit')}
             </h2>
           </div>
           <div className="evc-16asq92">
             <div className="evc-wbrt0" data-evc-component-type="RichTextContainer">
               <h5 className="evc-text t-153">
-                150SQM
+                {estate('almond-garden').pricingTiers![1]!.size}
               </h5>
             </div>
           </div>
@@ -72,26 +73,26 @@ export function N400KInitialDeposit() {
           <div className="evc-bi99b0">
             <div className="evc-yts0an" data-evc-component-type="RichTextContainer">
               <h5 className="evc-text t-153">
-                150SQM
+                {estate('almond-garden').pricingTiers![2]!.size}
               </h5>
             </div>
           </div>
           <div className="evc-ii47sg" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-154">
               <span className="evc-text t-155">
-                N1.5M
+                {tierAmount('almond-garden', 2, 'price')}
               </span>
               <br className="evc-text" />
-              {"Outright Payment"}
+              {tierKind('almond-garden', 2, 'price')}
             </h2>
           </div>
           <div className="evc-1r9pvi7" data-evc-component-type="RichTextContainer">
             <h2 className="evc-text t-154">
               <span className="evc-text t-155">
-                N200K
+                {tierAmount('almond-garden', 2, 'deposit')}
               </span>
               <br className="evc-text" />
-              {"Initial Deposit"}
+              {tierKind('almond-garden', 2, 'deposit')}
             </h2>
           </div>
         </div>

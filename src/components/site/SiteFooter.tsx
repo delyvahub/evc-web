@@ -4,7 +4,7 @@ import { SiteLink } from './SiteLink';
 
 const SOCIALS = [
   ['Instagram','https://www.instagram.com/evc_ng/'],
-  ['X','https://x.com/evcnigeria'],
+  ['X','https://x.com/evc_ng'],
   ['LinkedIn','https://www.linkedin.com/company/evc-nigeria/'],
   ['YouTube','https://www.youtube.com/@evcnigeria'],
   ['Facebook','https://www.facebook.com/evcnigeria'],

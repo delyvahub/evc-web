@@ -1,5 +1,8 @@
 import { EditorialFrame } from '@/components/editorial/EditorialFrame';
+import { InspectionWalk } from '@/components/editorial/InspectionWalk';
+import { PayChecklist } from '@/components/editorial/PayChecklist';
 import { PlotLedger } from '@/components/editorial/PlotLedger';
+import { TitleExplorer } from '@/components/editorial/TitleExplorer';
 import { Img } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
 import { pageMetadata } from '@/lib/metadata';
@@ -9,22 +12,6 @@ export const metadata = pageMetadata({
   title: 'Invest in land in Nigeria | EVC',
   description: 'Compare EVC estates by price, location and title, and learn what to check before you pay for land.'
 });
-
-const STEPS = [
-  ['Shortlist', 'Pick two or three estates that fit your budget and the reason you are buying: to build, to farm or to hold.'],
-  ['Inspect', 'Walk the land, or send someone you trust. Confirm the plot you are being offered.'],
-  ['Verify', 'Ask for the title document and check it with the authority that issued it, with your own lawyer.'],
-  ['Pay the company', 'Pay only into an account in EVC’s name, never to a person, and keep every receipt.'],
-  ['Collect your papers', 'Follow up until your allocation and transfer documents are in your hands.']
-];
-
-const TITLES = [
-  ['Certificate of Occupancy (C of O)', 'Issued by the state Governor, or the Minister in the FCT. It records a statutory right to occupy for a stated term.'],
-  ['C of O in view', 'The certificate has not been issued yet. Ask what stage the application is at and see proof of it.'],
-  ['Right of Occupancy (R of O)', 'The grant that comes before a certificate. In the FCT, ask whether an Area Council grant has been regularised.'],
-  ['Registered survey', 'A plan by a licensed surveyor showing exactly where the land is. It identifies the land; it does not prove ownership by itself.'],
-  ['Deed of assignment', 'The document that transfers the seller’s interest to you. Register it and obtain the required consent.']
-];
 
 export default function InvestmentPage() {
   return (
@@ -53,32 +40,21 @@ export default function InvestmentPage() {
 
         <section className="ed-section">
           <h2>Five steps, in this order</h2>
-          <ol className="ed-path">
-            {STEPS.map(([name, text]) => (
-              <li key={name}>
-                <h3>{name}</h3>
-                <p>{text}</p>
-              </li>
-            ))}
-          </ol>
+          <InspectionWalk />
         </section>
 
-        <section className="ed-section ed-split">
-          <div>
-            <h2>Read the title before the price</h2>
-            <p className="ed-lead">The words on a land listing mean different things. This is general guidance, not legal advice.</p>
-            <SiteLink className="ed-more" href="/evc-blog/land-title-documents">
-              Read the full guide
-            </SiteLink>
-          </div>
-          <div className="ed-terms">
-            {TITLES.map(([name, text]) => (
-              <details key={name} open={name === TITLES[0]![0]}>
-                <summary>{name}</summary>
-                <p>{text}</p>
-              </details>
-            ))}
-          </div>
+        <section className="ed-section">
+          <h2>Read the title before the price</h2>
+          <p className="ed-lead">The words on a land listing mean different things. This is general guidance, not legal advice.</p>
+          <TitleExplorer />
+          <SiteLink className="ed-more" href="/evc-blog/land-title-documents">
+            Read the full guide
+          </SiteLink>
+        </section>
+
+        <section className="ed-section">
+          <h2>Before you pay, tick these</h2>
+          <PayChecklist />
         </section>
 
         <section className="ed-close">

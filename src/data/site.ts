@@ -7,9 +7,6 @@ export interface NavLinkItem {
 
 export const MARKETPLACE_URL = 'https://marketplace.evcng.com/shop';
 
-/** The hub that opens every EVC platform. */
-export const ECOSYSTEM_URL = 'https://ecosystem.evcng.com';
-
 export const SITE_META = {
   name: 'Experience Vision Creations',
   shortName: 'EVC',

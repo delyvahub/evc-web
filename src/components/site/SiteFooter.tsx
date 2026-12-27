@@ -1,4 +1,4 @@
-import { ECOSYSTEM_URL, MARKETPLACE_URL, officeAddress, OFFICES, CONTACT_CHANNELS } from '@/data/site';
+import { MARKETPLACE_URL, officeAddress, OFFICES, CONTACT_CHANNELS } from '@/data/site';
 import { NewsletterForm } from './NewsletterForm';
 import { SiteLink } from './SiteLink';
 
@@ -47,7 +47,6 @@ export function SiteFooter(_props: { layout: 'desktop' | 'tablet' | 'phone' }) {
           <ul>
             <li><SiteLink href="/why-us">Why EVC</SiteLink></li>
             <li><SiteLink href={MARKETPLACE_URL}>Marketplace</SiteLink></li>
-            <li><SiteLink href={ECOSYSTEM_URL}>EVC Ecosystem</SiteLink></li>
             <li><SiteLink href="/evc-blog">Blog</SiteLink></li>
             <li><SiteLink href="/book-inspection">Book Inspection</SiteLink></li>
           </ul>

@@ -1,0 +1,26 @@
+.offer-bar { position: relative; z-index: 20; display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 44px; background: #0a1a46; color: #fff; font: 600 14px/1.3 Inter, system-ui, sans-serif; }
+.offer-bar-link { display: flex; align-items: center; gap: 10px; min-height: 44px; color: inherit; text-decoration: none; white-space: nowrap; }
+.offer-bar-tag { padding: 3px 9px; border-radius: 6px; background: #f58220; color: #14100c; font-weight: 800; }
+.offer-bar-more { text-decoration: underline; text-underline-offset: 3px; }
+.offer-bar button { position: absolute; right: 0; top: 0; width: 44px; height: 44px; border: 0; background: none; color: inherit; font-size: 22px; cursor: pointer; }
+@media (max-width: 809.98px) {
+  .offer-bar { position: fixed; inset: 0 0 auto; z-index: 60; font-size: 13px; padding: 0 44px 0 8px; }
+  .offer-bar-wide { display: none; }
+  html[data-offer] .site-nav:not(.is-open) { margin-top: 44px; }
+  html[data-offer] :is(.ed-hero, .ed-article-head, .estate, .legal, .rj, .desk) { padding-top: 156px !important; }
+}
+html #main.offer { box-sizing: border-box; max-width: 1040px; margin: 0 auto; padding: 32px 20px 80px; font-family: Inter, system-ui, sans-serif; color: #222; }
+html[data-theme="dark"] #main.offer { color: #ece3d4; }
+.offer :is(h1, h2, p, a, li) { color: inherit; }
+html .offer h1 { font-size: clamp(30px, 4vw, 44px); line-height: 1.1; margin: 0 0 8px; }
+html .offer h2 { font-size: 19px; margin: 28px 0 0; }
+html .offer p { margin: 4px 0; }
+html .offer-home { display: inline-block; margin-bottom: 24px; color: inherit; }
+.offer-grid { display: grid; grid-template-columns: minmax(0, 480px) minmax(0, 1fr); gap: 48px; align-items: start; }
+.offer-grid img { width: 100%; height: auto; border-radius: 16px; }
+html .offer ul { list-style: none; margin: 8px 0 0; padding: 0; }
+.offer li { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-top: 1px solid rgba(128, 128, 128, 0.3); }
+.offer s { opacity: 0.6; margin-right: 8px; }
+.offer-place { opacity: 0.75; font-size: 14px; }
+html .offer a.offer-cta { display: inline-block; margin: 28px 0 8px; padding: 14px 24px; border-radius: 999px; background: #f58220; color: #14100c; font-weight: 800; text-decoration: none; }
+@media (max-width: 860px) { .offer-grid { grid-template-columns: 1fr; gap: 24px; } }

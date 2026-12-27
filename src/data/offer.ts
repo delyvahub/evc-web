@@ -1,11 +1,27 @@
-/** The December 2026 offer. The bar and the offer details switch off by themselves after `endsAt`. */
-export const OFFER = {
-  endsAt: '2026-12-30T23:59:59+01:00',
-  until: '30 December 2026',
-  estates: [
-    { name: 'The Providence, Moniya', place: 'Moniya, Ibadan', plots: [['300 SQM', '₦2.4M', '₦2.16M'], ['450 SQM', '₦3.6M', '₦3.24M']] },
-    { name: 'Afonja Boulevard', place: 'Oke Oyi, Kwara', plots: [['300 SQM', '₦1.8M', '₦1.62M'], ['500 SQM', '₦3M', '₦2.7M']] },
-    { name: 'Broadway Residentials', place: 'Malete, Kwara', plots: [['2 bedroom', '₦45M', '₦40.5M'], ['Room and parlour', '₦25M', '₦22.5M']] }
-  ]
-};
-export const offerLive = () => Date.now() <= Date.parse(OFFER.endsAt);
+import { useEffect, useState } from 'react';
+import { MARKETPLACE_URL } from '@/data/site';
+
+/** The running discount, as set in the marketplace admin console. */
+export interface Offer {
+  code: string;
+  percent: number;
+  endsAt: string | null;
+  plots: { estate: string; size: string; was: number; now: number }[];
+}
+
+/** undefined while loading, null when nothing is running. */
+export function useOffer() {
+  const [offer, setOffer] = useState<Offer | null | undefined>(undefined);
+  useEffect(() => {
+    fetch(new URL('/api/offer', MARKETPLACE_URL))
+      .then((res) => res.json())
+      .then((data) => setOffer(data.offer ?? null))
+      .catch(() => setOffer(null));
+  }, []);
+  return offer;
+}
+
+export const offerUntil = (offer: Offer) =>
+  offer.endsAt
+    ? new Date(offer.endsAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Africa/Lagos' })
+    : null;

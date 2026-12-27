@@ -410,7 +410,7 @@ export const PROPERTIES: EstateProperty[] = [
     paymentPlanGroups: [
       {
         label: 'IN SQUARE METERS',
-        items: ['150 SQM — ₦750,000', '300 SQM — ₦1,500,000', '500 SQM — ₦2,500,000'],
+        items: ['150 SQM — ₦750,000', '300 SQM — ₦1,800,000', '500 SQM — ₦3,000,000'],
         initialDeposit: 'Initial Deposit of ₦200K'
       },
       {

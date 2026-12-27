@@ -8,7 +8,7 @@ export function EVCMarksFourthAnniversaryWide() {
       <div className="evc-9zs4da">
         <div className="evc-14msenh">
           <div className="evc-kgz9ag">
-            <CoverImage src="/images/estates/capital-gardens/gate-house.jpg" width={500} height={281} />
+            <CoverImage src="/images/press-businessday.png" width={4027} height={687} fit="contain" />
           </div>
           <div className="evc-ypkktk">
             <div className="evc-1wprsjv" data-evc-component-type="RichTextContainer">

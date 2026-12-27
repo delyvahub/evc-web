@@ -57,3 +57,6 @@ html[data-theme="dark"] #main img[src*="2oqMeB0pv6HtJVCpaOtX0ZdWq0"] { filter: b
 
 /* The black back arrow on project pages turns light on dark. */
 html[data-theme="dark"] #main img[alt="Black Arrow Icon"] { filter: invert(1) !important; }
+
+/* The Guardian masthead is black; show it white on the dark theme. */
+html[data-theme="dark"] #main img[src*="muiJ09qW6MPVwhdBWtKvIdvdWs"] { filter: brightness(0) invert(1) !important; }

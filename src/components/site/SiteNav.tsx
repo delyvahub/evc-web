@@ -18,7 +18,7 @@ const LINKS = [
   { label: 'Marketplace', href: MARKETPLACE, box: 'evc-847urg', text: 'evc-1qsfgs0' },
   { label: 'Blog', href: '/evc-blog', box: 'evc-56j96a', text: 'evc-uq6smm' },
   { label: 'Book Inspection', href: '/book-inspection', box: 'evc-3a76y3', text: 'evc-km45rz', tone: 'is-navy' },
-  { label: 'Become a Realtor', href: MARKETPLACE, box: 'evc-1xoj3ng', text: 'evc-iewdhj', tone: 'is-orange', newTab: true }
+  { label: 'Become a Realtor', href: '/become-a-realtor', box: 'evc-1xoj3ng', text: 'evc-iewdhj', tone: 'is-orange' }
 ];
 
 const PROJECTS = [

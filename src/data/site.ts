@@ -32,7 +32,7 @@ export const MAIN_NAV_LINKS: NavLinkItem[] = [
   { label: 'Marketplace', href: MARKETPLACE_URL, external: true },
   { label: 'Blog', href: '/evc-blog' },
   { label: 'Book Inspection', href: '/book-inspection' },
-  { label: 'Become a Realtor', href: MARKETPLACE_URL, external: true, accent: true }
+  { label: 'Become a Realtor', href: '/become-a-realtor', accent: true }
 ];
 
 export const FOOTER_BRAND_SUMMARY =

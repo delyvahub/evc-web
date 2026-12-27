@@ -1,5 +1,6 @@
 import fs from 'fs';
 import path from 'path';
+import { applicantEmail } from './applicantEmails';
 import { getResendConfig, getSupabaseConfig, type EnvRecord } from './env';
 import { EVC_WEB_PROJECTS, getEcosystemConfig } from './ecosystem';
 
@@ -223,6 +224,11 @@ export async function deliverContactSubmission(record: ContactRecord, options: I
       options
     )
   ]);
+
+  // Realtor applicants also get an acknowledgement.
+  if (source === 'realtor-application') {
+    await sendResendEmail({ to: record.email, ...applicantEmail('received', ''), replyTo: resend.contactToEmail }, options);
+  }
 
   return { supabase: supabaseResult, resend: adminEmailResult };
 }

@@ -191,8 +191,8 @@ export async function deliverContactSubmission(record: ContactRecord, options: I
   const resend = getResendConfig(env);
   const source = record.source || 'evc-web';
 
-  const [supabaseResult, adminEmailResult] = await Promise.all([
-    persistToSupabase(
+  // Saved first: the database refuses a second realtor application from one address on the same day.
+  const supabaseResult = await persistToSupabase(
       'web_contact_inquiries',
       {
         name: record.name,
@@ -203,8 +203,13 @@ export async function deliverContactSubmission(record: ContactRecord, options: I
         received_at: record.receivedAt
       },
       options
-    ),
-    sendResendEmail(
+  );
+  const isApplication = source === 'realtor-application';
+  if (isApplication && supabaseResult.status === 409) {
+    return { supabase: supabaseResult, resend: { skipped: true, reason: 'already_applied_today' } };
+  }
+
+  const adminEmailResult = await sendResendEmail(
       {
         to: resend.contactToEmail,
         replyTo: record.email,
@@ -222,11 +227,10 @@ export async function deliverContactSubmission(record: ContactRecord, options: I
         `
       },
       options
-    )
-  ]);
+  );
 
-  // Realtor applicants also get an acknowledgement.
-  if (source === 'realtor-application') {
+  // Realtor applicants also get an acknowledgement, only for an application that was saved.
+  if (isApplication && supabaseResult.ok) {
     await sendResendEmail({ to: record.email, ...applicantEmail('received', ''), replyTo: resend.contactToEmail }, options);
   }
 

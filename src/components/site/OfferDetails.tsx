@@ -9,8 +9,7 @@ export function OfferDetails() {
   const offer = useOffer();
   const until = offer ? offerUntil(offer) : null;
   const estates = [...new Set(offer?.plots.map((p) => p.estate))];
-  // The December flyer belongs to that campaign only.
-  const flyer = offer?.code === 'DEC10';
+  const flyer = offer?.image;
 
   return (
     <main id="main" className="offer">
@@ -24,7 +23,7 @@ export function OfferDetails() {
         </>
       ) : (
         <div className={flyer ? 'offer-grid' : undefined}>
-          {flyer && <img src="/images/offer/december-2026.jpg" width={1080} height={1350} alt={`EVC special discount: ${offer.percent}% off`} />}
+          {flyer && <img src={flyer} alt={`EVC special discount: ${offer.percent}% off`} />}
           <div>
             <h1>
               {offer.percent}% off {estates.length ? 'selected plots' : 'all new sales'}

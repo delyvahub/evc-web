@@ -5,6 +5,7 @@ import { MARKETPLACE_URL } from '@/data/site';
 export interface Offer {
   code: string;
   percent: number;
+  image: string | null;
   endsAt: string | null;
   plots: { estate: string; size: string; was: number; now: number }[];
 }

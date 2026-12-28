@@ -13,9 +13,7 @@ const FIELDS = [
   { label: 'Time', name: 'time', type: 'time', placeholder: 'Select Time' }
 ] as const;
 
-const LOCATIONS = ['AFONJA BOULEVARD', 'RIYADH GOLF CITY', 'RIYADH TECH CITY', 'ALMOND GARDENS', 'VISION SMART CITY', 'THE CASTLE'];
-
-export function InspectionForm() {
+export function InspectionForm({ locations }: { locations: string[] }) {
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
 
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
@@ -61,7 +59,7 @@ export function InspectionForm() {
             <label htmlFor="inspection-location">Location</label>
             <select id="inspection-location" name="location" required defaultValue="">
               <option value="">Select a location</option>
-              {LOCATIONS.map((location) => (
+              {locations.map((location) => (
                 <option key={location}>{location}</option>
               ))}
             </select>

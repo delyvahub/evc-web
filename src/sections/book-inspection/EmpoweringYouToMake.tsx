@@ -1,8 +1,12 @@
 import { Reveal } from '@/components/motion/Reveal';
 import { CoverImage } from '@/components/site/Img';
 import { InspectionForm } from '@/components/site/InspectionForm';
+import { PROPERTIES } from '@/data/properties';
 import { GainAThoroughUnderstanding } from './GainAThoroughUnderstanding';
 import { RiyadhGolfCity } from './RiyadhGolfCity';
+
+/** Every estate in the project data, so a new one appears here by itself. "The Providence" is only the group page. */
+const LOCATIONS = PROPERTIES.filter((p) => p.slug !== 'the-providence').map((p) => `${p.name}${p.status === 'Sold Out' ? ' (Sold Out)' : ''}`.toUpperCase());
 
 export function EmpoweringYouToMake() {
   return (
@@ -57,7 +61,7 @@ export function EmpoweringYouToMake() {
               </div>
               <div className="evc-15byp54">
                 <div className="evc-xxmpti-container">
-                  <InspectionForm />
+                  <InspectionForm locations={LOCATIONS} />
                 </div>
               </div>
             </div>

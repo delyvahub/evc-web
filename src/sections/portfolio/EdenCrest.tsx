@@ -164,7 +164,7 @@ export function EdenCrest() {
                   <h3 className="evc-text t-135">
                     {"The Providence -"}
                     <br className="evc-text" />
-                    {" Alabata, Abeoukuta"}
+                    {" Alabata, Abeokuta"}
                   </h3>
                 </div>
                 <div className="evc-weqh3">

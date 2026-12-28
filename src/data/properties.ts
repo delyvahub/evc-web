@@ -509,7 +509,7 @@ export const PROPERTIES: EstateProperty[] = [
   },
   {
     slug: 'alabata',
-    name: 'The Providence - Alabata, Abeoukuta',
+    name: 'The Providence - Alabata, Abeokuta',
     displayName: 'The Providence - Alabata, Abeokuta',
     template: 'standard',
     status: 'Available',

@@ -1,4 +1,4 @@
-import { MARKETPLACE_URL } from '@/data/site';
+import { purchaseUrl } from '@/data/site';
 import { estate, tierAmount, tierKind } from '@/data/properties';
 import { Reveal } from '@/components/motion/Reveal';
 import { CoverImage } from '@/components/site/Img';
@@ -35,7 +35,7 @@ export function WelcomeToARedefined() {
               </p>
             </div>
           </SiteLink>
-          <SiteLink className="evc-1vtil13 evc-17h35s7" href={MARKETPLACE_URL}>
+          <SiteLink className="evc-1vtil13 evc-17h35s7" href={purchaseUrl('the-castle')}>
             <div className="evc-j4kxen" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-151">
                 Purchase
@@ -70,7 +70,7 @@ export function WelcomeToARedefined() {
               </p>
             </div>
           </SiteLink>
-          <SiteLink className="evc-dpn0gs evc-17h35s7" href={MARKETPLACE_URL}>
+          <SiteLink className="evc-dpn0gs evc-17h35s7" href={purchaseUrl('the-castle')}>
             <div className="evc-1ark6ok" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-151">
                 Purchase

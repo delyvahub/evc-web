@@ -1,4 +1,4 @@
-import { MARKETPLACE_URL } from '@/data/site';
+import { purchaseUrl } from '@/data/site';
 import { Reveal } from '@/components/motion/Reveal';
 import { GlowButton } from '@/components/site/GlowButton';
 import { CoverImage } from '@/components/site/Img';
@@ -37,7 +37,7 @@ export function ExploreASymphonyOf() {
                 </p>
               </div>
             </SiteLink>
-            <SiteLink className="evc-dqywu7 evc-uro1q5" href={MARKETPLACE_URL}>
+            <SiteLink className="evc-dqywu7 evc-uro1q5" href={purchaseUrl('riyadh-golf-city')}>
               <div className="evc-1jo3xf4" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-151">
                   Purchase
@@ -83,7 +83,7 @@ export function ExploreASymphonyOf() {
                 </p>
               </div>
             </SiteLink>
-            <SiteLink className="evc-178k6i3 evc-uro1q5" href={MARKETPLACE_URL}>
+            <SiteLink className="evc-178k6i3 evc-uro1q5" href={purchaseUrl('riyadh-golf-city')}>
               <div className="evc-w2cj47" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-151">
                   Purchase
@@ -119,7 +119,7 @@ export function ExploreASymphonyOf() {
                 </p>
               </div>
             </SiteLink>
-            <SiteLink className="evc-1spce7p evc-uro1q5" href={MARKETPLACE_URL}>
+            <SiteLink className="evc-1spce7p evc-uro1q5" href={purchaseUrl('riyadh-golf-city')}>
               <div className="evc-1htccsz" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-151">
                   Purchase

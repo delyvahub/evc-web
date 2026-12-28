@@ -7,6 +7,12 @@ export interface NavLinkItem {
 
 export const MARKETPLACE_URL = 'https://marketplace.evcng.com/shop';
 
+/** The estates whose marketplace listing has a different address. */
+const LISTINGS: Record<string, string> = { alabata: 'the-providence-alabata', moniya: 'the-providence-moniya', 'omu-epe': 'the-providence-omu-epe' };
+
+/** Where an estate's Purchase button goes: its own marketplace listing. */
+export const purchaseUrl = (slug: string) => new URL(`/product/${LISTINGS[slug] ?? slug}`, MARKETPLACE_URL).href;
+
 export const SITE_META = {
   name: 'Experience Vision Creations',
   shortName: 'EVC',

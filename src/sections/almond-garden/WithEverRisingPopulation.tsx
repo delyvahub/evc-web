@@ -1,4 +1,4 @@
-import { MARKETPLACE_URL } from '@/data/site';
+import { purchaseUrl } from '@/data/site';
 import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
@@ -171,7 +171,7 @@ export function WithEverRisingPopulation() {
             </p>
           </div>
         </SiteLink>
-        <SiteLink className="evc-l3wijb evc-1c1z7k1" href={MARKETPLACE_URL}>
+        <SiteLink className="evc-l3wijb evc-1c1z7k1" href={purchaseUrl('almond-garden')}>
           <div className="evc-1riifmc" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-151">
               Purchase

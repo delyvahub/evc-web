@@ -1,4 +1,5 @@
 import { Reveal } from '@/components/motion/Reveal';
+import { purchaseUrl } from '@/data/site';
 import { GlowButton } from '@/components/site/GlowButton';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
@@ -37,13 +38,13 @@ export function EmbodyingTheFutureOf() {
                 </p>
               </div>
             </SiteLink>
-            <div className="evc-14tjwxr">
+            <SiteLink className="evc-14tjwxr" href={purchaseUrl('the-providence')} target="_blank">
               <div className="evc-1fs6w0f" data-evc-component-type="RichTextContainer">
                 <p className="evc-text t-151">
                   Purchase
                 </p>
               </div>
-            </div>
+            </SiteLink>
           </div>
         </div>
         <div className="ssr-variant hidden-1qubx4l">

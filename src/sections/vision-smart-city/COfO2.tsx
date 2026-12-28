@@ -1,4 +1,4 @@
-import { MARKETPLACE_URL } from '@/data/site';
+import { purchaseUrl } from '@/data/site';
 import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
@@ -44,7 +44,7 @@ export function COfO2() {
               </div>
             </div>
           </SiteLink>
-          <SiteLink className="evc-3ukc5s evc-9jk1nm" href={MARKETPLACE_URL} target="_blank">
+          <SiteLink className="evc-3ukc5s evc-9jk1nm" href={purchaseUrl('vision-smart-city')} target="_blank">
             <div className="evc-mt94gp" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-116">
                 Purchase
@@ -351,7 +351,7 @@ export function COfO2() {
               </div>
             </div>
           </SiteLink>
-          <SiteLink className="evc-n3ozr2 evc-9jk1nm" href={MARKETPLACE_URL} target="_blank">
+          <SiteLink className="evc-n3ozr2 evc-9jk1nm" href={purchaseUrl('vision-smart-city')} target="_blank">
             <div className="evc-jmjr3t" data-evc-component-type="RichTextContainer">
               <p className="evc-text t-116">
                 Purchase

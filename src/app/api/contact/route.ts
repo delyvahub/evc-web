@@ -53,6 +53,11 @@ export async function POST(request: Request) {
     });
 
     const delivery = await deliverContactSubmission(record);
+    // A booking nobody is told about is a lost visit, so say so instead of confirming it.
+    if (source === 'book-inspection' && !delivery.resend.ok && delivery.resend.reason !== 'external_delivery_disabled') {
+      console.error('Inspection email failed:', delivery.resend.error ?? delivery.resend.reason);
+      return apiJson({ ok: false, error: 'We could not send your booking. Please try again or call us.' }, 502, corsHeaders);
+    }
     return apiJson(
       {
         ok: true,

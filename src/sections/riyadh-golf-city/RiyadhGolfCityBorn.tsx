@@ -1,4 +1,4 @@
-import { MARKETPLACE_URL } from '@/data/site';
+import { purchaseUrl } from '@/data/site';
 import { estate } from '@/data/properties';
 import { CoverImage } from '@/components/site/Img';
 import { SiteLink } from '@/components/site/SiteLink';
@@ -207,7 +207,7 @@ export function RiyadhGolfCityBorn() {
             </p>
           </div>
         </SiteLink>
-        <SiteLink className="evc-1iwilqa evc-uro1q5" href={MARKETPLACE_URL}>
+        <SiteLink className="evc-1iwilqa evc-uro1q5" href={purchaseUrl('riyadh-golf-city')}>
           <div className="evc-1nrrg55" data-evc-component-type="RichTextContainer">
             <p className="evc-text t-151">
               Purchase

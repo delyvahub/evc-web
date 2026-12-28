@@ -213,7 +213,7 @@ export async function deliverContactSubmission(record: ContactRecord, options: I
       {
         to: resend.contactToEmail,
         replyTo: record.email,
-        subject: `New EVC Inquiry (${source}) from ${record.name || record.email}`,
+        subject: `${source === 'book-inspection' ? 'New inspection booking' : `New EVC Inquiry (${source})`} from ${record.name || record.email}`,
         html: `
           <h2>New EVC Contact Inquiry</h2>
           <p><strong>Source:</strong> ${escapeHtml(source)}</p>
